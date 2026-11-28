@@ -7759,14 +7759,179 @@
     }
    ],
    "time": "15:15"
+  },
+  {
+   "away": "IF Björklöven",
+   "codes": [
+    "HV71",
+    "IFB"
+   ],
+   "date": "2026-11-28",
+   "final": [
+    3,
+    1
+   ],
+   "goalies": [
+    [
+     "HV71",
+     "Liv, Herman",
+     21,
+     22
+    ],
+    [
+     "IFB",
+     "Lehtinen, Lassi",
+     39,
+     42
+    ]
+   ],
+   "goals": [
+    3,
+    1
+   ],
+   "home": "HV 71",
+   "id": "1110078",
+   "overtime": false,
+   "reg": [
+    3,
+    1
+   ],
+   "shootout": false,
+   "shots": [
+    42,
+    22
+   ],
+   "starters": [
+    {
+     "name": "Liv, Herman",
+     "saves": 21,
+     "shotsAgainst": 22
+    },
+    {
+     "name": "Lehtinen, Lassi",
+     "saves": 39,
+     "shotsAgainst": 42
+    }
+   ],
+   "time": "18:00"
+  },
+  {
+   "away": "Rögle BK",
+   "codes": [
+    "LHF",
+    "RBK"
+   ],
+   "date": "2026-11-28",
+   "final": [
+    3,
+    5
+   ],
+   "goalies": [
+    [
+     "LHF",
+     "Lassinantti, Joel",
+     16,
+     20
+    ],
+    [
+     "RBK",
+     "Holm, Arvid",
+     13,
+     16
+    ]
+   ],
+   "goals": [
+    3,
+    5
+   ],
+   "home": "Luleå HF",
+   "id": "1110079",
+   "overtime": false,
+   "reg": [
+    3,
+    5
+   ],
+   "shootout": false,
+   "shots": [
+    16,
+    21
+   ],
+   "starters": [
+    {
+     "name": "Lassinantti, Joel",
+     "saves": 16,
+     "shotsAgainst": 21
+    },
+    {
+     "name": "Holm, Arvid",
+     "saves": 13,
+     "shotsAgainst": 16
+    }
+   ],
+   "time": "18:00"
+  },
+  {
+   "away": "Frölunda HC",
+   "codes": [
+    "VÄX",
+    "FRÖ"
+   ],
+   "date": "2026-11-28",
+   "final": [
+    2,
+    1
+   ],
+   "goalies": [
+    [
+     "VÄX",
+     "Persson, Ludvig",
+     30,
+     31
+    ],
+    [
+     "FRÖ",
+     "Normann, Tobias",
+     21,
+     23
+    ]
+   ],
+   "goals": [
+    1,
+    1
+   ],
+   "home": "Växjö Lakers HC",
+   "id": "1110080",
+   "overtime": true,
+   "reg": [
+    1,
+    1
+   ],
+   "shootout": true,
+   "shots": [
+    22,
+    31
+   ],
+   "starters": [
+    {
+     "name": "Persson, Ludvig",
+     "saves": 30,
+     "shotsAgainst": 31
+    },
+    {
+     "name": "Normann, Tobias",
+     "saves": 21,
+     "shotsAgainst": 22
+    }
+   ],
+   "time": "18:00"
   }
  ],
  "meta": {
-  "fetchedAt": "2026-11-28T18:18:57Z",
-  "fetchedThisRun": 2,
-  "games": 140,
+  "fetchedAt": "2026-11-28T22:32:13Z",
+  "fetchedThisRun": 3,
+  "games": 143,
   "note": "shots/goals incl. overtime, excl. shootout; starters = GK In at 00:00",
-  "played": 140,
+  "played": 143,
   "season": "2026/27",
   "series": "20961",
   "source": "https://stats.swehockey.se/Game/Events/<id>"
