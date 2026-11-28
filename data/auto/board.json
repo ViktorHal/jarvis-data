@@ -28,14 +28,14 @@
   },
   {
    "event": "Fenerbahce – Erzurumspor",
-   "fair": 1.28,
+   "fair": 1.27,
    "key": "Match_result_Fenerbahce",
    "matchId": "2026-11-29-fenerbahce-erzurumspor",
    "minOdds": 1.32,
-   "odds": 1.2193,
-   "pMarket": 78.3,
+   "odds": 1.2183,
+   "pMarket": 78.5,
    "pick": "Fenerbahce (Match result)",
-   "prob": 78.3,
+   "prob": 78.5,
    "start": "2026-11-29T16:00:00Z",
    "value": false
   },
@@ -67,14 +67,14 @@
   },
   {
    "event": "Eyupspor – Istanbul Basaksehir",
-   "fair": 1.46,
+   "fair": 1.47,
    "key": "Match_result_Istanbul_Basaksehir",
    "matchId": "2026-11-29-eyupspor-istanbul-basaksehir",
-   "minOdds": 1.5,
-   "odds": 1.3984,
-   "pMarket": 68.7,
+   "minOdds": 1.52,
+   "odds": 1.4167,
+   "pMarket": 67.8,
    "pick": "Istanbul Basaksehir (Match result)",
-   "prob": 68.7,
+   "prob": 67.8,
    "start": "2026-11-29T13:00:00Z",
    "value": false
   },
@@ -105,19 +105,6 @@
    "value": false
   },
   {
-   "event": "Union Saint-Gilloise – Gent",
-   "fair": 1.55,
-   "key": "Match_result_Union_Saint_Gilloise",
-   "matchId": "2026-11-29-union-saint-gilloise-gent",
-   "minOdds": 1.6,
-   "odds": 1.4902,
-   "pMarket": 64.4,
-   "pick": "Union Saint-Gilloise (Match result)",
-   "prob": 64.4,
-   "start": "2026-11-29T18:15:00Z",
-   "value": false
-  },
-  {
    "event": "Casa Pia – Braga",
    "fair": 1.56,
    "key": "Match_result_Braga",
@@ -128,6 +115,19 @@
    "pick": "Braga (Match result)",
    "prob": 64.2,
    "start": "2026-11-30T20:15:00Z",
+   "value": false
+  },
+  {
+   "event": "Union Saint-Gilloise – Gent",
+   "fair": 1.59,
+   "key": "Match_result_Union_Saint_Gilloise",
+   "matchId": "2026-11-29-union-saint-gilloise-gent",
+   "minOdds": 1.64,
+   "odds": 1.5291,
+   "pMarket": 62.8,
+   "pick": "Union Saint-Gilloise (Match result)",
+   "prob": 62.8,
+   "start": "2026-11-29T18:15:00Z",
    "value": false
   },
   {
@@ -174,25 +174,25 @@
    "fair": 1.64,
    "key": "Match_result_FC_Magdeburg",
    "matchId": "2026-11-29-fc-magdeburg-energie-cottbus",
-   "minOdds": 1.7,
-   "odds": 1.5814,
-   "pMarket": 60.8,
+   "minOdds": 1.69,
+   "odds": 1.578,
+   "pMarket": 61.0,
    "pick": "FC Magdeburg (Match result)",
-   "prob": 60.8,
+   "prob": 61.0,
    "start": "2026-11-29T12:30:00Z",
    "value": false
   },
   {
-   "event": "Halmstads – Mjallby",
+   "event": "Brighton – Newcastle United",
    "fair": 1.65,
-   "key": "Match_result_Halmstads",
-   "matchId": "2026-11-29-halmstads-mjallby",
-   "minOdds": 1.71,
-   "odds": 1.5747,
-   "pMarket": 60.5,
-   "pick": "Halmstads (Match result)",
-   "prob": 60.5,
-   "start": "2026-11-29T14:00:00Z",
+   "key": "Match_result_Brighton",
+   "matchId": "2026-11-29-brighton-newcastle-united",
+   "minOdds": 1.7,
+   "odds": 1.5952,
+   "pMarket": 60.6,
+   "pick": "Brighton (Match result)",
+   "prob": 60.6,
+   "start": "2026-11-29T14:05:00Z",
    "value": false
   }
  ],
@@ -1189,8 +1189,8 @@
    "expected": {
     "away_goals": 1.26,
     "home_goals": 1.51,
-    "market_away_goals": 1.29,
-    "market_home_goals": 1.92
+    "market_away_goals": 1.31,
+    "market_home_goals": 1.95
    },
    "goalModel": "stats",
    "id": "2026-11-29-elfsborg-gais",
@@ -1202,7 +1202,7 @@
      "bookPrice": null,
      "drift": {
       "kind": "grid",
-      "move": 0.5,
+      "move": 0.8,
       "since": "2026-11-27T19:46:25Z"
      },
      "ev": null,
@@ -1213,7 +1213,7 @@
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 94.7,
+     "prob": 94.9,
      "probModel": 93.0,
      "selection": "Over 0.5",
      "status": "active"
@@ -1278,18 +1278,18 @@
      "bookPrice": null,
      "drift": {
       "kind": "grid",
-      "move": 1.8,
+      "move": 2.3,
       "since": "2026-11-27T19:46:25Z"
      },
      "ev": null,
      "gap": null,
      "group": "Team goals",
      "key": "Team_goals_Elfsborg_over_0_5",
-     "minOdds": 1.22,
+     "minOdds": 1.16,
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 84.5,
+     "prob": 85.0,
      "probModel": 77.8,
      "selection": "Elfsborg over 0.5",
      "status": "active"
@@ -1354,42 +1354,20 @@
      "bookPrice": null,
      "drift": {
       "kind": "price",
-      "move": 1.7,
+      "move": 2.4,
       "since": "2026-11-27T20:47:13Z"
      },
      "ev": -5.0,
      "gap": 0.0,
      "group": "Total goals",
      "key": "Total_goals_Over_1_5",
-     "minOdds": 1.27,
-     "odds": 1.1686,
-     "pMarket": 81.3,
+     "minOdds": 1.2,
+     "odds": 1.1585,
+     "pMarket": 82.0,
      "post": false,
-     "prob": 81.3,
+     "prob": 82.0,
      "probModel": 77.0,
      "selection": "Over 1.5",
-     "status": "active"
-    },
-    {
-     "anchored": true,
-     "book": null,
-     "bookPrice": null,
-     "drift": {
-      "kind": "price",
-      "move": -1.5,
-      "since": "2026-11-27T20:47:13Z"
-     },
-     "ev": -5.1,
-     "gap": 0.0,
-     "group": "Total goals",
-     "key": "Total_goals_Under_4_5",
-     "minOdds": 1.34,
-     "odds": 1.2304,
-     "pMarket": 77.1,
-     "post": false,
-     "prob": 77.1,
-     "probModel": 85.4,
-     "selection": "Under 4.5",
      "status": "active"
     },
     {
@@ -1403,11 +1381,33 @@
      "key": "Double_chance_Elfsborg_or_GAIS",
      "minOdds": 1.35,
      "odds": null,
-     "pMarket": 76.4,
+     "pMarket": 76.7,
      "post": false,
-     "prob": 76.4,
+     "prob": 76.7,
      "probModel": 73.3,
      "selection": "Elfsborg or GAIS",
+     "status": "active"
+    },
+    {
+     "anchored": true,
+     "book": null,
+     "bookPrice": null,
+     "drift": {
+      "kind": "price",
+      "move": -2.3,
+      "since": "2026-11-27T20:47:13Z"
+     },
+     "ev": -5.2,
+     "gap": 0.0,
+     "group": "Total goals",
+     "key": "Total_goals_Under_4_5",
+     "minOdds": 1.36,
+     "odds": 1.2433,
+     "pMarket": 76.3,
+     "post": false,
+     "prob": 76.3,
+     "probModel": 85.4,
+     "selection": "Under 4.5",
      "status": "active"
     },
     {
@@ -1450,16 +1450,20 @@
      "anchored": "grid",
      "book": null,
      "bookPrice": null,
-     "drift": null,
-     "ev": -7.9,
-     "gap": -2.5,
+     "drift": {
+      "kind": "grid",
+      "move": 0.5,
+      "since": "2026-11-27T19:46:25Z"
+     },
+     "ev": -7.4,
+     "gap": -2.1,
      "group": "Team goals",
      "key": "Team_goals_GAIS_over_0_5",
-     "minOdds": 1.44,
-     "odds": 1.2833,
-     "pMarket": 74.2,
+     "minOdds": 1.43,
+     "odds": 1.2786,
+     "pMarket": 74.5,
      "post": false,
-     "prob": 71.7,
+     "prob": 72.4,
      "probModel": 71.5,
      "selection": "GAIS over 0.5",
      "status": "active"
@@ -1501,6 +1505,28 @@
      "status": "trial"
     },
     {
+     "anchored": true,
+     "book": null,
+     "bookPrice": null,
+     "drift": {
+      "kind": "price",
+      "move": 3.5,
+      "since": "2026-11-27T20:47:13Z"
+     },
+     "ev": -4.7,
+     "gap": 0.0,
+     "group": "Total goals",
+     "key": "Total_goals_Over_2_5",
+     "minOdds": 1.57,
+     "odds": 1.5208,
+     "pMarket": 62.6,
+     "post": false,
+     "prob": 62.6,
+     "probModel": 52.1,
+     "selection": "Over 2.5",
+     "status": "active"
+    },
+    {
      "anchored": null,
      "book": null,
      "bookPrice": null,
@@ -1519,69 +1545,25 @@
      "status": "trial"
     },
     {
-     "anchored": true,
-     "book": null,
-     "bookPrice": null,
-     "drift": {
-      "kind": "price",
-      "move": 2.4,
-      "since": "2026-11-27T20:47:13Z"
-     },
-     "ev": -4.8,
-     "gap": 0.0,
-     "group": "Total goals",
-     "key": "Total_goals_Over_2_5",
-     "minOdds": 1.6,
-     "odds": 1.5495,
-     "pMarket": 61.5,
-     "post": false,
-     "prob": 61.5,
-     "probModel": 52.1,
-     "selection": "Over 2.5",
-     "status": "active"
-    },
-    {
      "anchored": "grid",
      "book": null,
      "bookPrice": null,
      "drift": {
       "kind": "grid",
-      "move": 1.1,
+      "move": 2.0,
       "since": "2026-11-27T19:46:25Z"
      },
      "ev": null,
      "gap": null,
      "group": "Both teams to score",
      "key": "Both_teams_to_score_Yes",
-     "minOdds": 1.68,
+     "minOdds": 1.57,
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 61.5,
+     "prob": 62.5,
      "probModel": 56.4,
      "selection": "Yes",
-     "status": "active"
-    },
-    {
-     "anchored": true,
-     "book": null,
-     "bookPrice": null,
-     "drift": {
-      "kind": "price",
-      "move": -2.2,
-      "since": "2026-11-27T20:47:13Z"
-     },
-     "ev": -4.9,
-     "gap": 0.0,
-     "group": "Total goals",
-     "key": "Total_goals_Under_3_5",
-     "minOdds": 1.72,
-     "odds": 1.5848,
-     "pMarket": 60.0,
-     "post": false,
-     "prob": 60.0,
-     "probModel": 70.0,
-     "selection": "Under 3.5",
      "status": "active"
     }
    ],
@@ -1589,440 +1571,13 @@
    "start": "2026-11-29T14:00:00Z"
   },
   {
-   "coverage": 73,
-   "event": "Granada – AD Ceuta",
-   "expected": {
-    "away_goals": 0.59,
-    "cards": 4.99,
-    "cardsModel": "v2",
-    "corners": 9.7,
-    "corners_away": 3.81,
-    "corners_home": 6.04,
-    "home_goals": 2.19,
-    "market_away_goals": 0.95,
-    "market_home_goals": 1.97,
-    "setPieceModel": "v2"
-   },
-   "goalModel": "stats",
-   "id": "2026-11-29-granada-ad-ceuta",
-   "league": "Spain - Segunda Division",
-   "lines": [
-    {
-     "anchored": "grid",
-     "book": null,
-     "bookPrice": null,
-     "drift": null,
-     "ev": null,
-     "gap": null,
-     "group": "Total goals",
-     "key": "Total_goals_Over_0_5",
-     "minOdds": 1.11,
-     "odds": null,
-     "pMarket": null,
-     "post": false,
-     "prob": 93.2,
-     "probModel": 93.3,
-     "selection": "Over 0.5",
-     "status": "active"
-    },
-    {
-     "anchored": null,
-     "book": null,
-     "bookPrice": null,
-     "drift": null,
-     "ev": null,
-     "gap": null,
-     "group": "Team corners",
-     "key": "Team_corners_Granada_over_2_5",
-     "minOdds": 1.17,
-     "odds": null,
-     "pMarket": null,
-     "post": false,
-     "prob": 89.3,
-     "probModel": null,
-     "selection": "Granada over 2.5",
-     "status": "trial"
-    },
-    {
-     "anchored": null,
-     "book": null,
-     "bookPrice": null,
-     "drift": null,
-     "ev": null,
-     "gap": null,
-     "group": "Cards",
-     "key": "Cards_Over_2_5",
-     "minOdds": 1.21,
-     "odds": null,
-     "pMarket": null,
-     "post": false,
-     "prob": 86.6,
-     "probModel": null,
-     "selection": "Over 2.5",
-     "status": "trial"
-    },
-    {
-     "anchored": "grid",
-     "book": null,
-     "bookPrice": null,
-     "drift": null,
-     "ev": null,
-     "gap": null,
-     "group": "Team goals",
-     "key": "Team_goals_Granada_over_0_5",
-     "minOdds": 1.21,
-     "odds": null,
-     "pMarket": null,
-     "post": false,
-     "prob": 85.2,
-     "probModel": 88.8,
-     "selection": "Granada over 0.5",
-     "status": "active"
-    },
-    {
-     "anchored": true,
-     "book": null,
-     "bookPrice": null,
-     "drift": null,
-     "ev": -4.3,
-     "gap": 0.0,
-     "group": "Total goals",
-     "key": "Total_goals_Under_4_5",
-     "minOdds": 1.26,
-     "odds": 1.1634,
-     "pMarket": 82.3,
-     "post": false,
-     "prob": 82.3,
-     "probModel": 85.1,
-     "selection": "Under 4.5",
-     "status": "active"
-    },
-    {
-     "anchored": true,
-     "book": null,
-     "bookPrice": null,
-     "drift": null,
-     "ev": null,
-     "gap": 0.0,
-     "group": "Double chance",
-     "key": "Double_chance_Granada_or_draw",
-     "minOdds": 1.26,
-     "odds": null,
-     "pMarket": 82.2,
-     "post": false,
-     "prob": 82.2,
-     "probModel": 91.9,
-     "selection": "Granada or draw",
-     "status": "active"
-    },
-    {
-     "anchored": null,
-     "book": null,
-     "bookPrice": null,
-     "drift": null,
-     "ev": null,
-     "gap": null,
-     "group": "Corners",
-     "key": "Corners_Under_12_5",
-     "minOdds": 1.31,
-     "odds": null,
-     "pMarket": null,
-     "post": false,
-     "prob": 80.1,
-     "probModel": null,
-     "selection": "Under 12.5",
-     "status": "trial"
-    },
-    {
-     "anchored": null,
-     "book": null,
-     "bookPrice": null,
-     "drift": null,
-     "ev": null,
-     "gap": null,
-     "group": "Team corners",
-     "key": "Team_corners_Granada_over_3_5",
-     "minOdds": 1.31,
-     "odds": null,
-     "pMarket": null,
-     "post": false,
-     "prob": 80.0,
-     "probModel": null,
-     "selection": "Granada over 3.5",
-     "status": "trial"
-    },
-    {
-     "anchored": true,
-     "book": null,
-     "bookPrice": null,
-     "drift": null,
-     "ev": null,
-     "gap": 0.0,
-     "group": "Double chance",
-     "key": "Double_chance_Granada_or_AD_Ceuta",
-     "minOdds": 1.32,
-     "odds": null,
-     "pMarket": 78.2,
-     "post": false,
-     "prob": 78.2,
-     "probModel": 81.8,
-     "selection": "Granada or AD Ceuta",
-     "status": "active"
-    },
-    {
-     "anchored": true,
-     "book": null,
-     "bookPrice": null,
-     "drift": null,
-     "ev": null,
-     "gap": 0.0,
-     "group": "Draw no bet",
-     "key": "Draw_no_bet_Granada",
-     "minOdds": 1.34,
-     "odds": null,
-     "pMarket": 77.2,
-     "post": false,
-     "prob": 77.2,
-     "probModel": 90.1,
-     "selection": "Granada",
-     "status": "active"
-    },
-    {
-     "anchored": true,
-     "book": null,
-     "bookPrice": null,
-     "drift": null,
-     "ev": -4.3,
-     "gap": 0.0,
-     "group": "Total goals",
-     "key": "Total_goals_Over_1_5",
-     "minOdds": 1.34,
-     "odds": 1.2427,
-     "pMarket": 77.0,
-     "post": false,
-     "prob": 77.0,
-     "probModel": 77.0,
-     "selection": "Over 1.5",
-     "status": "active"
-    },
-    {
-     "anchored": null,
-     "book": null,
-     "bookPrice": null,
-     "drift": null,
-     "ev": null,
-     "gap": null,
-     "group": "Cards",
-     "key": "Cards_Under_6_5",
-     "minOdds": 1.39,
-     "odds": null,
-     "pMarket": null,
-     "post": false,
-     "prob": 75.9,
-     "probModel": null,
-     "selection": "Under 6.5",
-     "status": "trial"
-    },
-    {
-     "anchored": null,
-     "book": null,
-     "bookPrice": null,
-     "drift": null,
-     "ev": null,
-     "gap": null,
-     "group": "Cards",
-     "key": "Cards_Over_3_5",
-     "minOdds": 1.46,
-     "odds": null,
-     "pMarket": null,
-     "post": false,
-     "prob": 72.4,
-     "probModel": null,
-     "selection": "Over 3.5",
-     "status": "trial"
-    },
-    {
-     "anchored": null,
-     "book": null,
-     "bookPrice": null,
-     "drift": null,
-     "ev": null,
-     "gap": null,
-     "group": "Corners",
-     "key": "Corners_Over_7_5",
-     "minOdds": 1.47,
-     "odds": null,
-     "pMarket": null,
-     "post": false,
-     "prob": 72.0,
-     "probModel": null,
-     "selection": "Over 7.5",
-     "status": "trial"
-    },
-    {
-     "anchored": null,
-     "book": null,
-     "bookPrice": null,
-     "drift": null,
-     "ev": null,
-     "gap": null,
-     "group": "Corners",
-     "key": "Corners_Under_11_5",
-     "minOdds": 1.47,
-     "odds": null,
-     "pMarket": null,
-     "post": false,
-     "prob": 71.9,
-     "probModel": null,
-     "selection": "Under 11.5",
-     "status": "trial"
-    },
-    {
-     "anchored": null,
-     "book": null,
-     "bookPrice": null,
-     "drift": null,
-     "ev": null,
-     "gap": null,
-     "group": "Team corners",
-     "key": "Team_corners_AD_Ceuta_over_2_5",
-     "minOdds": 1.52,
-     "odds": null,
-     "pMarket": null,
-     "post": false,
-     "prob": 69.7,
-     "probModel": null,
-     "selection": "AD Ceuta over 2.5",
-     "status": "trial"
-    },
-    {
-     "anchored": null,
-     "book": null,
-     "bookPrice": null,
-     "drift": null,
-     "ev": null,
-     "gap": null,
-     "group": "Team corners",
-     "key": "Team_corners_Granada_over_4_5",
-     "minOdds": 1.57,
-     "odds": null,
-     "pMarket": null,
-     "post": false,
-     "prob": 67.5,
-     "probModel": null,
-     "selection": "Granada over 4.5",
-     "status": "trial"
-    },
-    {
-     "anchored": true,
-     "book": null,
-     "bookPrice": null,
-     "drift": null,
-     "ev": -4.3,
-     "gap": 0.0,
-     "group": "Total goals",
-     "key": "Total_goals_Under_3_5",
-     "minOdds": 1.55,
-     "odds": 1.4348,
-     "pMarket": 66.7,
-     "post": false,
-     "prob": 66.7,
-     "probModel": 69.7,
-     "selection": "Under 3.5",
-     "status": "active"
-    },
-    {
-     "anchored": true,
-     "book": null,
-     "bookPrice": null,
-     "drift": null,
-     "ev": -7.0,
-     "gap": 0.0,
-     "group": "Corners",
-     "key": "Corners_Under_10_5",
-     "minOdds": 1.63,
-     "odds": 1.4673,
-     "pMarket": 63.4,
-     "post": false,
-     "prob": 63.4,
-     "probModel": 62.1,
-     "selection": "Under 10.5",
-     "status": "trial"
-    },
-    {
-     "anchored": null,
-     "book": null,
-     "bookPrice": null,
-     "drift": null,
-     "ev": null,
-     "gap": null,
-     "group": "Cards",
-     "key": "Cards_Under_5_5",
-     "minOdds": 1.73,
-     "odds": null,
-     "pMarket": null,
-     "post": false,
-     "prob": 61.8,
-     "probModel": null,
-     "selection": "Under 5.5",
-     "status": "trial"
-    },
-    {
-     "anchored": "grid",
-     "book": null,
-     "bookPrice": null,
-     "drift": {
-      "kind": "grid",
-      "move": 0.8,
-      "since": "2026-11-28T19:39:24Z"
-     },
-     "ev": -6.4,
-     "gap": -1.0,
-     "group": "Team goals",
-     "key": "Team_goals_AD_Ceuta_over_0_5",
-     "minOdds": 1.7,
-     "odds": 1.5405,
-     "pMarket": 61.8,
-     "post": false,
-     "prob": 60.8,
-     "probModel": 44.6,
-     "selection": "AD Ceuta over 0.5",
-     "status": "active"
-    },
-    {
-     "anchored": true,
-     "book": null,
-     "bookPrice": null,
-     "drift": {
-      "kind": "price",
-      "move": -1.2,
-      "since": "2026-11-28T19:39:24Z"
-     },
-     "ev": -3.9,
-     "gap": 0.0,
-     "group": "Match result",
-     "key": "Match_result_Granada",
-     "minOdds": 1.71,
-     "odds": 1.5917,
-     "pMarket": 60.4,
-     "post": false,
-     "prob": 60.4,
-     "probModel": 73.7,
-     "selection": "Granada",
-     "status": "active"
-    }
-   ],
-   "sport": "football",
-   "start": "2026-11-29T13:00:00Z"
-  },
-  {
    "coverage": 66,
    "event": "Degerfors – Orgryte",
    "expected": {
     "away_goals": 1.23,
     "home_goals": 1.74,
-    "market_away_goals": 1.26,
-    "market_home_goals": 1.81
+    "market_away_goals": 1.24,
+    "market_home_goals": 1.83
    },
    "goalModel": "stats",
    "id": "2026-11-29-degerfors-orgryte",
@@ -2041,7 +1596,7 @@
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 93.9,
+     "prob": 94.0,
      "probModel": 94.2,
      "selection": "Over 0.5",
      "status": "active"
@@ -2070,18 +1625,18 @@
      "bookPrice": null,
      "drift": {
       "kind": "grid",
-      "move": 0.8,
+      "move": 1.2,
       "since": "2026-11-27T19:46:25Z"
      },
      "ev": null,
      "gap": null,
      "group": "Team goals",
      "key": "Team_goals_Degerfors_over_0_5",
-     "minOdds": 1.25,
+     "minOdds": 1.24,
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 82.7,
+     "prob": 83.1,
      "probModel": 82.4,
      "selection": "Degerfors over 0.5",
      "status": "active"
@@ -2132,10 +1687,10 @@
      "group": "Total goals",
      "key": "Total_goals_Under_4_5",
      "minOdds": 1.29,
-     "odds": 1.1855,
-     "pMarket": 80.1,
+     "odds": 1.1876,
+     "pMarket": 80.0,
      "post": false,
-     "prob": 80.1,
+     "prob": 80.0,
      "probModel": 82.1,
      "selection": "Under 4.5",
      "status": "active"
@@ -2144,16 +1699,20 @@
      "anchored": true,
      "book": null,
      "bookPrice": null,
-     "drift": null,
-     "ev": -5.0,
+     "drift": {
+      "kind": "price",
+      "move": 0.5,
+      "since": "2026-11-27T20:47:13Z"
+     },
+     "ev": -5.1,
      "gap": 0.0,
      "group": "Total goals",
      "key": "Total_goals_Over_1_5",
      "minOdds": 1.3,
-     "odds": 1.1934,
-     "pMarket": 79.6,
+     "odds": 1.1916,
+     "pMarket": 79.7,
      "post": false,
-     "prob": 79.6,
+     "prob": 79.7,
      "probModel": 80.3,
      "selection": "Over 1.5",
      "status": "active"
@@ -2205,9 +1764,9 @@
      "key": "Double_chance_Degerfors_or_Orgryte",
      "minOdds": 1.37,
      "odds": null,
-     "pMarket": 75.4,
+     "pMarket": 75.7,
      "post": false,
-     "prob": 75.4,
+     "prob": 75.7,
      "probModel": 75.1,
      "selection": "Degerfors or Orgryte",
      "status": "active"
@@ -2221,11 +1780,11 @@
      "gap": 0.0,
      "group": "Double chance",
      "key": "Double_chance_Degerfors_or_draw",
-     "minOdds": 1.4,
+     "minOdds": 1.38,
      "odds": null,
-     "pMarket": 74.0,
+     "pMarket": 74.7,
      "post": false,
-     "prob": 74.0,
+     "prob": 74.7,
      "probModel": 73.5,
      "selection": "Degerfors or draw",
      "status": "active"
@@ -2236,18 +1795,18 @@
      "bookPrice": null,
      "drift": {
       "kind": "grid",
-      "move": -1.0,
+      "move": -1.4,
       "since": "2026-11-27T19:46:25Z"
      },
-     "ev": -6.5,
-     "gap": -1.3,
+     "ev": -6.2,
+     "gap": -1.1,
      "group": "Team goals",
      "key": "Team_goals_Orgryte_over_0_5",
-     "minOdds": 1.46,
-     "odds": 1.3205,
-     "pMarket": 72.1,
+     "minOdds": 1.47,
+     "odds": 1.3333,
+     "pMarket": 71.4,
      "post": false,
-     "prob": 70.8,
+     "prob": 70.4,
      "probModel": 70.8,
      "selection": "Orgryte over 0.5",
      "status": "active"
@@ -2297,11 +1856,11 @@
      "gap": 0.0,
      "group": "Draw no bet",
      "key": "Draw_no_bet_Degerfors",
-     "minOdds": 1.58,
+     "minOdds": 1.55,
      "odds": null,
-     "pMarket": 65.5,
+     "pMarket": 66.6,
      "post": false,
-     "prob": 65.5,
+     "prob": 66.6,
      "probModel": 64.7,
      "selection": "Degerfors",
      "status": "active"
@@ -2316,10 +1875,10 @@
      "group": "Total goals",
      "key": "Total_goals_Under_3_5",
      "minOdds": 1.63,
-     "odds": 1.4975,
-     "pMarket": 63.5,
+     "odds": 1.5025,
+     "pMarket": 63.4,
      "post": false,
-     "prob": 63.5,
+     "prob": 63.4,
      "probModel": 65.4,
      "selection": "Under 3.5",
      "status": "active"
@@ -2896,13 +2455,13 @@
    "event": "Toulouse – Rennes",
    "expected": {
     "away_goals": 1.46,
-    "cards": 3.71,
+    "cards": 3.72,
     "cardsModel": "v2",
     "corners": 9.1,
-    "corners_away": 4.22,
-    "corners_home": 4.89,
+    "corners_away": 4.24,
+    "corners_home": 4.86,
     "home_goals": 2.05,
-    "market_away_goals": 1.38,
+    "market_away_goals": 1.41,
     "market_home_goals": 1.66,
     "setPieceModel": "v2"
    },
@@ -2941,7 +2500,7 @@
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 93.8,
+     "prob": 94.0,
      "probModel": 96.5,
      "selection": "Over 0.5",
      "status": "active"
@@ -2977,7 +2536,7 @@
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 91.2,
+     "prob": 91.1,
      "probModel": null,
      "selection": "Under 6.5",
      "status": "trial"
@@ -3013,7 +2572,7 @@
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 84.7,
+     "prob": 84.8,
      "probModel": null,
      "selection": "Under 12.5",
      "status": "trial"
@@ -3049,27 +2608,9 @@
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 82.4,
+     "prob": 82.2,
      "probModel": null,
      "selection": "Under 5.5",
-     "status": "trial"
-    },
-    {
-     "anchored": null,
-     "book": null,
-     "bookPrice": null,
-     "drift": null,
-     "ev": null,
-     "gap": null,
-     "group": "Team corners",
-     "key": "Team_corners_Toulouse_over_2_5",
-     "minOdds": 1.28,
-     "odds": null,
-     "pMarket": null,
-     "post": false,
-     "prob": 81.9,
-     "probModel": null,
-     "selection": "Toulouse over 2.5",
      "status": "trial"
     },
     {
@@ -3091,6 +2632,24 @@
      "status": "trial"
     },
     {
+     "anchored": null,
+     "book": null,
+     "bookPrice": null,
+     "drift": null,
+     "ev": null,
+     "gap": null,
+     "group": "Team corners",
+     "key": "Team_corners_Toulouse_over_2_5",
+     "minOdds": 1.28,
+     "odds": null,
+     "pMarket": null,
+     "post": false,
+     "prob": 81.6,
+     "probModel": null,
+     "selection": "Toulouse over 2.5",
+     "status": "trial"
+    },
+    {
      "anchored": "grid",
      "book": null,
      "bookPrice": null,
@@ -3098,14 +2657,14 @@
      "ev": null,
      "gap": null,
      "group": "Total goals",
-     "key": "Total_goals_Under_4_5",
+     "key": "Total_goals_Over_1_5",
      "minOdds": 1.29,
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 80.1,
-     "probModel": 72.5,
-     "selection": "Under 4.5",
+     "prob": 80.3,
+     "probModel": 87.0,
+     "selection": "Over 1.5",
      "status": "active"
     },
     {
@@ -3138,14 +2697,14 @@
      "ev": null,
      "gap": null,
      "group": "Total goals",
-     "key": "Total_goals_Over_1_5",
-     "minOdds": 1.29,
+     "key": "Total_goals_Under_4_5",
+     "minOdds": 1.3,
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 79.9,
-     "probModel": 87.0,
-     "selection": "Over 1.5",
+     "prob": 79.6,
+     "probModel": 72.5,
+     "selection": "Under 4.5",
      "status": "active"
     },
     {
@@ -3215,7 +2774,7 @@
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 75.1,
+     "prob": 75.3,
      "probModel": null,
      "selection": "Rennes over 2.5",
      "status": "trial"
@@ -3226,18 +2785,18 @@
      "bookPrice": null,
      "drift": {
       "kind": "grid",
-      "move": -2.4,
+      "move": -1.6,
       "since": "2026-11-27T19:46:25Z"
      },
-     "ev": -5.3,
-     "gap": -0.5,
+     "ev": -5.5,
+     "gap": -0.6,
      "group": "Team goals",
      "key": "Team_goals_Rennes_over_0_5",
-     "minOdds": 1.4,
-     "odds": 1.2778,
-     "pMarket": 74.5,
+     "minOdds": 1.38,
+     "odds": 1.2632,
+     "pMarket": 75.4,
      "post": false,
-     "prob": 74.1,
+     "prob": 74.8,
      "probModel": 76.7,
      "selection": "Rennes over 0.5",
      "status": "active"
@@ -3253,9 +2812,9 @@
      "key": "Double_chance_Toulouse_or_Rennes",
      "minOdds": 1.4,
      "odds": null,
-     "pMarket": 73.8,
+     "pMarket": 73.9,
      "post": false,
-     "prob": 73.8,
+     "prob": 73.9,
      "probModel": 77.6,
      "selection": "Toulouse or Rennes",
      "status": "active"
@@ -3273,7 +2832,7 @@
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 70.9,
+     "prob": 71.1,
      "probModel": null,
      "selection": "Over 2.5",
      "status": "trial"
@@ -3297,24 +2856,6 @@
      "status": "trial"
     },
     {
-     "anchored": true,
-     "book": null,
-     "bookPrice": null,
-     "drift": null,
-     "ev": null,
-     "gap": 0.0,
-     "group": "Double chance",
-     "key": "Double_chance_Toulouse_or_draw",
-     "minOdds": 1.5,
-     "odds": null,
-     "pMarket": 69.1,
-     "post": false,
-     "prob": 69.1,
-     "probModel": 73.2,
-     "selection": "Toulouse or draw",
-     "status": "active"
-    },
-    {
      "anchored": null,
      "book": null,
      "bookPrice": null,
@@ -3333,6 +2874,24 @@
      "status": "trial"
     },
     {
+     "anchored": true,
+     "book": null,
+     "bookPrice": null,
+     "drift": null,
+     "ev": null,
+     "gap": 0.0,
+     "group": "Double chance",
+     "key": "Double_chance_Toulouse_or_draw",
+     "minOdds": 1.51,
+     "odds": null,
+     "pMarket": 68.4,
+     "post": false,
+     "prob": 68.4,
+     "probModel": 73.2,
+     "selection": "Toulouse or draw",
+     "status": "active"
+    },
+    {
      "anchored": null,
      "book": null,
      "bookPrice": null,
@@ -3341,11 +2900,11 @@
      "gap": null,
      "group": "Cards",
      "key": "Cards_Under_4_5",
-     "minOdds": 1.55,
+     "minOdds": 1.56,
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 68.4,
+     "prob": 68.2,
      "probModel": null,
      "selection": "Under 4.5",
      "status": "trial"
@@ -3359,11 +2918,11 @@
      "gap": null,
      "group": "Team corners",
      "key": "Team_corners_Toulouse_over_3_5",
-     "minOdds": 1.56,
+     "minOdds": 1.57,
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 67.9,
+     "prob": 67.5,
      "probModel": null,
      "selection": "Toulouse over 3.5",
      "status": "trial"
@@ -3426,16 +2985,20 @@
      "anchored": true,
      "book": null,
      "bookPrice": null,
-     "drift": null,
-     "ev": -3.9,
+     "drift": {
+      "kind": "price",
+      "move": -0.5,
+      "since": "2026-11-27T20:47:13Z"
+     },
+     "ev": -4.0,
      "gap": 0.0,
      "group": "Total goals",
      "key": "Total_goals_Under_3_5",
-     "minOdds": 1.62,
-     "odds": 1.5102,
-     "pMarket": 63.6,
+     "minOdds": 1.64,
+     "odds": 1.5263,
+     "pMarket": 62.9,
      "post": false,
-     "prob": 63.6,
+     "prob": 62.9,
      "probModel": 53.6,
      "selection": "Under 3.5",
      "status": "active"
@@ -3454,7 +3017,7 @@
      "pMarket": 62.4,
      "post": false,
      "prob": 62.4,
-     "probModel": 54.2,
+     "probModel": 54.1,
      "selection": "Over 8.5",
      "status": "trial"
     }
@@ -3494,7 +3057,7 @@
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 93.5,
+     "prob": 93.4,
      "probModel": null,
      "selection": "Under 6.5",
      "status": "trial"
@@ -3729,10 +3292,10 @@
      "group": "Total goals",
      "key": "Total_goals_Over_1_5",
      "minOdds": 1.4,
-     "odds": 1.304,
-     "pMarket": 73.7,
+     "odds": 1.3049,
+     "pMarket": 73.6,
      "post": false,
-     "prob": 73.7,
+     "prob": 73.6,
      "probModel": 77.8,
      "selection": "Over 1.5",
      "status": "active"
@@ -3765,10 +3328,10 @@
      "group": "Total goals",
      "key": "Total_goals_Under_3_5",
      "minOdds": 1.45,
-     "odds": 1.3484,
-     "pMarket": 71.2,
+     "odds": 1.3472,
+     "pMarket": 71.3,
      "post": false,
-     "prob": 71.2,
+     "prob": 71.3,
      "probModel": 68.9,
      "selection": "Under 3.5",
      "status": "active"
@@ -3796,12 +3359,12 @@
      "book": null,
      "bookPrice": null,
      "drift": null,
-     "ev": -5.1,
+     "ev": -5.2,
      "gap": -0.3,
      "group": "Team goals",
      "key": "Team_goals_Monaco_over_0_5",
      "minOdds": 1.48,
-     "odds": 1.3571,
+     "odds": 1.3559,
      "pMarket": 70.2,
      "post": false,
      "prob": 69.9,
@@ -3820,9 +3383,9 @@
      "key": "Double_chance_Lyon_or_draw",
      "minOdds": 1.49,
      "odds": null,
-     "pMarket": 69.4,
+     "pMarket": 69.3,
      "post": false,
-     "prob": 69.4,
+     "prob": 69.3,
      "probModel": 77.6,
      "selection": "Lyon or draw",
      "status": "active"
@@ -3912,7 +3475,7 @@
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 64.3,
+     "prob": 64.2,
      "probModel": null,
      "selection": "Lyon over 3.5",
      "status": "trial"
@@ -4569,14 +4132,14 @@
    "event": "Union Saint-Gilloise – Gent",
    "expected": {
     "away_goals": 1.38,
-    "cards": 3.18,
+    "cards": 3.2,
     "cardsModel": "v2",
     "corners": 10.6,
-    "corners_away": 3.87,
-    "corners_home": 6.98,
+    "corners_away": 3.9,
+    "corners_home": 6.87,
     "home_goals": 1.57,
-    "market_away_goals": 0.85,
-    "market_home_goals": 2.05,
+    "market_away_goals": 0.88,
+    "market_home_goals": 2.01,
     "setPieceModel": "v2"
    },
    "goalModel": "stats",
@@ -4596,7 +4159,7 @@
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 95.3,
+     "prob": 95.2,
      "probModel": null,
      "selection": "Under 6.5",
      "status": "trial"
@@ -4614,7 +4177,7 @@
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 93.2,
+     "prob": 93.0,
      "probModel": 94.1,
      "selection": "Over 0.5",
      "status": "active"
@@ -4628,11 +4191,11 @@
      "gap": null,
      "group": "Team corners",
      "key": "Team_corners_Union_Saint_Gilloise_over_2_5",
-     "minOdds": 1.12,
+     "minOdds": 1.13,
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 92.7,
+     "prob": 92.4,
      "probModel": null,
      "selection": "Union Saint-Gilloise over 2.5",
      "status": "trial"
@@ -4650,7 +4213,7 @@
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 89.3,
+     "prob": 89.0,
      "probModel": null,
      "selection": "Under 5.5",
      "status": "trial"
@@ -4695,16 +4258,20 @@
      "anchored": "grid",
      "book": null,
      "bookPrice": null,
-     "drift": null,
+     "drift": {
+      "kind": "grid",
+      "move": -0.6,
+      "since": "2026-11-27T19:46:25Z"
+     },
      "ev": null,
      "gap": null,
      "group": "Team goals",
      "key": "Team_goals_Union_Saint_Gilloise_over_0_5",
-     "minOdds": 1.2,
+     "minOdds": 1.21,
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 86.3,
+     "prob": 85.7,
      "probModel": 79.2,
      "selection": "Union Saint-Gilloise over 0.5",
      "status": "active"
@@ -4718,11 +4285,11 @@
      "gap": null,
      "group": "Team corners",
      "key": "Team_corners_Union_Saint_Gilloise_over_3_5",
-     "minOdds": 1.21,
+     "minOdds": 1.22,
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 86.3,
+     "prob": 85.7,
      "probModel": null,
      "selection": "Union Saint-Gilloise over 3.5",
      "status": "trial"
@@ -4736,13 +4303,35 @@
      "gap": 0.0,
      "group": "Double chance",
      "key": "Double_chance_Union_Saint_Gilloise_or_draw",
-     "minOdds": 1.21,
+     "minOdds": 1.22,
      "odds": null,
-     "pMarket": 85.5,
+     "pMarket": 84.6,
      "post": false,
-     "prob": 85.5,
+     "prob": 84.6,
      "probModel": 67.2,
      "selection": "Union Saint-Gilloise or draw",
+     "status": "active"
+    },
+    {
+     "anchored": true,
+     "book": null,
+     "bookPrice": null,
+     "drift": {
+      "kind": "price",
+      "move": 0.7,
+      "since": "2026-11-27T20:47:13Z"
+     },
+     "ev": -4.3,
+     "gap": 0.0,
+     "group": "Total goals",
+     "key": "Total_goals_Under_4_5",
+     "minOdds": 1.25,
+     "odds": 1.1565,
+     "pMarket": 82.8,
+     "post": false,
+     "prob": 82.8,
+     "probModel": 82.4,
+     "selection": "Under 4.5",
      "status": "active"
     },
     {
@@ -4762,24 +4351,6 @@
      "probModel": null,
      "selection": "Guilherme Smith 1+",
      "status": "trial"
-    },
-    {
-     "anchored": true,
-     "book": null,
-     "bookPrice": null,
-     "drift": null,
-     "ev": -4.3,
-     "gap": 0.0,
-     "group": "Total goals",
-     "key": "Total_goals_Under_4_5",
-     "minOdds": 1.26,
-     "odds": 1.1626,
-     "pMarket": 82.3,
-     "post": false,
-     "prob": 82.3,
-     "probModel": 82.4,
-     "selection": "Under 4.5",
-     "status": "active"
     },
     {
      "anchored": null,
@@ -4808,11 +4379,11 @@
      "gap": 0.0,
      "group": "Draw no bet",
      "key": "Draw_no_bet_Union_Saint_Gilloise",
-     "minOdds": 1.27,
+     "minOdds": 1.29,
      "odds": null,
-     "pMarket": 81.6,
+     "pMarket": 80.3,
      "post": false,
-     "prob": 81.6,
+     "prob": 80.3,
      "probModel": 55.8,
      "selection": "Union Saint-Gilloise",
      "status": "active"
@@ -4830,7 +4401,7 @@
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 79.8,
+     "prob": 79.4,
      "probModel": null,
      "selection": "Over 7.5",
      "status": "trial"
@@ -4844,11 +4415,11 @@
      "gap": 0.0,
      "group": "Double chance",
      "key": "Double_chance_Union_Saint_Gilloise_or_Gent",
-     "minOdds": 1.31,
+     "minOdds": 1.32,
      "odds": null,
-     "pMarket": 78.9,
+     "pMarket": 78.3,
      "post": false,
-     "prob": 78.9,
+     "prob": 78.3,
      "probModel": 74.2,
      "selection": "Union Saint-Gilloise or Gent",
      "status": "active"
@@ -4862,11 +4433,11 @@
      "gap": null,
      "group": "Cards",
      "key": "Cards_Under_4_5",
-     "minOdds": 1.34,
+     "minOdds": 1.35,
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 78.2,
+     "prob": 77.7,
      "probModel": null,
      "selection": "Under 4.5",
      "status": "trial"
@@ -4876,36 +4447,18 @@
      "book": null,
      "bookPrice": null,
      "drift": null,
-     "ev": -4.3,
+     "ev": -4.4,
      "gap": 0.0,
      "group": "Total goals",
      "key": "Total_goals_Over_1_5",
-     "minOdds": 1.34,
-     "odds": 1.2404,
-     "pMarket": 77.1,
+     "minOdds": 1.35,
+     "odds": 1.2475,
+     "pMarket": 76.7,
      "post": false,
-     "prob": 77.1,
+     "prob": 76.7,
      "probModel": 79.9,
      "selection": "Over 1.5",
      "status": "active"
-    },
-    {
-     "anchored": null,
-     "book": null,
-     "bookPrice": null,
-     "drift": null,
-     "ev": null,
-     "gap": null,
-     "group": "Team corners",
-     "key": "Team_corners_Union_Saint_Gilloise_over_4_5",
-     "minOdds": 1.37,
-     "odds": null,
-     "pMarket": null,
-     "post": false,
-     "prob": 76.9,
-     "probModel": null,
-     "selection": "Union Saint-Gilloise over 4.5",
-     "status": "trial"
     },
     {
      "anchored": null,
@@ -4932,13 +4485,31 @@
      "drift": null,
      "ev": null,
      "gap": null,
-     "group": "Corners",
-     "key": "Corners_Under_12_5",
-     "minOdds": 1.48,
+     "group": "Team corners",
+     "key": "Team_corners_Union_Saint_Gilloise_over_4_5",
+     "minOdds": 1.39,
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 71.5,
+     "prob": 75.9,
+     "probModel": null,
+     "selection": "Union Saint-Gilloise over 4.5",
+     "status": "trial"
+    },
+    {
+     "anchored": null,
+     "book": null,
+     "bookPrice": null,
+     "drift": null,
+     "ev": null,
+     "gap": null,
+     "group": "Corners",
+     "key": "Corners_Under_12_5",
+     "minOdds": 1.47,
+     "odds": null,
+     "pMarket": null,
+     "post": false,
+     "prob": 71.9,
      "probModel": null,
      "selection": "Under 12.5",
      "status": "trial"
@@ -4952,11 +4523,11 @@
      "gap": null,
      "group": "Team corners",
      "key": "Team_corners_Gent_over_2_5",
-     "minOdds": 1.5,
+     "minOdds": 1.49,
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 70.5,
+     "prob": 71.0,
      "probModel": null,
      "selection": "Gent over 2.5",
      "status": "trial"
@@ -4970,11 +4541,11 @@
      "gap": null,
      "group": "Corners",
      "key": "Corners_Over_8_5",
-     "minOdds": 1.51,
+     "minOdds": 1.52,
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 70.1,
+     "prob": 69.8,
      "probModel": null,
      "selection": "Over 8.5",
      "status": "trial"
@@ -4983,16 +4554,20 @@
      "anchored": true,
      "book": null,
      "bookPrice": null,
-     "drift": null,
+     "drift": {
+      "kind": "price",
+      "move": 0.7,
+      "since": "2026-11-27T20:47:13Z"
+     },
      "ev": -4.3,
      "gap": 0.0,
      "group": "Total goals",
      "key": "Total_goals_Under_3_5",
-     "minOdds": 1.55,
-     "odds": 1.4348,
-     "pMarket": 66.7,
+     "minOdds": 1.54,
+     "odds": 1.4237,
+     "pMarket": 67.2,
      "post": false,
-     "prob": 66.7,
+     "prob": 67.2,
      "probModel": 66.0,
      "selection": "Under 3.5",
      "status": "active"
@@ -5022,24 +4597,6 @@
      "drift": null,
      "ev": null,
      "gap": null,
-     "group": "Team corners",
-     "key": "Team_corners_Union_Saint_Gilloise_over_5_5",
-     "minOdds": 1.64,
-     "odds": null,
-     "pMarket": null,
-     "post": false,
-     "prob": 65.1,
-     "probModel": null,
-     "selection": "Union Saint-Gilloise over 5.5",
-     "status": "trial"
-    },
-    {
-     "anchored": null,
-     "book": null,
-     "bookPrice": null,
-     "drift": null,
-     "ev": null,
-     "gap": null,
      "group": "Player shots",
      "key": "Player_shots_Josu_Vergara_2_",
      "minOdds": 1.64,
@@ -5052,19 +4609,41 @@
      "status": "trial"
     },
     {
-     "anchored": true,
+     "anchored": null,
      "book": null,
      "bookPrice": null,
      "drift": null,
-     "ev": -4.0,
+     "ev": null,
+     "gap": null,
+     "group": "Team corners",
+     "key": "Team_corners_Union_Saint_Gilloise_over_5_5",
+     "minOdds": 1.67,
+     "odds": null,
+     "pMarket": null,
+     "post": false,
+     "prob": 63.9,
+     "probModel": null,
+     "selection": "Union Saint-Gilloise over 5.5",
+     "status": "trial"
+    },
+    {
+     "anchored": true,
+     "book": null,
+     "bookPrice": null,
+     "drift": {
+      "kind": "price",
+      "move": -1.4,
+      "since": "2026-11-27T20:47:13Z"
+     },
+     "ev": -3.9,
      "gap": 0.0,
      "group": "Match result",
      "key": "Match_result_Union_Saint_Gilloise",
-     "minOdds": 1.6,
-     "odds": 1.4902,
-     "pMarket": 64.4,
+     "minOdds": 1.64,
+     "odds": 1.5291,
+     "pMarket": 62.8,
      "post": false,
-     "prob": 64.4,
+     "prob": 62.8,
      "probModel": 41.4,
      "selection": "Union Saint-Gilloise",
      "status": "active"
@@ -5078,11 +4657,11 @@
      "gap": null,
      "group": "Corners",
      "key": "Corners_Under_11_5",
-     "minOdds": 1.72,
+     "minOdds": 1.71,
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 62.1,
+     "prob": 62.6,
      "probModel": null,
      "selection": "Under 11.5",
      "status": "trial"
@@ -5096,11 +4675,11 @@
      "gap": null,
      "group": "Cards",
      "key": "Cards_Over_2_5",
-     "minOdds": 1.75,
+     "minOdds": 1.74,
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 61.0,
+     "prob": 61.5,
      "probModel": null,
      "selection": "Over 2.5",
      "status": "trial"
@@ -5112,15 +4691,15 @@
      "drift": null,
      "ev": null,
      "gap": null,
-     "group": "Cards",
-     "key": "Cards_Under_3_5",
+     "group": "Player shots",
+     "key": "Player_shots_Tiago_Ara_jo_1_",
      "minOdds": 1.76,
      "odds": null,
      "pMarket": null,
      "post": false,
      "prob": 60.9,
      "probModel": null,
-     "selection": "Under 3.5",
+     "selection": "Tiago Araújo 1+",
      "status": "trial"
     }
    ],
@@ -5912,7 +5491,7 @@
     "cardsModel": "v2",
     "corners": 10.0,
     "corners_away": 3.24,
-    "corners_home": 7.36,
+    "corners_home": 7.37,
     "home_goals": 2.14,
     "market_away_goals": 0.62,
     "market_home_goals": 2.56,
@@ -5987,9 +5566,9 @@
      "key": "Double_chance_Fenerbahce_or_draw",
      "minOdds": 1.12,
      "odds": null,
-     "pMarket": 92.5,
+     "pMarket": 92.6,
      "post": false,
-     "prob": 92.5,
+     "prob": 92.6,
      "probModel": 83.8,
      "selection": "Fenerbahce or draw",
      "status": "active"
@@ -6061,7 +5640,7 @@
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 88.2,
+     "prob": 88.3,
      "probModel": null,
      "selection": "Fenerbahce over 3.5",
      "status": "trial"
@@ -6113,9 +5692,9 @@
      "key": "Double_chance_Fenerbahce_or_Erzurumspor",
      "minOdds": 1.2,
      "odds": null,
-     "pMarket": 85.8,
+     "pMarket": 85.9,
      "post": false,
-     "prob": 85.8,
+     "prob": 85.9,
      "probModel": 79.0,
      "selection": "Fenerbahce or Erzurumspor",
      "status": "active"
@@ -6170,10 +5749,10 @@
      "group": "Total goals",
      "key": "Total_goals_Over_1_5",
      "minOdds": 1.28,
-     "odds": 1.1764,
-     "pMarket": 80.8,
+     "odds": 1.1754,
+     "pMarket": 80.9,
      "post": false,
-     "prob": 80.8,
+     "prob": 80.9,
      "probModel": 82.7,
      "selection": "Over 1.5",
      "status": "active"
@@ -6220,18 +5799,18 @@
      "bookPrice": null,
      "drift": {
       "kind": "price",
-      "move": 0.5,
+      "move": 0.6,
       "since": "2026-11-27T20:47:13Z"
      },
-     "ev": -4.5,
+     "ev": -4.4,
      "gap": 0.0,
      "group": "Match result",
      "key": "Match_result_Fenerbahce",
      "minOdds": 1.32,
-     "odds": 1.2193,
-     "pMarket": 78.3,
+     "odds": 1.2183,
+     "pMarket": 78.5,
      "post": false,
-     "prob": 78.3,
+     "prob": 78.5,
      "probModel": 62.7,
      "selection": "Fenerbahce",
      "status": "active"
@@ -6242,10 +5821,10 @@
      "bookPrice": null,
      "drift": {
       "kind": "price",
-      "move": 1.2,
+      "move": 1.1,
       "since": "2026-11-27T20:47:13Z"
      },
-     "ev": -4.9,
+     "ev": -5.0,
      "gap": 0.0,
      "group": "Total goals",
      "key": "Total_goals_Under_4_5",
@@ -6271,7 +5850,7 @@
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 76.8,
+     "prob": 76.7,
      "probModel": null,
      "selection": "Under 12.5",
      "status": "trial"
@@ -6353,13 +5932,13 @@
      "book": null,
      "bookPrice": null,
      "drift": null,
-     "ev": -7.4,
-     "gap": -2.0,
+     "ev": -7.6,
+     "gap": -2.2,
      "group": "Team goals",
      "key": "Team_goals_Fenerbahce_over_1_5",
      "minOdds": 1.45,
-     "odds": 1.2994,
-     "pMarket": 73.3,
+     "odds": 1.2967,
+     "pMarket": 73.4,
      "post": false,
      "prob": 71.3,
      "probModel": 63.0,
@@ -6379,7 +5958,7 @@
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 69.1,
+     "prob": 69.2,
      "probModel": null,
      "selection": "Fenerbahce over 5.5",
      "status": "trial"
@@ -6397,7 +5976,7 @@
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 68.1,
+     "prob": 68.0,
      "probModel": null,
      "selection": "Under 11.5",
      "status": "trial"
@@ -6420,7 +5999,7 @@
      "pMarket": 62.1,
      "post": false,
      "prob": 62.1,
-     "probModel": 57.9,
+     "probModel": 57.8,
      "selection": "Under 10.5",
      "status": "trial"
     },
@@ -6452,6 +6031,28 @@
      "bookPrice": null,
      "drift": {
       "kind": "price",
+      "move": -1.1,
+      "since": "2026-11-27T20:47:13Z"
+     },
+     "ev": -4.5,
+     "gap": 0.0,
+     "group": "Total goals",
+     "key": "Total_goals_Over_2_5",
+     "minOdds": 1.7,
+     "odds": 1.5682,
+     "pMarket": 60.9,
+     "post": false,
+     "prob": 60.9,
+     "probModel": 60.8,
+     "selection": "Over 2.5",
+     "status": "active"
+    },
+    {
+     "anchored": true,
+     "book": null,
+     "bookPrice": null,
+     "drift": {
+      "kind": "price",
       "move": 1.3,
       "since": "2026-11-27T20:47:13Z"
      },
@@ -6466,28 +6067,6 @@
      "prob": 60.9,
      "probModel": 61.5,
      "selection": "Under 3.5",
-     "status": "active"
-    },
-    {
-     "anchored": true,
-     "book": null,
-     "bookPrice": null,
-     "drift": {
-      "kind": "price",
-      "move": -1.1,
-      "since": "2026-11-27T20:47:13Z"
-     },
-     "ev": -4.4,
-     "gap": 0.0,
-     "group": "Total goals",
-     "key": "Total_goals_Over_2_5",
-     "minOdds": 1.7,
-     "odds": 1.5714,
-     "pMarket": 60.8,
-     "post": false,
-     "prob": 60.8,
-     "probModel": 60.8,
-     "selection": "Over 2.5",
      "status": "active"
     }
    ],
@@ -7653,14 +7232,14 @@
    "event": "Auxerre – Marseille",
    "expected": {
     "away_goals": 1.4,
-    "cards": 3.37,
+    "cards": 3.38,
     "cardsModel": "v2",
     "corners": 9.0,
-    "corners_away": 5.08,
-    "corners_home": 3.99,
+    "corners_away": 5.06,
+    "corners_home": 4.01,
     "home_goals": 1.42,
     "market_away_goals": 1.76,
-    "market_home_goals": 1.27,
+    "market_home_goals": 1.29,
     "setPieceModel": "v2"
    },
    "goalModel": "stats",
@@ -7680,7 +7259,7 @@
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 94.0,
+     "prob": 93.9,
      "probModel": null,
      "selection": "Under 6.5",
      "status": "trial"
@@ -7698,7 +7277,7 @@
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 93.7,
+     "prob": 93.8,
      "probModel": 93.3,
      "selection": "Over 0.5",
      "status": "active"
@@ -7788,7 +7367,7 @@
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 86.9,
+     "prob": 86.8,
      "probModel": null,
      "selection": "Under 5.5",
      "status": "trial"
@@ -7820,11 +7399,11 @@
      "gap": null,
      "group": "Team corners",
      "key": "Team_corners_Marseille_over_2_5",
-     "minOdds": 1.25,
+     "minOdds": 1.26,
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 83.5,
+     "prob": 83.3,
      "probModel": null,
      "selection": "Marseille over 2.5",
      "status": "trial"
@@ -7878,7 +7457,7 @@
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 80.4,
+     "prob": 80.1,
      "probModel": 84.6,
      "selection": "Under 4.5",
      "status": "active"
@@ -7892,11 +7471,11 @@
      "gap": null,
      "group": "Total goals",
      "key": "Total_goals_Over_1_5",
-     "minOdds": 1.3,
+     "minOdds": 1.29,
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 79.6,
+     "prob": 79.9,
      "probModel": 77.8,
      "selection": "Over 1.5",
      "status": "active"
@@ -7928,11 +7507,11 @@
      "gap": null,
      "group": "Cards",
      "key": "Cards_Under_4_5",
-     "minOdds": 1.41,
+     "minOdds": 1.42,
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 74.7,
+     "prob": 74.5,
      "probModel": null,
      "selection": "Under 4.5",
      "status": "trial"
@@ -7966,9 +7545,9 @@
      "key": "Double_chance_Marseille_or_draw",
      "minOdds": 1.41,
      "odds": null,
-     "pMarket": 73.5,
+     "pMarket": 73.1,
      "post": false,
-     "prob": 73.5,
+     "prob": 73.1,
      "probModel": 62.8,
      "selection": "Marseille or draw",
      "status": "active"
@@ -7986,7 +7565,7 @@
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 72.2,
+     "prob": 72.4,
      "probModel": null,
      "selection": "Auxerre over 2.5",
      "status": "trial"
@@ -7995,16 +7574,20 @@
      "anchored": "grid",
      "book": null,
      "bookPrice": null,
-     "drift": null,
-     "ev": -5.5,
+     "drift": {
+      "kind": "grid",
+      "move": 0.7,
+      "since": "2026-11-27T19:46:25Z"
+     },
+     "ev": -5.4,
      "gap": -0.5,
      "group": "Team goals",
      "key": "Team_goals_Auxerre_over_0_5",
-     "minOdds": 1.45,
-     "odds": 1.33,
-     "pMarket": 71.6,
+     "minOdds": 1.44,
+     "odds": 1.3215,
+     "pMarket": 72.1,
      "post": false,
-     "prob": 71.1,
+     "prob": 71.6,
      "probModel": 75.8,
      "selection": "Auxerre over 0.5",
      "status": "active"
@@ -8022,7 +7605,7 @@
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 70.3,
+     "prob": 70.1,
      "probModel": null,
      "selection": "Marseille over 3.5",
      "status": "trial"
@@ -8130,9 +7713,27 @@
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 65.6,
+     "prob": 65.5,
      "probModel": null,
      "selection": "Over 7.5",
+     "status": "trial"
+    },
+    {
+     "anchored": null,
+     "book": null,
+     "bookPrice": null,
+     "drift": null,
+     "ev": null,
+     "gap": null,
+     "group": "Cards",
+     "key": "Cards_Over_2_5",
+     "minOdds": 1.64,
+     "odds": null,
+     "pMarket": null,
+     "post": false,
+     "prob": 65.0,
+     "probModel": null,
+     "selection": "Over 2.5",
      "status": "trial"
     },
     {
@@ -8160,24 +7761,6 @@
      "drift": null,
      "ev": null,
      "gap": null,
-     "group": "Cards",
-     "key": "Cards_Over_2_5",
-     "minOdds": 1.64,
-     "odds": null,
-     "pMarket": null,
-     "post": false,
-     "prob": 64.9,
-     "probModel": null,
-     "selection": "Over 2.5",
-     "status": "trial"
-    },
-    {
-     "anchored": null,
-     "book": null,
-     "bookPrice": null,
-     "drift": null,
-     "ev": null,
-     "gap": null,
      "group": "Player shots on target",
      "key": "Player_shots_on_target_Amine_Gouiri_1_",
      "minOdds": 1.65,
@@ -8194,15 +7777,15 @@
      "book": null,
      "bookPrice": null,
      "drift": null,
-     "ev": -3.4,
+     "ev": -3.5,
      "gap": 0.0,
      "group": "Total goals",
      "key": "Total_goals_Under_3_5",
-     "minOdds": 1.62,
-     "odds": 1.5102,
-     "pMarket": 64.0,
+     "minOdds": 1.63,
+     "odds": 1.5181,
+     "pMarket": 63.6,
      "post": false,
-     "prob": 64.0,
+     "prob": 63.6,
      "probModel": 68.9,
      "selection": "Under 3.5",
      "status": "active"
@@ -9518,8 +9101,8 @@
     "cards": 5.06,
     "cardsModel": "v2",
     "corners": 9.6,
-    "corners_away": 3.64,
-    "corners_home": 6.12,
+    "corners_away": 3.65,
+    "corners_home": 6.11,
     "home_goals": 1.96,
     "market_away_goals": 0.95,
     "market_home_goals": 1.96,
@@ -9628,7 +9211,7 @@
      "gap": 0.0,
      "group": "Double chance",
      "key": "Double_chance_Almeria_or_draw",
-     "minOdds": 1.25,
+     "minOdds": 1.26,
      "odds": null,
      "pMarket": 82.4,
      "post": false,
@@ -9884,36 +9467,14 @@
      "gap": null,
      "group": "Cards",
      "key": "Cards_Under_5_5",
-     "minOdds": 1.76,
+     "minOdds": 1.77,
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 60.7,
+     "prob": 60.6,
      "probModel": null,
      "selection": "Under 5.5",
      "status": "trial"
-    },
-    {
-     "anchored": true,
-     "book": null,
-     "bookPrice": null,
-     "drift": {
-      "kind": "price",
-      "move": -0.8,
-      "since": "2026-11-28T19:39:24Z"
-     },
-     "ev": -3.9,
-     "gap": 0.0,
-     "group": "Match result",
-     "key": "Match_result_Almeria",
-     "minOdds": 1.71,
-     "odds": 1.5952,
-     "pMarket": 60.3,
-     "post": false,
-     "prob": 60.3,
-     "probModel": 57.2,
-     "selection": "Almeria",
-     "status": "active"
     },
     {
      "anchored": null,
@@ -9932,6 +9493,28 @@
      "probModel": null,
      "selection": "Over 8.5",
      "status": "trial"
+    },
+    {
+     "anchored": true,
+     "book": null,
+     "bookPrice": null,
+     "drift": {
+      "kind": "price",
+      "move": -0.9,
+      "since": "2026-11-28T19:39:24Z"
+     },
+     "ev": -4.0,
+     "gap": 0.0,
+     "group": "Match result",
+     "key": "Match_result_Almeria",
+     "minOdds": 1.72,
+     "odds": 1.5952,
+     "pMarket": 60.2,
+     "post": false,
+     "prob": 60.2,
+     "probModel": 57.2,
+     "selection": "Almeria",
+     "status": "active"
     }
    ],
    "sport": "football",
@@ -10505,13 +10088,13 @@
    "event": "Real Sociedad – Sevilla",
    "expected": {
     "away_goals": 1.34,
-    "cards": 4.62,
+    "cards": 4.63,
     "cardsModel": "v2",
     "corners": 9.6,
     "corners_away": 3.98,
-    "corners_home": 5.44,
+    "corners_home": 5.43,
     "home_goals": 1.51,
-    "market_away_goals": 1.23,
+    "market_away_goals": 1.24,
     "market_home_goals": 1.62,
     "setPieceModel": "v2"
    },
@@ -10739,20 +10322,16 @@
      "anchored": "grid",
      "book": null,
      "bookPrice": null,
-     "drift": {
-      "kind": "grid",
-      "move": 0.5,
-      "since": "2026-11-27T20:47:13Z"
-     },
-     "ev": -4.6,
-     "gap": 0.1,
+     "drift": null,
+     "ev": -4.7,
+     "gap": 0.0,
      "group": "Team goals",
      "key": "Team_goals_Real_Sociedad_over_0_5",
      "minOdds": 1.3,
      "odds": 1.2016,
      "pMarket": 79.3,
      "post": false,
-     "prob": 79.4,
+     "prob": 79.3,
      "probModel": 78.0,
      "selection": "Real Sociedad over 0.5",
      "status": "active"
@@ -10776,24 +10355,6 @@
      "status": "active"
     },
     {
-     "anchored": true,
-     "book": null,
-     "bookPrice": null,
-     "drift": null,
-     "ev": null,
-     "gap": 0.0,
-     "group": "Double chance",
-     "key": "Double_chance_Real_Sociedad_or_Sevilla",
-     "minOdds": 1.39,
-     "odds": null,
-     "pMarket": 74.4,
-     "post": false,
-     "prob": 74.4,
-     "probModel": 73.7,
-     "selection": "Real Sociedad or Sevilla",
-     "status": "active"
-    },
-    {
      "anchored": null,
      "book": null,
      "bookPrice": null,
@@ -10810,6 +10371,24 @@
      "probModel": null,
      "selection": "Real Sociedad over 3.5",
      "status": "trial"
+    },
+    {
+     "anchored": true,
+     "book": null,
+     "bookPrice": null,
+     "drift": null,
+     "ev": null,
+     "gap": 0.0,
+     "group": "Double chance",
+     "key": "Double_chance_Real_Sociedad_or_Sevilla",
+     "minOdds": 1.39,
+     "odds": null,
+     "pMarket": 74.2,
+     "post": false,
+     "prob": 74.2,
+     "probModel": 73.7,
+     "selection": "Real Sociedad or Sevilla",
+     "status": "active"
     },
     {
      "anchored": null,
@@ -10866,6 +10445,24 @@
      "status": "trial"
     },
     {
+     "anchored": true,
+     "book": null,
+     "bookPrice": null,
+     "drift": null,
+     "ev": null,
+     "gap": 0.0,
+     "group": "Double chance",
+     "key": "Double_chance_Real_Sociedad_or_draw",
+     "minOdds": 1.45,
+     "odds": null,
+     "pMarket": 71.4,
+     "post": false,
+     "prob": 71.4,
+     "probModel": 67.0,
+     "selection": "Real Sociedad or draw",
+     "status": "active"
+    },
+    {
      "anchored": null,
      "book": null,
      "bookPrice": null,
@@ -10884,37 +10481,19 @@
      "status": "trial"
     },
     {
-     "anchored": true,
-     "book": null,
-     "bookPrice": null,
-     "drift": null,
-     "ev": null,
-     "gap": 0.0,
-     "group": "Double chance",
-     "key": "Double_chance_Real_Sociedad_or_draw",
-     "minOdds": 1.45,
-     "odds": null,
-     "pMarket": 71.3,
-     "post": false,
-     "prob": 71.3,
-     "probModel": 67.0,
-     "selection": "Real Sociedad or draw",
-     "status": "active"
-    },
-    {
      "anchored": "grid",
      "book": null,
      "bookPrice": null,
      "drift": null,
-     "ev": -5.6,
-     "gap": -0.6,
+     "ev": -5.4,
+     "gap": -0.5,
      "group": "Team goals",
      "key": "Team_goals_Sevilla_over_0_5",
      "minOdds": 1.47,
      "odds": 1.3472,
      "pMarket": 70.7,
      "post": false,
-     "prob": 70.1,
+     "prob": 70.2,
      "probModel": 73.9,
      "selection": "Sevilla over 0.5",
      "status": "active"
@@ -10938,24 +10517,6 @@
      "status": "trial"
     },
     {
-     "anchored": null,
-     "book": null,
-     "bookPrice": null,
-     "drift": null,
-     "ev": null,
-     "gap": null,
-     "group": "Cards",
-     "key": "Cards_Under_5_5",
-     "minOdds": 1.56,
-     "odds": null,
-     "pMarket": null,
-     "post": false,
-     "prob": 68.0,
-     "probModel": null,
-     "selection": "Under 5.5",
-     "status": "trial"
-    },
-    {
      "anchored": true,
      "book": null,
      "bookPrice": null,
@@ -10972,6 +10533,24 @@
      "probModel": 67.9,
      "selection": "Under 3.5",
      "status": "active"
+    },
+    {
+     "anchored": null,
+     "book": null,
+     "bookPrice": null,
+     "drift": null,
+     "ev": null,
+     "gap": null,
+     "group": "Cards",
+     "key": "Cards_Under_5_5",
+     "minOdds": 1.56,
+     "odds": null,
+     "pMarket": null,
+     "post": false,
+     "prob": 67.9,
+     "probModel": null,
+     "selection": "Under 5.5",
+     "status": "trial"
     },
     {
      "anchored": null,
@@ -12315,13 +11894,13 @@
       "move": -0.5,
       "since": "2026-11-27T19:46:25Z"
      },
-     "ev": -5.4,
-     "gap": -0.5,
+     "ev": -5.3,
+     "gap": -0.4,
      "group": "Team goals",
      "key": "Team_goals_Fulham_over_0_5",
      "minOdds": 1.42,
-     "odds": 1.2994,
-     "pMarket": 73.3,
+     "odds": 1.3003,
+     "pMarket": 73.2,
      "post": false,
      "prob": 72.8,
      "probModel": 77.7,
@@ -12892,9 +12471,9 @@
      "key": "Double_chance_Freiburg_or_RB_Leipzig",
      "minOdds": 1.37,
      "odds": null,
-     "pMarket": 75.4,
+     "pMarket": 75.3,
      "post": false,
-     "prob": 75.4,
+     "prob": 75.3,
      "probModel": 75.9,
      "selection": "Freiburg or RB Leipzig",
      "status": "active"
@@ -13667,24 +13246,6 @@
      "status": "active"
     },
     {
-     "anchored": null,
-     "book": null,
-     "bookPrice": null,
-     "drift": null,
-     "ev": null,
-     "gap": null,
-     "group": "Cards",
-     "key": "Cards_Over_2_5",
-     "minOdds": 1.65,
-     "odds": null,
-     "pMarket": null,
-     "post": false,
-     "prob": 64.7,
-     "probModel": null,
-     "selection": "Over 2.5",
-     "status": "trial"
-    },
-    {
      "anchored": true,
      "book": null,
      "bookPrice": null,
@@ -13694,12 +13255,30 @@
      "group": "Corners",
      "key": "Corners_Under_10_5",
      "minOdds": 1.67,
-     "odds": 1.5181,
-     "pMarket": 61.9,
+     "odds": 1.5208,
+     "pMarket": 61.8,
      "post": false,
-     "prob": 61.9,
+     "prob": 61.8,
      "probModel": 64.1,
      "selection": "Under 10.5",
+     "status": "trial"
+    },
+    {
+     "anchored": true,
+     "book": null,
+     "bookPrice": null,
+     "drift": null,
+     "ev": -5.9,
+     "gap": 0.0,
+     "group": "Corners",
+     "key": "Corners_Over_8_5",
+     "minOdds": 1.72,
+     "odds": 1.5682,
+     "pMarket": 60.0,
+     "post": false,
+     "prob": 60.0,
+     "probModel": 58.8,
+     "selection": "Over 8.5",
      "status": "trial"
     }
    ],
@@ -13715,7 +13294,7 @@
     "cardsModel": "v2",
     "corners": 9.7,
     "corners_away": 5.95,
-    "corners_home": 3.89,
+    "corners_home": 3.88,
     "home_goals": 1.27,
     "market_away_goals": 2.04,
     "market_home_goals": 1.13,
@@ -13792,7 +13371,7 @@
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 88.8,
+     "prob": 88.9,
      "probModel": null,
      "selection": "Napoli over 2.5",
      "status": "trial"
@@ -13906,6 +13485,24 @@
      "status": "active"
     },
     {
+     "anchored": true,
+     "book": null,
+     "bookPrice": null,
+     "drift": null,
+     "ev": null,
+     "gap": 0.0,
+     "group": "Double chance",
+     "key": "Double_chance_Napoli_or_draw",
+     "minOdds": 1.3,
+     "odds": null,
+     "pMarket": 79.7,
+     "post": false,
+     "prob": 79.7,
+     "probModel": 72.4,
+     "selection": "Napoli or draw",
+     "status": "active"
+    },
+    {
      "anchored": null,
      "book": null,
      "bookPrice": null,
@@ -13918,28 +13515,28 @@
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 79.7,
+     "prob": 79.6,
      "probModel": null,
      "selection": "Under 12.5",
      "status": "trial"
     },
     {
-     "anchored": true,
+     "anchored": null,
      "book": null,
      "bookPrice": null,
      "drift": null,
      "ev": null,
-     "gap": 0.0,
-     "group": "Double chance",
-     "key": "Double_chance_Napoli_or_draw",
-     "minOdds": 1.3,
+     "gap": null,
+     "group": "Team corners",
+     "key": "Team_corners_Napoli_over_3_5",
+     "minOdds": 1.32,
      "odds": null,
-     "pMarket": 79.6,
+     "pMarket": null,
      "post": false,
-     "prob": 79.6,
-     "probModel": 72.4,
-     "selection": "Napoli or draw",
-     "status": "active"
+     "prob": 79.3,
+     "probModel": null,
+     "selection": "Napoli over 3.5",
+     "status": "trial"
     },
     {
      "anchored": null,
@@ -13957,24 +13554,6 @@
      "prob": 79.3,
      "probModel": null,
      "selection": "Scott McTominay 2+",
-     "status": "trial"
-    },
-    {
-     "anchored": null,
-     "book": null,
-     "bookPrice": null,
-     "drift": null,
-     "ev": null,
-     "gap": null,
-     "group": "Team corners",
-     "key": "Team_corners_Napoli_over_3_5",
-     "minOdds": 1.33,
-     "odds": null,
-     "pMarket": null,
-     "post": false,
-     "prob": 79.2,
-     "probModel": null,
-     "selection": "Napoli over 3.5",
      "status": "trial"
     },
     {
@@ -14004,11 +13583,11 @@
      "gap": 0.0,
      "group": "Double chance",
      "key": "Double_chance_Sassuolo_or_Napoli",
-     "minOdds": 1.33,
+     "minOdds": 1.32,
      "odds": null,
-     "pMarket": 78.0,
+     "pMarket": 78.1,
      "post": false,
-     "prob": 78.0,
+     "prob": 78.1,
      "probModel": 75.1,
      "selection": "Sassuolo or Napoli",
      "status": "active"
@@ -14060,9 +13639,9 @@
      "key": "Draw_no_bet_Napoli",
      "minOdds": 1.4,
      "odds": null,
-     "pMarket": 73.8,
+     "pMarket": 74.0,
      "post": false,
-     "prob": 73.8,
+     "prob": 74.0,
      "probModel": 63.3,
      "selection": "Napoli",
      "status": "active"
@@ -14080,7 +13659,7 @@
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 72.4,
+     "prob": 72.5,
      "probModel": null,
      "selection": "Over 7.5",
      "status": "trial"
@@ -14112,11 +13691,11 @@
      "gap": null,
      "group": "Team corners",
      "key": "Team_corners_Sassuolo_over_2_5",
-     "minOdds": 1.49,
+     "minOdds": 1.5,
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 70.8,
+     "prob": 70.7,
      "probModel": null,
      "selection": "Sassuolo over 2.5",
      "status": "trial"
@@ -14180,13 +13759,13 @@
      "book": null,
      "bookPrice": null,
      "drift": null,
-     "ev": -5.1,
-     "gap": -0.3,
+     "ev": -5.0,
+     "gap": -0.2,
      "group": "Team goals",
      "key": "Team_goals_Sassuolo_over_0_5",
      "minOdds": 1.54,
-     "odds": 1.4115,
-     "pMarket": 67.5,
+     "odds": 1.4132,
+     "pMarket": 67.4,
      "post": false,
      "prob": 67.2,
      "probModel": 72.0,
@@ -15917,11 +15496,11 @@
      "gap": 0.0,
      "group": "Corners",
      "key": "Corners_Under_11_5",
-     "minOdds": 1.68,
-     "odds": 1.5102,
-     "pMarket": 61.7,
+     "minOdds": 1.67,
+     "odds": 1.5051,
+     "pMarket": 61.8,
      "post": false,
-     "prob": 61.7,
+     "prob": 61.8,
      "probModel": 68.0,
      "selection": "Under 11.5",
      "status": "trial"
@@ -15953,14 +15532,14 @@
    "event": "NEC Nijmegen – FC Twente",
    "expected": {
     "away_goals": 1.97,
-    "cards": 2.83,
+    "cards": 2.81,
     "cardsModel": "v2",
-    "corners": 9.9,
-    "corners_away": 5.22,
-    "corners_home": 4.65,
+    "corners": 10.0,
+    "corners_away": 5.29,
+    "corners_home": 4.61,
     "home_goals": 1.27,
-    "market_away_goals": 2.21,
-    "market_home_goals": 1.45,
+    "market_away_goals": 2.26,
+    "market_home_goals": 1.43,
     "setPieceModel": "v2"
    },
    "goalModel": "stats",
@@ -15980,7 +15559,7 @@
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 96.3,
+     "prob": 96.4,
      "probModel": 95.5,
      "selection": "Over 0.5",
      "status": "active"
@@ -15998,7 +15577,7 @@
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 92.9,
+     "prob": 93.0,
      "probModel": null,
      "selection": "Under 5.5",
      "status": "trial"
@@ -16009,7 +15588,7 @@
      "bookPrice": null,
      "drift": {
       "kind": "grid",
-      "move": 0.6,
+      "move": 1.0,
       "since": "2026-11-27T19:46:25Z"
      },
      "ev": null,
@@ -16020,7 +15599,7 @@
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 88.2,
+     "prob": 88.6,
      "probModel": 86.0,
      "selection": "FC Twente over 0.5",
      "status": "active"
@@ -16049,7 +15628,7 @@
      "bookPrice": null,
      "drift": {
       "kind": "price",
-      "move": 0.9,
+      "move": 1.1,
       "since": "2026-11-27T20:47:13Z"
      },
      "ev": -4.0,
@@ -16057,10 +15636,10 @@
      "group": "Total goals",
      "key": "Total_goals_Over_1_5",
      "minOdds": 1.19,
-     "odds": 1.1045,
-     "pMarket": 86.9,
+     "odds": 1.1025,
+     "pMarket": 87.0,
      "post": false,
-     "prob": 86.9,
+     "prob": 87.0,
      "probModel": 84.0,
      "selection": "Over 1.5",
      "status": "active"
@@ -16092,11 +15671,11 @@
      "gap": null,
      "group": "Team corners",
      "key": "Team_corners_FC_Twente_over_2_5",
-     "minOdds": 1.24,
+     "minOdds": 1.23,
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 84.5,
+     "prob": 85.0,
      "probModel": null,
      "selection": "FC Twente over 2.5",
      "status": "trial"
@@ -16110,11 +15689,11 @@
      "gap": null,
      "group": "Cards",
      "key": "Cards_Under_4_5",
-     "minOdds": 1.25,
+     "minOdds": 1.24,
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 84.0,
+     "prob": 84.3,
      "probModel": null,
      "selection": "Under 4.5",
      "status": "trial"
@@ -16168,7 +15747,7 @@
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 79.7,
+     "prob": 79.3,
      "probModel": null,
      "selection": "NEC Nijmegen over 2.5",
      "status": "trial"
@@ -16182,11 +15761,11 @@
      "gap": 0.0,
      "group": "Double chance",
      "key": "Double_chance_NEC_Nijmegen_or_FC_Twente",
-     "minOdds": 1.33,
+     "minOdds": 1.32,
      "odds": null,
-     "pMarket": 77.9,
+     "pMarket": 78.4,
      "post": false,
-     "prob": 77.9,
+     "prob": 78.4,
      "probModel": 77.0,
      "selection": "NEC Nijmegen or FC Twente",
      "status": "active"
@@ -16200,11 +15779,11 @@
      "gap": null,
      "group": "Corners",
      "key": "Corners_Under_12_5",
-     "minOdds": 1.35,
+     "minOdds": 1.36,
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 77.6,
+     "prob": 77.5,
      "probModel": null,
      "selection": "Under 12.5",
      "status": "trial"
@@ -16218,11 +15797,11 @@
      "gap": 0.0,
      "group": "Double chance",
      "key": "Double_chance_FC_Twente_or_draw",
-     "minOdds": 1.36,
+     "minOdds": 1.34,
      "odds": null,
-     "pMarket": 76.2,
+     "pMarket": 77.1,
      "post": false,
-     "prob": 76.2,
+     "prob": 77.1,
      "probModel": 76.0,
      "selection": "FC Twente or draw",
      "status": "active"
@@ -16233,18 +15812,18 @@
      "bookPrice": null,
      "drift": {
       "kind": "grid",
-      "move": -0.6,
+      "move": -1.0,
       "since": "2026-11-27T19:46:25Z"
      },
-     "ev": -5.9,
-     "gap": -0.9,
+     "ev": -5.7,
+     "gap": -0.8,
      "group": "Team goals",
      "key": "Team_goals_NEC_Nijmegen_over_0_5",
-     "minOdds": 1.37,
-     "odds": 1.2445,
-     "pMarket": 76.5,
+     "minOdds": 1.38,
+     "odds": 1.2538,
+     "pMarket": 76.0,
      "post": false,
-     "prob": 75.6,
+     "prob": 75.2,
      "probModel": 72.0,
      "selection": "NEC Nijmegen over 0.5",
      "status": "active"
@@ -16258,11 +15837,11 @@
      "gap": null,
      "group": "Corners",
      "key": "Corners_Over_7_5",
-     "minOdds": 1.42,
+     "minOdds": 1.41,
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 74.5,
+     "prob": 74.6,
      "probModel": null,
      "selection": "Over 7.5",
      "status": "trial"
@@ -16294,14 +15873,54 @@
      "gap": null,
      "group": "Team corners",
      "key": "Team_corners_FC_Twente_over_3_5",
-     "minOdds": 1.47,
+     "minOdds": 1.45,
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 72.0,
+     "prob": 72.7,
      "probModel": null,
      "selection": "FC Twente over 3.5",
      "status": "trial"
+    },
+    {
+     "anchored": true,
+     "book": null,
+     "bookPrice": null,
+     "drift": null,
+     "ev": null,
+     "gap": 0.0,
+     "group": "Draw no bet",
+     "key": "Draw_no_bet_FC_Twente",
+     "minOdds": 1.46,
+     "odds": null,
+     "pMarket": 70.8,
+     "post": false,
+     "prob": 70.8,
+     "probModel": 68.8,
+     "selection": "FC Twente",
+     "status": "active"
+    },
+    {
+     "anchored": true,
+     "book": null,
+     "bookPrice": null,
+     "drift": {
+      "kind": "price",
+      "move": 1.1,
+      "since": "2026-11-27T20:47:13Z"
+     },
+     "ev": -4.3,
+     "gap": 0.0,
+     "group": "Total goals",
+     "key": "Total_goals_Over_2_5",
+     "minOdds": 1.47,
+     "odds": 1.365,
+     "pMarket": 70.1,
+     "post": false,
+     "prob": 70.1,
+     "probModel": 62.9,
+     "selection": "Over 2.5",
+     "status": "active"
     },
     {
      "anchored": null,
@@ -16327,54 +15946,18 @@
      "bookPrice": null,
      "drift": {
       "kind": "price",
-      "move": 0.7,
+      "move": -0.6,
       "since": "2026-11-27T20:47:13Z"
      },
      "ev": -4.4,
      "gap": 0.0,
      "group": "Total goals",
-     "key": "Total_goals_Over_2_5",
-     "minOdds": 1.48,
-     "odds": 1.3704,
-     "pMarket": 69.8,
-     "post": false,
-     "prob": 69.8,
-     "probModel": 62.9,
-     "selection": "Over 2.5",
-     "status": "active"
-    },
-    {
-     "anchored": true,
-     "book": null,
-     "bookPrice": null,
-     "drift": null,
-     "ev": null,
-     "gap": 0.0,
-     "group": "Draw no bet",
-     "key": "Draw_no_bet_FC_Twente",
-     "minOdds": 1.49,
-     "odds": null,
-     "pMarket": 69.5,
-     "post": false,
-     "prob": 69.5,
-     "probModel": 68.8,
-     "selection": "FC Twente",
-     "status": "active"
-    },
-    {
-     "anchored": true,
-     "book": null,
-     "bookPrice": null,
-     "drift": null,
-     "ev": -4.4,
-     "gap": 0.0,
-     "group": "Total goals",
      "key": "Total_goals_Under_4_5",
      "minOdds": 1.49,
-     "odds": 1.3774,
-     "pMarket": 69.4,
+     "odds": 1.3831,
+     "pMarket": 69.1,
      "post": false,
-     "prob": 69.4,
+     "prob": 69.1,
      "probModel": 77.3,
      "selection": "Under 4.5",
      "status": "active"
@@ -16388,11 +15971,11 @@
      "gap": null,
      "group": "Corners",
      "key": "Corners_Under_11_5",
-     "minOdds": 1.53,
+     "minOdds": 1.54,
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 69.1,
+     "prob": 68.9,
      "probModel": null,
      "selection": "Under 11.5",
      "status": "trial"
@@ -16406,11 +15989,11 @@
      "gap": null,
      "group": "Cards",
      "key": "Cards_Under_3_5",
-     "minOdds": 1.55,
+     "minOdds": 1.54,
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 68.5,
+     "prob": 68.9,
      "probModel": null,
      "selection": "Under 3.5",
      "status": "trial"
@@ -16428,7 +16011,7 @@
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 67.5,
+     "prob": 67.4,
      "probModel": 62.6,
      "selection": "Yes",
      "status": "active"
@@ -16452,6 +16035,28 @@
      "status": "trial"
     },
     {
+     "anchored": "grid",
+     "book": null,
+     "bookPrice": null,
+     "drift": {
+      "kind": "grid",
+      "move": 2.2,
+      "since": "2026-11-27T19:46:25Z"
+     },
+     "ev": -6.6,
+     "gap": -1.3,
+     "group": "Team goals",
+     "key": "Team_goals_FC_Twente_over_1_5",
+     "minOdds": 1.52,
+     "odds": 1.4405,
+     "pMarket": 66.1,
+     "post": false,
+     "prob": 64.8,
+     "probModel": 58.5,
+     "selection": "FC Twente over 1.5",
+     "status": "active"
+    },
+    {
      "anchored": null,
      "book": null,
      "bookPrice": null,
@@ -16460,36 +16065,14 @@
      "gap": null,
      "group": "Team corners",
      "key": "Team_corners_NEC_Nijmegen_over_3_5",
-     "minOdds": 1.65,
+     "minOdds": 1.66,
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 64.7,
+     "prob": 64.1,
      "probModel": null,
      "selection": "NEC Nijmegen over 3.5",
      "status": "trial"
-    },
-    {
-     "anchored": "grid",
-     "book": null,
-     "bookPrice": null,
-     "drift": {
-      "kind": "grid",
-      "move": 1.3,
-      "since": "2026-11-27T19:46:25Z"
-     },
-     "ev": -6.6,
-     "gap": -1.3,
-     "group": "Team goals",
-     "key": "Team_goals_FC_Twente_over_1_5",
-     "minOdds": 1.62,
-     "odds": 1.4608,
-     "pMarket": 65.2,
-     "post": false,
-     "prob": 63.9,
-     "probModel": 58.5,
-     "selection": "FC Twente over 1.5",
-     "status": "active"
     },
     {
      "anchored": true,
@@ -16505,7 +16088,7 @@
      "pMarket": 63.5,
      "post": false,
      "prob": 63.5,
-     "probModel": 63.7,
+     "probModel": 63.8,
      "selection": "Over 8.5",
      "status": "trial"
     },
@@ -20402,15 +19985,15 @@
      "book": null,
      "bookPrice": null,
      "drift": null,
-     "ev": -3.8,
+     "ev": -4.1,
      "gap": 0.0,
      "group": "Total goals",
      "key": "Total_goals_Over_1_5",
-     "minOdds": 1.2,
-     "odds": 1.1205,
-     "pMarket": 85.9,
+     "minOdds": 1.21,
+     "odds": 1.1185,
+     "pMarket": 85.7,
      "post": false,
-     "prob": 85.9,
+     "prob": 85.7,
      "probModel": 87.3,
      "selection": "Over 1.5",
      "status": "active"
@@ -20426,9 +20009,9 @@
      "key": "Double_chance_FC_Magdeburg_or_draw",
      "minOdds": 1.28,
      "odds": null,
-     "pMarket": 81.0,
+     "pMarket": 81.1,
      "post": false,
-     "prob": 81.0,
+     "prob": 81.1,
      "probModel": 81.1,
      "selection": "FC Magdeburg or draw",
      "status": "active"
@@ -20442,11 +20025,11 @@
      "gap": 0.0,
      "group": "Double chance",
      "key": "Double_chance_FC_Magdeburg_or_Energie_Cottbus",
-     "minOdds": 1.3,
+     "minOdds": 1.29,
      "odds": null,
-     "pMarket": 79.8,
+     "pMarket": 79.9,
      "post": false,
-     "prob": 79.8,
+     "prob": 79.9,
      "probModel": 79.7,
      "selection": "FC Magdeburg or Energie Cottbus",
      "status": "active"
@@ -20460,11 +20043,11 @@
      "gap": 0.0,
      "group": "Draw no bet",
      "key": "Draw_no_bet_FC_Magdeburg",
-     "minOdds": 1.36,
+     "minOdds": 1.35,
      "odds": null,
-     "pMarket": 76.2,
+     "pMarket": 76.3,
      "post": false,
-     "prob": 76.2,
+     "prob": 76.3,
      "probModel": 76.3,
      "selection": "FC Magdeburg",
      "status": "active"
@@ -20478,13 +20061,13 @@
       "move": -1.0,
       "since": "2026-11-27T19:46:25Z"
      },
-     "ev": -5.5,
+     "ev": -5.4,
      "gap": -0.5,
      "group": "Team goals",
      "key": "Team_goals_Energie_Cottbus_over_0_5",
      "minOdds": 1.46,
-     "odds": 1.3356,
-     "pMarket": 71.3,
+     "odds": 1.3367,
+     "pMarket": 71.2,
      "post": false,
      "prob": 70.8,
      "probModel": 70.9,
@@ -20497,18 +20080,18 @@
      "bookPrice": null,
      "drift": {
       "kind": "price",
-      "move": 1.2,
+      "move": 1.0,
       "since": "2026-11-27T20:47:13Z"
      },
-     "ev": -4.0,
+     "ev": -4.4,
      "gap": 0.0,
      "group": "Total goals",
      "key": "Total_goals_Under_4_5",
      "minOdds": 1.47,
-     "odds": 1.3623,
-     "pMarket": 70.5,
+     "odds": 1.3597,
+     "pMarket": 70.3,
      "post": false,
-     "prob": 70.5,
+     "prob": 70.3,
      "probModel": 71.8,
      "selection": "Under 4.5",
      "status": "active"
@@ -20522,12 +20105,12 @@
       "move": -0.8,
       "since": "2026-11-27T20:47:13Z"
      },
-     "ev": -4.0,
+     "ev": -4.3,
      "gap": 0.0,
      "group": "Total goals",
      "key": "Total_goals_Over_2_5",
      "minOdds": 1.51,
-     "odds": 1.3984,
+     "odds": 1.3937,
      "pMarket": 68.6,
      "post": false,
      "prob": 68.6,
@@ -20544,13 +20127,13 @@
       "move": -0.5,
       "since": "2026-11-27T19:46:25Z"
      },
-     "ev": -5.5,
-     "gap": -0.5,
+     "ev": -6.0,
+     "gap": -0.9,
      "group": "Team goals",
      "key": "Team_goals_FC_Magdeburg_over_1_5",
      "minOdds": 1.55,
-     "odds": 1.4132,
-     "pMarket": 67.4,
+     "odds": 1.4065,
+     "pMarket": 67.7,
      "post": false,
      "prob": 66.9,
      "probModel": 67.0,
@@ -20584,15 +20167,15 @@
      "book": null,
      "bookPrice": null,
      "drift": null,
-     "ev": -3.8,
+     "ev": -3.7,
      "gap": 0.0,
      "group": "Match result",
      "key": "Match_result_FC_Magdeburg",
-     "minOdds": 1.7,
-     "odds": 1.5814,
-     "pMarket": 60.8,
+     "minOdds": 1.69,
+     "odds": 1.578,
+     "pMarket": 61.0,
      "post": false,
-     "prob": 60.8,
+     "prob": 61.0,
      "probModel": 60.9,
      "selection": "FC Magdeburg",
      "status": "active"
@@ -21062,8 +20645,8 @@
    "expected": {
     "away_goals": 1.42,
     "home_goals": 1.3,
-    "market_away_goals": 2.31,
-    "market_home_goals": 0.88
+    "market_away_goals": 2.27,
+    "market_home_goals": 0.89
    },
    "goalModel": "stats",
    "id": "2026-11-29-eyupspor-istanbul-basaksehir",
@@ -21082,7 +20665,7 @@
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 94.7,
+     "prob": 94.6,
      "probModel": 92.6,
      "selection": "Over 0.5",
      "status": "active"
@@ -21136,7 +20719,7 @@
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 89.2,
+     "prob": 88.9,
      "probModel": 75.7,
      "selection": "Istanbul Basaksehir over 0.5",
      "status": "active"
@@ -21150,11 +20733,11 @@
      "gap": 0.0,
      "group": "Double chance",
      "key": "Double_chance_Istanbul_Basaksehir_or_draw",
-     "minOdds": 1.19,
+     "minOdds": 1.2,
      "odds": null,
-     "pMarket": 86.7,
+     "pMarket": 86.2,
      "post": false,
-     "prob": 86.7,
+     "prob": 86.2,
      "probModel": 66.3,
      "selection": "Istanbul Basaksehir or draw",
      "status": "active"
@@ -21168,11 +20751,11 @@
      "gap": 0.0,
      "group": "Draw no bet",
      "key": "Draw_no_bet_Istanbul_Basaksehir",
-     "minOdds": 1.23,
+     "minOdds": 1.24,
      "odds": null,
-     "pMarket": 83.8,
+     "pMarket": 83.1,
      "post": false,
-     "prob": 83.8,
+     "prob": 83.1,
      "probModel": 53.7,
      "selection": "Istanbul Basaksehir",
      "status": "active"
@@ -21186,11 +20769,11 @@
      "gap": 0.0,
      "group": "Double chance",
      "key": "Double_chance_Eyupspor_or_Istanbul_Basaksehir",
-     "minOdds": 1.26,
+     "minOdds": 1.27,
      "odds": null,
-     "pMarket": 82.0,
+     "pMarket": 81.6,
      "post": false,
-     "prob": 82.0,
+     "prob": 81.6,
      "probModel": 72.8,
      "selection": "Eyupspor or Istanbul Basaksehir",
      "status": "active"
@@ -21205,10 +20788,10 @@
      "group": "Total goals",
      "key": "Total_goals_Over_1_5",
      "minOdds": 1.27,
-     "odds": 1.1754,
-     "pMarket": 81.4,
+     "odds": 1.1795,
+     "pMarket": 81.2,
      "post": false,
-     "prob": 81.4,
+     "prob": 81.2,
      "probModel": 76.1,
      "selection": "Over 1.5",
      "status": "active"
@@ -21276,11 +20859,11 @@
      "gap": 0.0,
      "group": "Total goals",
      "key": "Total_goals_Under_4_5",
-     "minOdds": 1.33,
-     "odds": 1.2283,
-     "pMarket": 77.8,
+     "minOdds": 1.32,
+     "odds": 1.2247,
+     "pMarket": 78.1,
      "post": false,
-     "prob": 77.8,
+     "prob": 78.1,
      "probModel": 86.1,
      "selection": "Under 4.5",
      "status": "active"
@@ -21325,20 +20908,16 @@
      "anchored": true,
      "book": null,
      "bookPrice": null,
-     "drift": {
-      "kind": "price",
-      "move": 0.7,
-      "since": "2026-11-27T20:47:13Z"
-     },
-     "ev": -3.9,
+     "drift": null,
+     "ev": -4.0,
      "gap": 0.0,
      "group": "Match result",
      "key": "Match_result_Istanbul_Basaksehir",
-     "minOdds": 1.5,
-     "odds": 1.3984,
-     "pMarket": 68.7,
+     "minOdds": 1.52,
+     "odds": 1.4167,
+     "pMarket": 67.8,
      "post": false,
-     "prob": 68.7,
+     "prob": 67.8,
      "probModel": 39.1,
      "selection": "Istanbul Basaksehir",
      "status": "active"
@@ -21352,11 +20931,11 @@
      "gap": -1.9,
      "group": "Team goals",
      "key": "Team_goals_Istanbul_Basaksehir_over_1_5",
-     "minOdds": 1.56,
-     "odds": 1.4,
-     "pMarket": 68.0,
+     "minOdds": 1.58,
+     "odds": 1.4167,
+     "pMarket": 67.2,
      "post": false,
-     "prob": 66.1,
+     "prob": 65.3,
      "probModel": 41.3,
      "selection": "Istanbul Basaksehir over 1.5",
      "status": "active"
@@ -21420,17 +20999,17 @@
      "book": null,
      "bookPrice": null,
      "drift": null,
-     "ev": -3.9,
+     "ev": -3.8,
      "gap": 0.0,
      "group": "Total goals",
-     "key": "Total_goals_Over_2_5",
-     "minOdds": 1.7,
-     "odds": 1.578,
-     "pMarket": 60.9,
+     "key": "Total_goals_Under_3_5",
+     "minOdds": 1.69,
+     "odds": 1.5747,
+     "pMarket": 61.1,
      "post": false,
-     "prob": 60.9,
-     "probModel": 51.0,
-     "selection": "Over 2.5",
+     "prob": 61.1,
+     "probModel": 71.1,
+     "selection": "Under 3.5",
      "status": "active"
     },
     {
@@ -21441,14 +21020,14 @@
      "ev": -3.9,
      "gap": 0.0,
      "group": "Total goals",
-     "key": "Total_goals_Under_3_5",
+     "key": "Total_goals_Over_2_5",
      "minOdds": 1.7,
      "odds": 1.5848,
      "pMarket": 60.6,
      "post": false,
      "prob": 60.6,
-     "probModel": 71.1,
-     "selection": "Under 3.5",
+     "probModel": 51.0,
+     "selection": "Over 2.5",
      "status": "active"
     }
    ],
@@ -21492,18 +21071,18 @@
      "bookPrice": null,
      "drift": {
       "kind": "price",
-      "move": 0.5,
+      "move": 0.7,
       "since": "2026-11-27T20:47:13Z"
      },
-     "ev": -4.1,
+     "ev": -3.7,
      "gap": 0.0,
      "group": "Total goals",
      "key": "Total_goals_Under_4_5",
      "minOdds": 1.21,
-     "odds": 1.1195,
-     "pMarket": 85.6,
+     "odds": 1.1225,
+     "pMarket": 85.8,
      "post": false,
-     "prob": 85.6,
+     "prob": 85.8,
      "probModel": 87.4,
      "selection": "Under 4.5",
      "status": "active"
@@ -21553,13 +21132,13 @@
       "move": -0.7,
       "since": "2026-11-27T19:46:25Z"
      },
-     "ev": -5.5,
-     "gap": -0.6,
+     "ev": -5.2,
+     "gap": -0.4,
      "group": "Team goals",
      "key": "Team_goals_Corum_Belediyespor_over_0_5",
      "minOdds": 1.31,
-     "odds": 1.2016,
-     "pMarket": 79.3,
+     "odds": 1.2045,
+     "pMarket": 79.1,
      "post": false,
      "prob": 78.7,
      "probModel": 79.0,
@@ -21607,15 +21186,15 @@
      "book": null,
      "bookPrice": null,
      "drift": null,
-     "ev": -4.3,
+     "ev": -3.9,
      "gap": 0.0,
      "group": "Total goals",
      "key": "Total_goals_Over_1_5",
      "minOdds": 1.4,
-     "odds": 1.3003,
-     "pMarket": 73.6,
+     "odds": 1.304,
+     "pMarket": 73.7,
      "post": false,
-     "prob": 73.6,
+     "prob": 73.7,
      "probModel": 74.5,
      "selection": "Over 1.5",
      "status": "active"
@@ -21642,16 +21221,20 @@
      "anchored": true,
      "book": null,
      "bookPrice": null,
-     "drift": null,
-     "ev": -4.4,
+     "drift": {
+      "kind": "price",
+      "move": 0.5,
+      "since": "2026-11-27T20:47:13Z"
+     },
+     "ev": -3.9,
      "gap": 0.0,
      "group": "Total goals",
      "key": "Total_goals_Under_3_5",
-     "minOdds": 1.45,
-     "odds": 1.3378,
-     "pMarket": 71.5,
+     "minOdds": 1.44,
+     "odds": 1.3425,
+     "pMarket": 71.6,
      "post": false,
-     "prob": 71.5,
+     "prob": 71.6,
      "probModel": 73.1,
      "selection": "Under 3.5",
      "status": "active"
@@ -22275,11 +21858,11 @@
     "cards": 5.58,
     "cardsModel": "v2",
     "corners": 9.2,
-    "corners_away": 4.24,
-    "corners_home": 4.8,
+    "corners_away": 4.25,
+    "corners_home": 4.78,
     "home_goals": 0.97,
-    "market_away_goals": 1.32,
-    "market_home_goals": 1.44,
+    "market_away_goals": 1.33,
+    "market_home_goals": 1.43,
     "setPieceModel": "v2"
    },
    "goalModel": "stats",
@@ -22371,7 +21954,7 @@
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 81.1,
+     "prob": 81.0,
      "probModel": null,
      "selection": "Mallorca over 2.5",
      "status": "trial"
@@ -22389,7 +21972,7 @@
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 79.6,
+     "prob": 79.7,
      "probModel": null,
      "selection": "Over 3.5",
      "status": "trial"
@@ -22431,24 +22014,6 @@
      "status": "active"
     },
     {
-     "anchored": "grid",
-     "book": null,
-     "bookPrice": null,
-     "drift": null,
-     "ev": -5.9,
-     "gap": -0.9,
-     "group": "Team goals",
-     "key": "Team_goals_Mallorca_over_0_5",
-     "minOdds": 1.37,
-     "odds": 1.2457,
-     "pMarket": 76.5,
-     "post": false,
-     "prob": 75.5,
-     "probModel": 61.9,
-     "selection": "Mallorca over 0.5",
-     "status": "active"
-    },
-    {
      "anchored": null,
      "book": null,
      "bookPrice": null,
@@ -22461,7 +22026,7 @@
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 75.3,
+     "prob": 75.4,
      "probModel": null,
      "selection": "Castellon over 2.5",
      "status": "trial"
@@ -22471,15 +22036,33 @@
      "book": null,
      "bookPrice": null,
      "drift": null,
-     "ev": -6.0,
-     "gap": -0.9,
+     "ev": -6.1,
+     "gap": -1.1,
+     "group": "Team goals",
+     "key": "Team_goals_Mallorca_over_0_5",
+     "minOdds": 1.37,
+     "odds": 1.2475,
+     "pMarket": 76.3,
+     "post": false,
+     "prob": 75.3,
+     "probModel": 61.9,
+     "selection": "Mallorca over 0.5",
+     "status": "active"
+    },
+    {
+     "anchored": "grid",
+     "book": null,
+     "bookPrice": null,
+     "drift": null,
+     "ev": -5.8,
+     "gap": -0.8,
      "group": "Team goals",
      "key": "Team_goals_Castellon_over_0_5",
      "minOdds": 1.42,
-     "odds": 1.2959,
-     "pMarket": 73.5,
+     "odds": 1.2941,
+     "pMarket": 73.6,
      "post": false,
-     "prob": 72.5,
+     "prob": 72.8,
      "probModel": 70.0,
      "selection": "Castellon over 0.5",
      "status": "active"
@@ -22547,11 +22130,11 @@
      "gap": 0.0,
      "group": "Double chance",
      "key": "Double_chance_Mallorca_or_draw",
-     "minOdds": 1.53,
+     "minOdds": 1.54,
      "odds": null,
-     "pMarket": 67.4,
+     "pMarket": 67.2,
      "post": false,
-     "prob": 67.4,
+     "prob": 67.2,
      "probModel": 59.3,
      "selection": "Mallorca or draw",
      "status": "active"
@@ -22565,11 +22148,11 @@
      "gap": null,
      "group": "Cards",
      "key": "Cards_Under_6_5",
-     "minOdds": 1.58,
+     "minOdds": 1.59,
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 67.2,
+     "prob": 67.0,
      "probModel": null,
      "selection": "Under 6.5",
      "status": "trial"
@@ -22583,11 +22166,11 @@
      "gap": null,
      "group": "Team corners",
      "key": "Team_corners_Mallorca_over_3_5",
-     "minOdds": 1.59,
+     "minOdds": 1.6,
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 66.7,
+     "prob": 66.6,
      "probModel": null,
      "selection": "Mallorca over 3.5",
      "status": "trial"
@@ -22605,7 +22188,7 @@
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 64.5,
+     "prob": 64.6,
      "probModel": null,
      "selection": "Over 4.5",
      "status": "trial"
@@ -22619,11 +22202,11 @@
      "gap": 0.0,
      "group": "Double chance",
      "key": "Double_chance_Castellon_or_draw",
-     "minOdds": 1.67,
+     "minOdds": 1.66,
      "odds": null,
-     "pMarket": 62.0,
+     "pMarket": 62.3,
      "post": false,
-     "prob": 62.0,
+     "prob": 62.3,
      "probModel": 71.4,
      "selection": "Castellon or draw",
      "status": "active"
@@ -24502,7 +24085,7 @@
      "bookPrice": null,
      "drift": {
       "kind": "grid",
-      "move": 0.9,
+      "move": 1.0,
       "since": "2026-11-27T19:46:25Z"
      },
      "ev": null,
@@ -24531,7 +24114,7 @@
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 90.4,
+     "prob": 90.5,
      "probModel": null,
      "selection": "Under 6.5",
      "status": "trial"
@@ -24596,7 +24179,7 @@
      "bookPrice": null,
      "drift": {
       "kind": "grid",
-      "move": 1.3,
+      "move": 1.4,
       "since": "2026-11-27T19:46:25Z"
      },
      "ev": null,
@@ -24607,7 +24190,7 @@
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 82.0,
+     "prob": 82.1,
      "probModel": 74.6,
      "selection": "Arsenal over 0.5",
      "status": "active"
@@ -24654,7 +24237,7 @@
      "bookPrice": null,
      "drift": {
       "kind": "grid",
-      "move": -2.6,
+      "move": -2.8,
       "since": "2026-11-27T19:46:25Z"
      },
      "ev": null,
@@ -24665,7 +24248,7 @@
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 80.3,
+     "prob": 80.1,
      "probModel": 89.5,
      "selection": "Under 4.5",
      "status": "active"
@@ -24676,7 +24259,7 @@
      "bookPrice": null,
      "drift": {
       "kind": "grid",
-      "move": 2.4,
+      "move": 2.5,
       "since": "2026-11-27T19:46:25Z"
      },
      "ev": null,
@@ -24687,7 +24270,7 @@
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 79.8,
+     "prob": 79.9,
      "probModel": 71.4,
      "selection": "Over 1.5",
      "status": "active"
@@ -24755,7 +24338,7 @@
      "gap": 0.0,
      "group": "Double chance",
      "key": "Double_chance_Arsenal_or_Manchester_City",
-     "minOdds": 1.38,
+     "minOdds": 1.39,
      "odds": null,
      "pMarket": 74.6,
      "post": false,
@@ -24773,11 +24356,11 @@
      "gap": 0.0,
      "group": "Double chance",
      "key": "Double_chance_Arsenal_or_draw",
-     "minOdds": 1.41,
+     "minOdds": 1.4,
      "odds": null,
-     "pMarket": 73.5,
+     "pMarket": 73.6,
      "post": false,
-     "prob": 73.5,
+     "prob": 73.6,
      "probModel": 70.7,
      "selection": "Arsenal or draw",
      "status": "active"
@@ -24860,18 +24443,18 @@
      "bookPrice": null,
      "drift": {
       "kind": "grid",
-      "move": 2.5,
+      "move": 2.6,
       "since": "2026-11-27T19:46:25Z"
      },
-     "ev": -5.8,
-     "gap": -0.8,
+     "ev": -5.5,
+     "gap": -0.6,
      "group": "Team goals",
      "key": "Team_goals_Manchester_City_over_0_5",
      "minOdds": 1.38,
-     "odds": 1.3257,
+     "odds": 1.3268,
      "pMarket": 71.8,
      "post": false,
-     "prob": 71.1,
+     "prob": 71.2,
      "probModel": 66.7,
      "selection": "Manchester City over 0.5",
      "status": "active"
@@ -24961,7 +24544,7 @@
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 66.8,
+     "prob": 66.9,
      "probModel": null,
      "selection": "Under 4.5",
      "status": "trial"
@@ -24993,15 +24576,15 @@
       "move": -3.2,
       "since": "2026-11-27T20:47:13Z"
      },
-     "ev": -3.9,
+     "ev": -3.8,
      "gap": 0.0,
      "group": "Total goals",
      "key": "Total_goals_Under_3_5",
      "minOdds": 1.61,
-     "odds": 1.495,
-     "pMarket": 64.3,
+     "odds": 1.4975,
+     "pMarket": 64.2,
      "post": false,
-     "prob": 64.3,
+     "prob": 64.2,
      "probModel": 76.4,
      "selection": "Under 3.5",
      "status": "active"
@@ -25055,14 +24638,14 @@
    "event": "Sunderland – Tottenham Hotspur",
    "expected": {
     "away_goals": 1.22,
-    "cards": 3.91,
+    "cards": 3.92,
     "cardsModel": "v2",
     "corners": 9.4,
-    "corners_away": 5.26,
+    "corners_away": 5.25,
     "corners_home": 4.04,
     "home_goals": 1.4,
     "market_away_goals": 1.61,
-    "market_home_goals": 1.02,
+    "market_home_goals": 1.03,
     "setPieceModel": "v2"
    },
    "goalModel": "stats",
@@ -25226,7 +24809,7 @@
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 79.4,
+     "prob": 79.3,
      "probModel": null,
      "selection": "Under 5.5",
      "status": "trial"
@@ -25235,20 +24818,16 @@
      "anchored": "grid",
      "book": null,
      "bookPrice": null,
-     "drift": {
-      "kind": "grid",
-      "move": 0.5,
-      "since": "2026-11-27T19:46:25Z"
-     },
+     "drift": null,
      "ev": -4.4,
      "gap": 0.3,
      "group": "Team goals",
      "key": "Team_goals_Tottenham_Hotspur_over_0_5",
      "minOdds": 1.31,
-     "odds": 1.2075,
-     "pMarket": 78.9,
+     "odds": 1.2083,
+     "pMarket": 78.8,
      "post": false,
-     "prob": 79.2,
+     "prob": 79.1,
      "probModel": 70.4,
      "selection": "Tottenham Hotspur over 0.5",
      "status": "active"
@@ -25264,9 +24843,9 @@
      "key": "Double_chance_Tottenham_Hotspur_or_draw",
      "minOdds": 1.34,
      "odds": null,
-     "pMarket": 77.4,
+     "pMarket": 77.3,
      "post": false,
-     "prob": 77.4,
+     "prob": 77.3,
      "probModel": 59.4,
      "selection": "Tottenham Hotspur or draw",
      "status": "active"
@@ -25302,7 +24881,7 @@
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 74.1,
+     "prob": 74.2,
      "probModel": null,
      "selection": "Over 2.5",
      "status": "trial"
@@ -25312,7 +24891,7 @@
      "book": null,
      "bookPrice": null,
      "drift": null,
-     "ev": -3.9,
+     "ev": -4.0,
      "gap": 0.0,
      "group": "Total goals",
      "key": "Total_goals_Over_1_5",
@@ -25338,7 +24917,7 @@
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 72.8,
+     "prob": 72.9,
      "probModel": null,
      "selection": "Sunderland over 2.5",
      "status": "trial"
@@ -25354,9 +24933,9 @@
      "key": "Double_chance_Sunderland_or_Tottenham_Hotspur",
      "minOdds": 1.43,
      "odds": null,
-     "pMarket": 72.5,
+     "pMarket": 72.4,
      "post": false,
-     "prob": 72.5,
+     "prob": 72.4,
      "probModel": 72.4,
      "selection": "Sunderland or Tottenham Hotspur",
      "status": "active"
@@ -25374,7 +24953,7 @@
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 72.5,
+     "prob": 72.3,
      "probModel": null,
      "selection": "Tottenham Hotspur over 3.5",
      "status": "trial"
@@ -25384,15 +24963,15 @@
      "book": null,
      "bookPrice": null,
      "drift": null,
-     "ev": -4.0,
+     "ev": -3.9,
      "gap": 0.0,
      "group": "Total goals",
      "key": "Total_goals_Under_3_5",
      "minOdds": 1.44,
-     "odds": 1.3356,
-     "pMarket": 71.9,
+     "odds": 1.3344,
+     "pMarket": 72.0,
      "post": false,
-     "prob": 71.9,
+     "prob": 72.0,
      "probModel": 73.1,
      "selection": "Under 3.5",
      "status": "active"
@@ -25442,11 +25021,11 @@
      "gap": 0.0,
      "group": "Draw no bet",
      "key": "Draw_no_bet_Tottenham_Hotspur",
-     "minOdds": 1.5,
+     "minOdds": 1.51,
      "odds": null,
-     "pMarket": 68.8,
+     "pMarket": 68.6,
      "post": false,
-     "prob": 68.8,
+     "prob": 68.6,
      "probModel": 44.0,
      "selection": "Tottenham Hotspur",
      "status": "active"
@@ -25482,7 +25061,7 @@
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 64.5,
+     "prob": 64.4,
      "probModel": null,
      "selection": "Under 4.5",
      "status": "trial"
@@ -25491,20 +25070,16 @@
      "anchored": "grid",
      "book": null,
      "bookPrice": null,
-     "drift": {
-      "kind": "grid",
-      "move": -0.5,
-      "since": "2026-11-27T19:46:25Z"
-     },
-     "ev": -5.7,
-     "gap": -0.7,
+     "drift": null,
+     "ev": -5.6,
+     "gap": -0.6,
      "group": "Team goals",
      "key": "Team_goals_Sunderland_over_0_5",
      "minOdds": 1.63,
-     "odds": 1.4878,
-     "pMarket": 64.0,
+     "odds": 1.4854,
+     "pMarket": 64.1,
      "post": false,
-     "prob": 63.3,
+     "prob": 63.5,
      "probModel": 75.5,
      "selection": "Sunderland over 0.5",
      "status": "active"
@@ -25583,8 +25158,8 @@
     "cards": 4.16,
     "cardsModel": "v2",
     "corners": 9.8,
-    "corners_away": 3.88,
-    "corners_home": 6.09,
+    "corners_away": 3.87,
+    "corners_home": 6.1,
     "home_goals": 2.0,
     "market_away_goals": 1.1,
     "market_home_goals": 2.15,
@@ -25837,11 +25412,11 @@
      "gap": 0.0,
      "group": "Double chance",
      "key": "Double_chance_Brighton_or_Newcastle_United",
-     "minOdds": 1.32,
+     "minOdds": 1.31,
      "odds": null,
-     "pMarket": 78.6,
+     "pMarket": 78.7,
      "post": false,
-     "prob": 78.6,
+     "prob": 78.7,
      "probModel": 77.3,
      "selection": "Brighton or Newcastle United",
      "status": "active"
@@ -25949,7 +25524,7 @@
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 73.2,
+     "prob": 73.3,
      "probModel": null,
      "selection": "Over 7.5",
      "status": "trial"
@@ -26039,7 +25614,7 @@
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 68.1,
+     "prob": 68.2,
      "probModel": null,
      "selection": "Brighton over 4.5",
      "status": "trial"
@@ -26124,20 +25699,16 @@
      "anchored": true,
      "book": null,
      "bookPrice": null,
-     "drift": {
-      "kind": "price",
-      "move": -0.5,
-      "since": "2026-11-27T20:47:13Z"
-     },
+     "drift": null,
      "ev": -3.3,
      "gap": 0.0,
      "group": "Match result",
      "key": "Match_result_Brighton",
-     "minOdds": 1.71,
-     "odds": 1.5988,
-     "pMarket": 60.5,
+     "minOdds": 1.7,
+     "odds": 1.5952,
+     "pMarket": 60.6,
      "post": false,
-     "prob": 60.5,
+     "prob": 60.6,
      "probModel": 56.0,
      "selection": "Brighton",
      "status": "active"
@@ -26151,13 +25722,13 @@
    "event": "Crystal Palace – Hull City",
    "expected": {
     "away_goals": 1.38,
-    "cards": 4.02,
+    "cards": 4.01,
     "cardsModel": "v2",
     "corners": 9.6,
-    "corners_away": 4.14,
-    "corners_home": 5.53,
+    "corners_away": 4.13,
+    "corners_home": 5.55,
     "home_goals": 1.61,
-    "market_away_goals": 1.13,
+    "market_away_goals": 1.12,
     "market_home_goals": 1.68,
     "setPieceModel": "v2"
    },
@@ -26232,11 +25803,11 @@
      "gap": null,
      "group": "Team corners",
      "key": "Team_corners_Crystal_Palace_over_2_5",
-     "minOdds": 1.21,
+     "minOdds": 1.2,
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 86.6,
+     "prob": 86.7,
      "probModel": null,
      "selection": "Crystal Palace over 2.5",
      "status": "trial"
@@ -26305,18 +25876,18 @@
      "bookPrice": null,
      "drift": {
       "kind": "grid",
-      "move": -0.8,
+      "move": -0.7,
       "since": "2026-11-27T19:46:25Z"
      },
      "ev": null,
      "gap": null,
      "group": "Team goals",
      "key": "Team_goals_Crystal_Palace_over_0_5",
-     "minOdds": 1.29,
+     "minOdds": 1.28,
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 80.4,
+     "prob": 80.5,
      "probModel": 80.1,
      "selection": "Crystal Palace over 0.5",
      "status": "active"
@@ -26370,7 +25941,7 @@
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 77.8,
+     "prob": 77.9,
      "probModel": null,
      "selection": "Under 5.5",
      "status": "trial"
@@ -26422,15 +25993,15 @@
      "drift": null,
      "ev": null,
      "gap": null,
-     "group": "Cards",
-     "key": "Cards_Over_2_5",
-     "minOdds": 1.39,
+     "group": "Team corners",
+     "key": "Team_corners_Crystal_Palace_over_3_5",
+     "minOdds": 1.4,
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 75.6,
+     "prob": 75.5,
      "probModel": null,
-     "selection": "Over 2.5",
+     "selection": "Crystal Palace over 3.5",
      "status": "trial"
     },
     {
@@ -26440,15 +26011,15 @@
      "drift": null,
      "ev": null,
      "gap": null,
-     "group": "Team corners",
-     "key": "Team_corners_Crystal_Palace_over_3_5",
+     "group": "Cards",
+     "key": "Cards_Over_2_5",
      "minOdds": 1.4,
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 75.3,
+     "prob": 75.5,
      "probModel": null,
-     "selection": "Crystal Palace over 3.5",
+     "selection": "Over 2.5",
      "status": "trial"
     },
     {
@@ -26460,11 +26031,11 @@
      "gap": 0.0,
      "group": "Double chance",
      "key": "Double_chance_Crystal_Palace_or_draw",
-     "minOdds": 1.38,
+     "minOdds": 1.37,
      "odds": null,
-     "pMarket": 75.2,
+     "pMarket": 75.4,
      "post": false,
-     "prob": 75.2,
+     "prob": 75.4,
      "probModel": 68.0,
      "selection": "Crystal Palace or draw",
      "status": "active"
@@ -26488,24 +26059,6 @@
      "status": "trial"
     },
     {
-     "anchored": null,
-     "book": null,
-     "bookPrice": null,
-     "drift": null,
-     "ev": null,
-     "gap": null,
-     "group": "Team corners",
-     "key": "Team_corners_Hull_City_over_2_5",
-     "minOdds": 1.42,
-     "odds": null,
-     "pMarket": null,
-     "post": false,
-     "prob": 74.1,
-     "probModel": null,
-     "selection": "Hull City over 2.5",
-     "status": "trial"
-    },
-    {
      "anchored": true,
      "book": null,
      "bookPrice": null,
@@ -26522,6 +26075,24 @@
      "probModel": 74.5,
      "selection": "Crystal Palace or Hull City",
      "status": "active"
+    },
+    {
+     "anchored": null,
+     "book": null,
+     "bookPrice": null,
+     "drift": null,
+     "ev": null,
+     "gap": null,
+     "group": "Team corners",
+     "key": "Team_corners_Hull_City_over_2_5",
+     "minOdds": 1.43,
+     "odds": null,
+     "pMarket": null,
+     "post": false,
+     "prob": 74.0,
+     "probModel": null,
+     "selection": "Hull City over 2.5",
+     "status": "trial"
     },
     {
      "anchored": null,
@@ -26586,39 +26157,17 @@
       "move": 1.5,
       "since": "2026-11-27T20:47:13Z"
      },
-     "ev": -4.0,
+     "ev": -3.9,
      "gap": 0.0,
      "group": "Total goals",
      "key": "Total_goals_Under_3_5",
      "minOdds": 1.5,
-     "odds": 1.3937,
+     "odds": 1.3953,
      "pMarket": 68.9,
      "post": false,
      "prob": 68.9,
      "probModel": 65.0,
      "selection": "Under 3.5",
-     "status": "active"
-    },
-    {
-     "anchored": "grid",
-     "book": null,
-     "bookPrice": null,
-     "drift": {
-      "kind": "grid",
-      "move": -1.1,
-      "since": "2026-11-27T19:46:25Z"
-     },
-     "ev": -4.7,
-     "gap": 0.1,
-     "group": "Team goals",
-     "key": "Team_goals_Hull_City_over_0_5",
-     "minOdds": 1.54,
-     "odds": 1.4255,
-     "pMarket": 66.8,
-     "post": false,
-     "prob": 66.9,
-     "probModel": 74.7,
-     "selection": "Hull City over 0.5",
      "status": "active"
     },
     {
@@ -26630,13 +26179,35 @@
      "gap": 0.0,
      "group": "Draw no bet",
      "key": "Draw_no_bet_Crystal_Palace",
-     "minOdds": 1.56,
+     "minOdds": 1.55,
      "odds": null,
-     "pMarket": 66.4,
+     "pMarket": 66.8,
      "post": false,
-     "prob": 66.4,
+     "prob": 66.8,
      "probModel": 57.0,
      "selection": "Crystal Palace",
+     "status": "active"
+    },
+    {
+     "anchored": "grid",
+     "book": null,
+     "bookPrice": null,
+     "drift": {
+      "kind": "grid",
+      "move": -1.3,
+      "since": "2026-11-27T19:46:25Z"
+     },
+     "ev": -4.6,
+     "gap": 0.1,
+     "group": "Team goals",
+     "key": "Team_goals_Hull_City_over_0_5",
+     "minOdds": 1.55,
+     "odds": 1.4292,
+     "pMarket": 66.6,
+     "post": false,
+     "prob": 66.7,
+     "probModel": 74.7,
+     "selection": "Hull City over 0.5",
      "status": "active"
     },
     {
@@ -26648,11 +26219,11 @@
      "gap": null,
      "group": "Cards",
      "key": "Cards_Under_4_5",
-     "minOdds": 1.71,
+     "minOdds": 1.7,
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 62.5,
+     "prob": 62.7,
      "probModel": null,
      "selection": "Under 4.5",
      "status": "trial"
@@ -26666,11 +26237,11 @@
      "gap": null,
      "group": "Team corners",
      "key": "Team_corners_Crystal_Palace_over_4_5",
-     "minOdds": 1.75,
+     "minOdds": 1.74,
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 61.3,
+     "prob": 61.6,
      "probModel": null,
      "selection": "Crystal Palace over 4.5",
      "status": "trial"
@@ -26706,7 +26277,7 @@
     "cardsModel": "v2",
     "corners": 10.2,
     "corners_away": 4.4,
-    "corners_home": 5.56,
+    "corners_home": 5.57,
     "home_goals": 1.81,
     "market_away_goals": 1.54,
     "market_home_goals": 1.87,
@@ -26855,7 +26426,7 @@
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 81.0,
+     "prob": 81.1,
      "probModel": null,
      "selection": "Under 5.5",
      "status": "trial"
@@ -26999,7 +26570,7 @@
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 75.6,
+     "prob": 75.7,
      "probModel": null,
      "selection": "Borussia Dortmund over 3.5",
      "status": "trial"
@@ -27069,9 +26640,9 @@
      "key": "Double_chance_Borussia_Dortmund_or_draw",
      "minOdds": 1.51,
      "odds": null,
-     "pMarket": 68.4,
+     "pMarket": 68.5,
      "post": false,
-     "prob": 68.4,
+     "prob": 68.5,
      "probModel": 72.6,
      "selection": "Borussia Dortmund or draw",
      "status": "active"
@@ -27170,20 +26741,16 @@
      "anchored": true,
      "book": null,
      "bookPrice": null,
-     "drift": {
-      "kind": "price",
-      "move": 0.5,
-      "since": "2026-11-27T19:46:25Z"
-     },
-     "ev": -6.5,
+     "drift": null,
+     "ev": -6.6,
      "gap": 0.0,
      "group": "Corners",
      "key": "Corners_Over_8_5",
      "minOdds": 1.61,
      "odds": 1.4566,
-     "pMarket": 64.2,
+     "pMarket": 64.1,
      "post": false,
-     "prob": 64.2,
+     "prob": 64.1,
      "probModel": 65.8,
      "selection": "Over 8.5",
      "status": "trial"
@@ -27201,7 +26768,7 @@
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 61.7,
+     "prob": 61.8,
      "probModel": null,
      "selection": "Borussia Dortmund over 4.5",
      "status": "trial"
@@ -27219,7 +26786,7 @@
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 61.1,
+     "prob": 61.0,
      "probModel": null,
      "selection": "Bayer Leverkusen over 3.5",
      "status": "trial"
@@ -28394,8 +27961,8 @@
     "cards": 3.8,
     "cardsModel": "v2",
     "corners": 10.1,
-    "corners_away": 4.59,
-    "corners_home": 5.43,
+    "corners_away": 4.58,
+    "corners_home": 5.44,
     "home_goals": 1.83,
     "market_away_goals": 1.56,
     "market_home_goals": 1.69,
@@ -28486,11 +28053,11 @@
      "gap": null,
      "group": "Team corners",
      "key": "Team_corners_Sint_Truidense_over_2_5",
-     "minOdds": 1.22,
+     "minOdds": 1.21,
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 85.9,
+     "prob": 86.0,
      "probModel": null,
      "selection": "Sint Truidense over 2.5",
      "status": "trial"
@@ -28616,7 +28183,7 @@
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 79.1,
+     "prob": 79.0,
      "probModel": null,
      "selection": "Genk over 2.5",
      "status": "trial"
@@ -28626,13 +28193,13 @@
      "book": null,
      "bookPrice": null,
      "drift": null,
-     "ev": -5.5,
-     "gap": -0.6,
+     "ev": -4.9,
+     "gap": -0.1,
      "group": "Team goals",
      "key": "Team_goals_Genk_over_0_5",
      "minOdds": 1.32,
-     "odds": 1.2075,
-     "pMarket": 78.9,
+     "odds": 1.2155,
+     "pMarket": 78.4,
      "post": false,
      "prob": 78.3,
      "probModel": 77.1,
@@ -28828,11 +28395,11 @@
      "gap": 0.0,
      "group": "Double chance",
      "key": "Double_chance_Sint_Truidense_or_draw",
-     "minOdds": 1.58,
+     "minOdds": 1.57,
      "odds": null,
-     "pMarket": 65.5,
+     "pMarket": 65.6,
      "post": false,
-     "prob": 65.5,
+     "prob": 65.6,
      "probModel": 69.4,
      "selection": "Sint Truidense or draw",
      "status": "active"
@@ -28886,7 +28453,7 @@
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 63.8,
+     "prob": 63.7,
      "probModel": null,
      "selection": "Genk over 3.5",
      "status": "trial"
@@ -28938,9 +28505,9 @@
      "key": "Double_chance_Genk_or_draw",
      "minOdds": 1.71,
      "odds": null,
-     "pMarket": 60.6,
+     "pMarket": 60.4,
      "post": false,
-     "prob": 60.6,
+     "prob": 60.4,
      "probModel": 54.4,
      "selection": "Genk or draw",
      "status": "active"
@@ -29485,6 +29052,28 @@
      "status": "trial"
     },
     {
+     "anchored": "grid",
+     "book": null,
+     "bookPrice": null,
+     "drift": {
+      "kind": "grid",
+      "move": 0.9,
+      "since": "2026-11-27T19:46:25Z"
+     },
+     "ev": null,
+     "gap": null,
+     "group": "Both teams to score",
+     "key": "Both_teams_to_score_Yes",
+     "minOdds": 1.57,
+     "odds": null,
+     "pMarket": null,
+     "post": false,
+     "prob": 65.8,
+     "probModel": 68.6,
+     "selection": "Yes",
+     "status": "active"
+    },
+    {
      "anchored": true,
      "book": null,
      "bookPrice": null,
@@ -29505,24 +29094,6 @@
      "probModel": 67.8,
      "selection": "Over 2.5",
      "status": "active"
-    },
-    {
-     "anchored": true,
-     "book": null,
-     "bookPrice": null,
-     "drift": null,
-     "ev": -5.4,
-     "gap": 0.0,
-     "group": "Corners",
-     "key": "Corners_Over_8_5",
-     "minOdds": 1.62,
-     "odds": 1.4808,
-     "pMarket": 63.9,
-     "post": false,
-     "prob": 63.9,
-     "probModel": 65.7,
-     "selection": "Over 8.5",
-     "status": "trial"
     }
    ],
    "sport": "football",
@@ -29533,14 +29104,14 @@
    "event": "Greuther Furth – Arminia Bielefeld",
    "expected": {
     "away_goals": 1.23,
-    "cards": 3.86,
+    "cards": 3.87,
     "cardsModel": "v2",
     "corners": 10.8,
-    "corners_away": 5.85,
-    "corners_home": 4.83,
+    "corners_away": 5.84,
+    "corners_home": 4.84,
     "home_goals": 1.27,
     "market_away_goals": 1.61,
-    "market_home_goals": 1.27,
+    "market_home_goals": 1.28,
     "setPieceModel": "v2"
    },
    "goalModel": "stats",
@@ -29560,7 +29131,7 @@
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 92.9,
+     "prob": 93.0,
      "probModel": 91.1,
      "selection": "Over 0.5",
      "status": "active"
@@ -29578,7 +29149,7 @@
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 89.8,
+     "prob": 89.7,
      "probModel": null,
      "selection": "Under 6.5",
      "status": "trial"
@@ -29596,7 +29167,7 @@
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 88.4,
+     "prob": 88.3,
      "probModel": null,
      "selection": "Arminia Bielefeld over 2.5",
      "status": "trial"
@@ -29606,15 +29177,15 @@
      "book": null,
      "bookPrice": null,
      "drift": null,
-     "ev": -3.9,
+     "ev": -4.3,
      "gap": 0.0,
      "group": "Total goals",
      "key": "Total_goals_Under_4_5",
      "minOdds": 1.26,
-     "odds": 1.1695,
-     "pMarket": 82.2,
+     "odds": 1.1664,
+     "pMarket": 82.0,
      "post": false,
-     "prob": 82.2,
+     "prob": 82.0,
      "probModel": 89.1,
      "selection": "Under 4.5",
      "status": "active"
@@ -29632,7 +29203,7 @@
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 81.4,
+     "prob": 81.5,
      "probModel": null,
      "selection": "Greuther Furth over 2.5",
      "status": "trial"
@@ -29668,7 +29239,7 @@
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 80.2,
+     "prob": 80.1,
      "probModel": null,
      "selection": "Under 5.5",
      "status": "trial"
@@ -29678,13 +29249,13 @@
      "book": null,
      "bookPrice": null,
      "drift": null,
-     "ev": -6.2,
-     "gap": -1.2,
+     "ev": -5.8,
+     "gap": -0.9,
      "group": "Team goals",
      "key": "Team_goals_Arminia_Bielefeld_over_0_5",
      "minOdds": 1.31,
-     "odds": 1.1845,
-     "pMarket": 80.4,
+     "odds": 1.1894,
+     "pMarket": 80.1,
      "post": false,
      "prob": 79.2,
      "probModel": 70.7,
@@ -29704,7 +29275,7 @@
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 78.4,
+     "prob": 78.2,
      "probModel": null,
      "selection": "Arminia Bielefeld over 3.5",
      "status": "trial"
@@ -29714,15 +29285,15 @@
      "book": null,
      "bookPrice": null,
      "drift": null,
-     "ev": -4.0,
+     "ev": -4.4,
      "gap": 0.0,
      "group": "Total goals",
      "key": "Total_goals_Over_1_5",
-     "minOdds": 1.33,
-     "odds": 1.2387,
-     "pMarket": 77.5,
+     "minOdds": 1.34,
+     "odds": 1.2353,
+     "pMarket": 77.4,
      "post": false,
-     "prob": 77.5,
+     "prob": 77.4,
      "probModel": 72.1,
      "selection": "Over 1.5",
      "status": "active"
@@ -29740,7 +29311,7 @@
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 73.3,
+     "prob": 73.4,
      "probModel": null,
      "selection": "Over 2.5",
      "status": "trial"
@@ -29754,11 +29325,11 @@
      "gap": 0.0,
      "group": "Double chance",
      "key": "Double_chance_Greuther_Furth_or_Arminia_Bielefeld",
-     "minOdds": 1.43,
+     "minOdds": 1.42,
      "odds": null,
-     "pMarket": 72.5,
+     "pMarket": 72.7,
      "post": false,
-     "prob": 72.5,
+     "prob": 72.7,
      "probModel": 71.5,
      "selection": "Greuther Furth or Arminia Bielefeld",
      "status": "active"
@@ -29782,6 +29353,24 @@
      "status": "trial"
     },
     {
+     "anchored": "grid",
+     "book": null,
+     "bookPrice": null,
+     "drift": null,
+     "ev": -5.3,
+     "gap": -0.4,
+     "group": "Team goals",
+     "key": "Team_goals_Greuther_Furth_over_0_5",
+     "minOdds": 1.45,
+     "odds": 1.3247,
+     "pMarket": 71.9,
+     "post": false,
+     "prob": 71.5,
+     "probModel": 72.1,
+     "selection": "Greuther Furth over 0.5",
+     "status": "active"
+    },
+    {
      "anchored": true,
      "book": null,
      "bookPrice": null,
@@ -29790,31 +29379,13 @@
      "gap": 0.0,
      "group": "Double chance",
      "key": "Double_chance_Arminia_Bielefeld_or_draw",
-     "minOdds": 1.45,
+     "minOdds": 1.46,
      "odds": null,
-     "pMarket": 71.3,
+     "pMarket": 71.0,
      "post": false,
-     "prob": 71.3,
+     "prob": 71.0,
      "probModel": 63.2,
      "selection": "Arminia Bielefeld or draw",
-     "status": "active"
-    },
-    {
-     "anchored": "grid",
-     "book": null,
-     "bookPrice": null,
-     "drift": null,
-     "ev": -5.2,
-     "gap": -0.3,
-     "group": "Team goals",
-     "key": "Team_goals_Greuther_Furth_over_0_5",
-     "minOdds": 1.45,
-     "odds": 1.3311,
-     "pMarket": 71.5,
-     "post": false,
-     "prob": 71.2,
-     "probModel": 72.1,
-     "selection": "Greuther Furth over 0.5",
      "status": "active"
     },
     {
@@ -29848,7 +29419,7 @@
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 67.2,
+     "prob": 67.3,
      "probModel": null,
      "selection": "Greuther Furth over 3.5",
      "status": "trial"
@@ -29858,15 +29429,15 @@
      "book": null,
      "bookPrice": null,
      "drift": null,
-     "ev": -3.9,
+     "ev": -4.4,
      "gap": 0.0,
      "group": "Total goals",
      "key": "Total_goals_Under_3_5",
      "minOdds": 1.55,
-     "odds": 1.4367,
-     "pMarket": 66.9,
+     "odds": 1.431,
+     "pMarket": 66.8,
      "post": false,
-     "prob": 66.9,
+     "prob": 66.8,
      "probModel": 75.7,
      "selection": "Under 3.5",
      "status": "active"
@@ -29880,11 +29451,11 @@
      "gap": null,
      "group": "Cards",
      "key": "Cards_Under_4_5",
-     "minOdds": 1.62,
+     "minOdds": 1.63,
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 65.6,
+     "prob": 65.4,
      "probModel": null,
      "selection": "Under 4.5",
      "status": "trial"
@@ -29902,28 +29473,10 @@
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 65.4,
+     "prob": 65.2,
      "probModel": null,
      "selection": "Arminia Bielefeld over 4.5",
      "status": "trial"
-    },
-    {
-     "anchored": true,
-     "book": null,
-     "bookPrice": null,
-     "drift": null,
-     "ev": null,
-     "gap": 0.0,
-     "group": "Draw no bet",
-     "key": "Draw_no_bet_Arminia_Bielefeld",
-     "minOdds": 1.71,
-     "odds": null,
-     "pMarket": 60.4,
-     "post": false,
-     "prob": 60.4,
-     "probModel": 48.5,
-     "selection": "Arminia Bielefeld",
-     "status": "active"
     },
     {
      "anchored": null,
@@ -29938,10 +29491,28 @@
      "odds": null,
      "pMarket": null,
      "post": false,
-     "prob": 60.1,
+     "prob": 60.2,
      "probModel": null,
      "selection": "Under 11.5",
      "status": "trial"
+    },
+    {
+     "anchored": true,
+     "book": null,
+     "bookPrice": null,
+     "drift": null,
+     "ev": null,
+     "gap": 0.0,
+     "group": "Draw no bet",
+     "key": "Draw_no_bet_Arminia_Bielefeld",
+     "minOdds": 1.72,
+     "odds": null,
+     "pMarket": 60.0,
+     "post": false,
+     "prob": 60.0,
+     "probModel": 48.5,
+     "selection": "Arminia Bielefeld",
+     "status": "active"
     }
    ],
    "sport": "football",
@@ -32884,6 +32455,433 @@
    "start": "2026-11-29T15:45:00Z"
   },
   {
+   "coverage": 73,
+   "event": "Granada – AD Ceuta",
+   "expected": {
+    "away_goals": 0.59,
+    "cards": 4.99,
+    "cardsModel": "v2",
+    "corners": 9.7,
+    "corners_away": 3.81,
+    "corners_home": 6.04,
+    "home_goals": 2.19,
+    "market_away_goals": 0.95,
+    "market_home_goals": 1.97,
+    "setPieceModel": "v2"
+   },
+   "goalModel": "stats",
+   "id": "2026-11-29-granada-ad-ceuta",
+   "league": "Spain - Segunda Division",
+   "lines": [
+    {
+     "anchored": "grid",
+     "book": null,
+     "bookPrice": null,
+     "drift": null,
+     "ev": null,
+     "gap": null,
+     "group": "Total goals",
+     "key": "Total_goals_Over_0_5",
+     "minOdds": 1.11,
+     "odds": null,
+     "pMarket": null,
+     "post": false,
+     "prob": 93.2,
+     "probModel": 93.3,
+     "selection": "Over 0.5",
+     "status": "active"
+    },
+    {
+     "anchored": null,
+     "book": null,
+     "bookPrice": null,
+     "drift": null,
+     "ev": null,
+     "gap": null,
+     "group": "Team corners",
+     "key": "Team_corners_Granada_over_2_5",
+     "minOdds": 1.17,
+     "odds": null,
+     "pMarket": null,
+     "post": false,
+     "prob": 89.3,
+     "probModel": null,
+     "selection": "Granada over 2.5",
+     "status": "trial"
+    },
+    {
+     "anchored": null,
+     "book": null,
+     "bookPrice": null,
+     "drift": null,
+     "ev": null,
+     "gap": null,
+     "group": "Cards",
+     "key": "Cards_Over_2_5",
+     "minOdds": 1.21,
+     "odds": null,
+     "pMarket": null,
+     "post": false,
+     "prob": 86.6,
+     "probModel": null,
+     "selection": "Over 2.5",
+     "status": "trial"
+    },
+    {
+     "anchored": "grid",
+     "book": null,
+     "bookPrice": null,
+     "drift": null,
+     "ev": null,
+     "gap": null,
+     "group": "Team goals",
+     "key": "Team_goals_Granada_over_0_5",
+     "minOdds": 1.21,
+     "odds": null,
+     "pMarket": null,
+     "post": false,
+     "prob": 85.2,
+     "probModel": 88.8,
+     "selection": "Granada over 0.5",
+     "status": "active"
+    },
+    {
+     "anchored": true,
+     "book": null,
+     "bookPrice": null,
+     "drift": null,
+     "ev": -4.3,
+     "gap": 0.0,
+     "group": "Total goals",
+     "key": "Total_goals_Under_4_5",
+     "minOdds": 1.26,
+     "odds": 1.1634,
+     "pMarket": 82.3,
+     "post": false,
+     "prob": 82.3,
+     "probModel": 85.1,
+     "selection": "Under 4.5",
+     "status": "active"
+    },
+    {
+     "anchored": true,
+     "book": null,
+     "bookPrice": null,
+     "drift": null,
+     "ev": null,
+     "gap": 0.0,
+     "group": "Double chance",
+     "key": "Double_chance_Granada_or_draw",
+     "minOdds": 1.26,
+     "odds": null,
+     "pMarket": 82.2,
+     "post": false,
+     "prob": 82.2,
+     "probModel": 91.9,
+     "selection": "Granada or draw",
+     "status": "active"
+    },
+    {
+     "anchored": null,
+     "book": null,
+     "bookPrice": null,
+     "drift": null,
+     "ev": null,
+     "gap": null,
+     "group": "Corners",
+     "key": "Corners_Under_12_5",
+     "minOdds": 1.31,
+     "odds": null,
+     "pMarket": null,
+     "post": false,
+     "prob": 80.1,
+     "probModel": null,
+     "selection": "Under 12.5",
+     "status": "trial"
+    },
+    {
+     "anchored": null,
+     "book": null,
+     "bookPrice": null,
+     "drift": null,
+     "ev": null,
+     "gap": null,
+     "group": "Team corners",
+     "key": "Team_corners_Granada_over_3_5",
+     "minOdds": 1.31,
+     "odds": null,
+     "pMarket": null,
+     "post": false,
+     "prob": 80.0,
+     "probModel": null,
+     "selection": "Granada over 3.5",
+     "status": "trial"
+    },
+    {
+     "anchored": true,
+     "book": null,
+     "bookPrice": null,
+     "drift": null,
+     "ev": null,
+     "gap": 0.0,
+     "group": "Double chance",
+     "key": "Double_chance_Granada_or_AD_Ceuta",
+     "minOdds": 1.32,
+     "odds": null,
+     "pMarket": 78.2,
+     "post": false,
+     "prob": 78.2,
+     "probModel": 81.8,
+     "selection": "Granada or AD Ceuta",
+     "status": "active"
+    },
+    {
+     "anchored": true,
+     "book": null,
+     "bookPrice": null,
+     "drift": null,
+     "ev": null,
+     "gap": 0.0,
+     "group": "Draw no bet",
+     "key": "Draw_no_bet_Granada",
+     "minOdds": 1.34,
+     "odds": null,
+     "pMarket": 77.2,
+     "post": false,
+     "prob": 77.2,
+     "probModel": 90.1,
+     "selection": "Granada",
+     "status": "active"
+    },
+    {
+     "anchored": true,
+     "book": null,
+     "bookPrice": null,
+     "drift": null,
+     "ev": -4.3,
+     "gap": 0.0,
+     "group": "Total goals",
+     "key": "Total_goals_Over_1_5",
+     "minOdds": 1.34,
+     "odds": 1.2427,
+     "pMarket": 77.0,
+     "post": false,
+     "prob": 77.0,
+     "probModel": 77.0,
+     "selection": "Over 1.5",
+     "status": "active"
+    },
+    {
+     "anchored": null,
+     "book": null,
+     "bookPrice": null,
+     "drift": null,
+     "ev": null,
+     "gap": null,
+     "group": "Cards",
+     "key": "Cards_Under_6_5",
+     "minOdds": 1.39,
+     "odds": null,
+     "pMarket": null,
+     "post": false,
+     "prob": 75.9,
+     "probModel": null,
+     "selection": "Under 6.5",
+     "status": "trial"
+    },
+    {
+     "anchored": null,
+     "book": null,
+     "bookPrice": null,
+     "drift": null,
+     "ev": null,
+     "gap": null,
+     "group": "Cards",
+     "key": "Cards_Over_3_5",
+     "minOdds": 1.46,
+     "odds": null,
+     "pMarket": null,
+     "post": false,
+     "prob": 72.4,
+     "probModel": null,
+     "selection": "Over 3.5",
+     "status": "trial"
+    },
+    {
+     "anchored": null,
+     "book": null,
+     "bookPrice": null,
+     "drift": null,
+     "ev": null,
+     "gap": null,
+     "group": "Corners",
+     "key": "Corners_Over_7_5",
+     "minOdds": 1.47,
+     "odds": null,
+     "pMarket": null,
+     "post": false,
+     "prob": 72.0,
+     "probModel": null,
+     "selection": "Over 7.5",
+     "status": "trial"
+    },
+    {
+     "anchored": null,
+     "book": null,
+     "bookPrice": null,
+     "drift": null,
+     "ev": null,
+     "gap": null,
+     "group": "Corners",
+     "key": "Corners_Under_11_5",
+     "minOdds": 1.47,
+     "odds": null,
+     "pMarket": null,
+     "post": false,
+     "prob": 71.9,
+     "probModel": null,
+     "selection": "Under 11.5",
+     "status": "trial"
+    },
+    {
+     "anchored": null,
+     "book": null,
+     "bookPrice": null,
+     "drift": null,
+     "ev": null,
+     "gap": null,
+     "group": "Team corners",
+     "key": "Team_corners_AD_Ceuta_over_2_5",
+     "minOdds": 1.52,
+     "odds": null,
+     "pMarket": null,
+     "post": false,
+     "prob": 69.7,
+     "probModel": null,
+     "selection": "AD Ceuta over 2.5",
+     "status": "trial"
+    },
+    {
+     "anchored": null,
+     "book": null,
+     "bookPrice": null,
+     "drift": null,
+     "ev": null,
+     "gap": null,
+     "group": "Team corners",
+     "key": "Team_corners_Granada_over_4_5",
+     "minOdds": 1.57,
+     "odds": null,
+     "pMarket": null,
+     "post": false,
+     "prob": 67.5,
+     "probModel": null,
+     "selection": "Granada over 4.5",
+     "status": "trial"
+    },
+    {
+     "anchored": true,
+     "book": null,
+     "bookPrice": null,
+     "drift": null,
+     "ev": -4.3,
+     "gap": 0.0,
+     "group": "Total goals",
+     "key": "Total_goals_Under_3_5",
+     "minOdds": 1.55,
+     "odds": 1.4348,
+     "pMarket": 66.7,
+     "post": false,
+     "prob": 66.7,
+     "probModel": 69.7,
+     "selection": "Under 3.5",
+     "status": "active"
+    },
+    {
+     "anchored": true,
+     "book": null,
+     "bookPrice": null,
+     "drift": null,
+     "ev": -7.0,
+     "gap": 0.0,
+     "group": "Corners",
+     "key": "Corners_Under_10_5",
+     "minOdds": 1.63,
+     "odds": 1.4717,
+     "pMarket": 63.2,
+     "post": false,
+     "prob": 63.2,
+     "probModel": 62.1,
+     "selection": "Under 10.5",
+     "status": "trial"
+    },
+    {
+     "anchored": null,
+     "book": null,
+     "bookPrice": null,
+     "drift": null,
+     "ev": null,
+     "gap": null,
+     "group": "Cards",
+     "key": "Cards_Under_5_5",
+     "minOdds": 1.73,
+     "odds": null,
+     "pMarket": null,
+     "post": false,
+     "prob": 61.8,
+     "probModel": null,
+     "selection": "Under 5.5",
+     "status": "trial"
+    },
+    {
+     "anchored": "grid",
+     "book": null,
+     "bookPrice": null,
+     "drift": {
+      "kind": "grid",
+      "move": 0.8,
+      "since": "2026-11-28T19:39:24Z"
+     },
+     "ev": -6.4,
+     "gap": -1.0,
+     "group": "Team goals",
+     "key": "Team_goals_AD_Ceuta_over_0_5",
+     "minOdds": 1.7,
+     "odds": 1.5405,
+     "pMarket": 61.8,
+     "post": false,
+     "prob": 60.8,
+     "probModel": 44.6,
+     "selection": "AD Ceuta over 0.5",
+     "status": "active"
+    },
+    {
+     "anchored": true,
+     "book": null,
+     "bookPrice": null,
+     "drift": {
+      "kind": "price",
+      "move": -1.2,
+      "since": "2026-11-28T19:39:24Z"
+     },
+     "ev": -3.9,
+     "gap": 0.0,
+     "group": "Match result",
+     "key": "Match_result_Granada",
+     "minOdds": 1.71,
+     "odds": 1.5917,
+     "pMarket": 60.4,
+     "post": false,
+     "prob": 60.4,
+     "probModel": 73.7,
+     "selection": "Granada",
+     "status": "active"
+    }
+   ],
+   "sport": "football",
+   "start": "2026-11-29T13:00:00Z"
+  },
+  {
    "coverage": 56,
    "event": "Carolina Hurricanes – Ottawa Senators",
    "expected": {
@@ -32921,11 +32919,11 @@
      "gap": 0.0,
      "group": "Moneyline (incl. OT)",
      "key": "Moneyline_incl_OT_Carolina_Hurricanes",
-     "minOdds": 1.48,
-     "odds": 1.3906,
-     "pMarket": 70.0,
+     "minOdds": 1.49,
+     "odds": 1.3984,
+     "pMarket": 69.6,
      "post": false,
-     "prob": 70.0,
+     "prob": 69.6,
      "probModel": 72.2,
      "selection": "Carolina Hurricanes",
      "status": "active"
@@ -33460,28 +33458,6 @@
      "status": "active"
     },
     {
-     "anchored": true,
-     "book": null,
-     "bookPrice": null,
-     "drift": {
-      "kind": "price",
-      "move": -0.7,
-      "since": "2026-11-28T06:47:46Z"
-     },
-     "ev": -2.4,
-     "gap": 0.0,
-     "group": "Moneyline (incl. OT)",
-     "key": "Moneyline_incl_OT_Edmonton_Oilers",
-     "minOdds": 1.7,
-     "odds": 1.6098,
-     "pMarket": 60.6,
-     "post": false,
-     "prob": 60.6,
-     "probModel": 56.7,
-     "selection": "Edmonton Oilers",
-     "status": "active"
-    },
-    {
      "anchored": null,
      "book": "betmgm_se",
      "bookPrice": 1.94,
@@ -33538,162 +33514,6 @@
    ],
    "sport": "hockey",
    "start": "2026-11-29T03:07:00Z"
-  },
-  {
-   "coverage": 56,
-   "event": "Florida Panthers – Tampa Bay Lightning",
-   "expected": {
-    "away_goals": 3.67,
-    "home_goals": 3.62
-   },
-   "goalModel": "h12",
-   "id": "2026-11-28-florida-panthers-tampa-bay-lightning",
-   "league": "NHL",
-   "lines": [
-    {
-     "anchored": null,
-     "book": null,
-     "bookPrice": null,
-     "drift": null,
-     "ev": null,
-     "gap": null,
-     "group": "Total goals (60 min)",
-     "key": "Total_goals_60_min_Over_4_5",
-     "minOdds": 1.23,
-     "odds": null,
-     "pMarket": null,
-     "post": false,
-     "prob": 85.1,
-     "probModel": null,
-     "selection": "Over 4.5",
-     "status": "active"
-    },
-    {
-     "anchored": null,
-     "book": null,
-     "bookPrice": null,
-     "drift": null,
-     "ev": null,
-     "gap": null,
-     "group": "Total goals (60 min)",
-     "key": "Total_goals_60_min_Over_5_5",
-     "minOdds": 1.44,
-     "odds": null,
-     "pMarket": null,
-     "post": false,
-     "prob": 73.4,
-     "probModel": null,
-     "selection": "Over 5.5",
-     "status": "active"
-    },
-    {
-     "anchored": null,
-     "book": null,
-     "bookPrice": null,
-     "drift": null,
-     "ev": null,
-     "gap": null,
-     "group": "Puck line",
-     "key": "Puck_line_Tampa_Bay_Lightning_1_5",
-     "minOdds": 1.47,
-     "odds": null,
-     "pMarket": null,
-     "post": false,
-     "prob": 72.1,
-     "probModel": null,
-     "selection": "Tampa Bay Lightning +1.5",
-     "status": "trial"
-    }
-   ],
-   "sport": "hockey",
-   "start": "2026-11-28T23:07:00Z"
-  },
-  {
-   "coverage": 56,
-   "event": "St. Louis Blues – Washington Capitals",
-   "expected": {
-    "away_goals": 3.56,
-    "home_goals": 4.16
-   },
-   "goalModel": "h12",
-   "id": "2026-11-29-st-louis-blues-washington-capitals",
-   "league": "NHL",
-   "lines": [
-    {
-     "anchored": null,
-     "book": null,
-     "bookPrice": null,
-     "drift": null,
-     "ev": null,
-     "gap": null,
-     "group": "Total goals (60 min)",
-     "key": "Total_goals_60_min_Over_4_5",
-     "minOdds": 1.18,
-     "odds": null,
-     "pMarket": null,
-     "post": false,
-     "prob": 88.2,
-     "probModel": null,
-     "selection": "Over 4.5",
-     "status": "active"
-    },
-    {
-     "anchored": null,
-     "book": null,
-     "bookPrice": null,
-     "drift": null,
-     "ev": null,
-     "gap": null,
-     "group": "Total goals (60 min)",
-     "key": "Total_goals_60_min_Over_5_5",
-     "minOdds": 1.35,
-     "odds": null,
-     "pMarket": null,
-     "post": false,
-     "prob": 78.0,
-     "probModel": null,
-     "selection": "Over 5.5",
-     "status": "active"
-    },
-    {
-     "anchored": null,
-     "book": null,
-     "bookPrice": null,
-     "drift": null,
-     "ev": null,
-     "gap": null,
-     "group": "Total goals (60 min)",
-     "key": "Total_goals_60_min_Over_6_5",
-     "minOdds": 1.64,
-     "odds": null,
-     "pMarket": null,
-     "post": false,
-     "prob": 65.0,
-     "probModel": null,
-     "selection": "Over 6.5",
-     "status": "active"
-    },
-    {
-     "anchored": null,
-     "book": null,
-     "bookPrice": null,
-     "drift": null,
-     "ev": null,
-     "gap": null,
-     "group": "Puck line",
-     "key": "Puck_line_Washington_Capitals_1_5",
-     "minOdds": 1.69,
-     "odds": null,
-     "pMarket": null,
-     "post": false,
-     "prob": 63.2,
-     "probModel": null,
-     "selection": "Washington Capitals +1.5",
-     "status": "trial"
-    }
-   ],
-   "sport": "hockey",
-   "start": "2026-11-29T00:07:00Z"
   },
   {
    "coverage": 56,
@@ -33953,6 +33773,28 @@
      "status": "active"
     },
     {
+     "anchored": true,
+     "book": null,
+     "bookPrice": null,
+     "drift": {
+      "kind": "price",
+      "move": -3.0,
+      "since": "2026-11-28T06:47:46Z"
+     },
+     "ev": -2.5,
+     "gap": 0.0,
+     "group": "Moneyline (incl. OT)",
+     "key": "Moneyline_incl_OT_New_Jersey_Devils",
+     "minOdds": 1.64,
+     "odds": 1.5495,
+     "pMarket": 62.9,
+     "post": false,
+     "prob": 62.9,
+     "probModel": 59.1,
+     "selection": "New Jersey Devils",
+     "status": "active"
+    },
+    {
      "anchored": null,
      "book": null,
      "bookPrice": null,
@@ -33969,28 +33811,6 @@
      "probModel": null,
      "selection": "Winnipeg Jets +1.5",
      "status": "trial"
-    },
-    {
-     "anchored": true,
-     "book": null,
-     "bookPrice": null,
-     "drift": {
-      "kind": "price",
-      "move": -3.3,
-      "since": "2026-11-28T06:47:46Z"
-     },
-     "ev": -2.5,
-     "gap": 0.0,
-     "group": "Moneyline (incl. OT)",
-     "key": "Moneyline_incl_OT_New_Jersey_Devils",
-     "minOdds": 1.65,
-     "odds": 1.5556,
-     "pMarket": 62.7,
-     "post": false,
-     "prob": 62.7,
-     "probModel": 59.1,
-     "selection": "New Jersey Devils",
-     "status": "active"
     },
     {
      "anchored": null,
@@ -34082,18 +33902,105 @@
    ],
    "sport": "hockey",
    "start": "2026-11-29T00:37:00Z"
+  },
+  {
+   "coverage": 56,
+   "event": "St. Louis Blues – Washington Capitals",
+   "expected": {
+    "away_goals": 3.56,
+    "home_goals": 4.16
+   },
+   "goalModel": "h12",
+   "id": "2026-11-29-st-louis-blues-washington-capitals",
+   "league": "NHL",
+   "lines": [
+    {
+     "anchored": null,
+     "book": null,
+     "bookPrice": null,
+     "drift": null,
+     "ev": null,
+     "gap": null,
+     "group": "Total goals (60 min)",
+     "key": "Total_goals_60_min_Over_4_5",
+     "minOdds": 1.18,
+     "odds": null,
+     "pMarket": null,
+     "post": false,
+     "prob": 88.2,
+     "probModel": null,
+     "selection": "Over 4.5",
+     "status": "active"
+    },
+    {
+     "anchored": null,
+     "book": null,
+     "bookPrice": null,
+     "drift": null,
+     "ev": null,
+     "gap": null,
+     "group": "Total goals (60 min)",
+     "key": "Total_goals_60_min_Over_5_5",
+     "minOdds": 1.35,
+     "odds": null,
+     "pMarket": null,
+     "post": false,
+     "prob": 78.0,
+     "probModel": null,
+     "selection": "Over 5.5",
+     "status": "active"
+    },
+    {
+     "anchored": null,
+     "book": null,
+     "bookPrice": null,
+     "drift": null,
+     "ev": null,
+     "gap": null,
+     "group": "Total goals (60 min)",
+     "key": "Total_goals_60_min_Over_6_5",
+     "minOdds": 1.64,
+     "odds": null,
+     "pMarket": null,
+     "post": false,
+     "prob": 65.0,
+     "probModel": null,
+     "selection": "Over 6.5",
+     "status": "active"
+    },
+    {
+     "anchored": null,
+     "book": null,
+     "bookPrice": null,
+     "drift": null,
+     "ev": null,
+     "gap": null,
+     "group": "Puck line",
+     "key": "Puck_line_Washington_Capitals_1_5",
+     "minOdds": 1.69,
+     "odds": null,
+     "pMarket": null,
+     "post": false,
+     "prob": 63.2,
+     "probModel": null,
+     "selection": "Washington Capitals +1.5",
+     "status": "trial"
+    }
+   ],
+   "sport": "hockey",
+   "start": "2026-11-29T00:07:00Z"
   }
  ],
  "meta": {
   "bookPriced": 4,
   "decisionVersion": "3.13",
-  "fetchedAt": "2026-11-28T21:48:10Z",
-  "matches": 80,
+  "fetchedAt": "2026-11-28T22:46:30Z",
+  "matches": 79,
   "note": "priced by code from repo data and Pinnacle; line-ups, injuries and referees are NOT known to the robot",
-  "oddsFetchedAt": "2026-11-28T21:48:08Z",
-  "products": 117,
+  "oddsFetchedAt": "2026-11-28T22:46:26Z",
+  "products": 116,
   "profile": "hitrate",
-  "repoCommit": "59faa52480e495869965e8b1d2167f9550c1a446",
+  "repoCommit": "c8dc7a0ab26523184c255eacd7b84e31c2398010",
   "rules": "v1",
   "skipped": 0
  },
@@ -34105,7 +34012,7 @@
     "anchored": "grid",
     "drift": {
      "kind": "grid",
-     "move": 1.3,
+     "move": 1.4,
      "since": "2026-11-27T19:46:25Z"
     },
     "ev": null,
@@ -34122,10 +34029,10 @@
     "oddsStale": false,
     "pMarket": null,
     "pMarketKind": null,
-    "pQ": 81.8,
-    "prob": 82.0,
-    "probHigh": 82.0,
-    "probLow": 82.0,
+    "pQ": 81.9,
+    "prob": 82.1,
+    "probHigh": 82.1,
+    "probLow": 82.1,
     "probModel": 74.6,
     "qualityBreakdown": {
      "data": 7,
@@ -34157,7 +34064,7 @@
    "pick": "Arsenal over 0.5 (Team goals)",
    "rank": 1,
    "sharedWith": [
-    101
+    98
    ],
    "start": "2026-11-29T16:30:00Z",
    "tier": "safe"
@@ -34216,7 +34123,7 @@
    "pick": "Djurgardens over 0.5 (Team goals)",
    "rank": 2,
    "sharedWith": [
-    66
+    63
    ],
    "start": "2026-11-29T14:00:00Z",
    "tier": "safe"
@@ -34275,73 +34182,9 @@
    "pick": "Besiktas over 0.5 (Team goals)",
    "rank": 3,
    "sharedWith": [
-    60
+    57
    ],
    "start": "2026-11-30T18:00:00Z",
-   "tier": "safe"
-  },
-  {
-   "event": "Degerfors – Orgryte",
-   "kind": "check",
-   "line": {
-    "anchored": "grid",
-    "drift": {
-     "kind": "grid",
-     "move": 0.8,
-     "since": "2026-11-27T19:46:25Z"
-    },
-    "ev": null,
-    "fair": 1.21,
-    "gap": null,
-    "group": "Team goals",
-    "key": "Team_goals_Degerfors_over_0_5",
-    "minOdds": 1.25,
-    "minOddsV1": 1.25,
-    "minOddsV2": 1.25,
-    "nEff": 20000,
-    "odds": null,
-    "oddsAgeMin": 0,
-    "oddsStale": false,
-    "pMarket": null,
-    "pMarketKind": null,
-    "pQ": 82.5,
-    "prob": 82.7,
-    "probHigh": 82.7,
-    "probLow": 82.7,
-    "probModel": 82.4,
-    "qualityBreakdown": {
-     "data": 7,
-     "ev": 0,
-     "evidence": 9,
-     "info": 2,
-     "market": 5,
-     "model": 20
-    },
-    "qualityScore": 43,
-    "selection": "Degerfors over 0.5",
-    "status": "active",
-    "v1": {
-     "post": false,
-     "why": [
-      "quality 43 < 55"
-     ]
-    },
-    "v2": {
-     "post": false,
-     "why": [
-      "quality 43 < 55"
-     ]
-    }
-   },
-   "matchId": "2026-11-29-degerfors-orgryte",
-   "needsPrice": true,
-   "needsSquadCheck": false,
-   "pick": "Degerfors over 0.5 (Team goals)",
-   "rank": 4,
-   "sharedWith": [
-    59
-   ],
-   "start": "2026-11-29T14:00:00Z",
    "tier": "safe"
   },
   {
@@ -34396,9 +34239,9 @@
    "needsPrice": true,
    "needsSquadCheck": false,
    "pick": "Under 4.5 (Total goals)",
-   "rank": 5,
+   "rank": 4,
    "sharedWith": [
-    88
+    85
    ],
    "start": "2026-11-29T17:30:00Z",
    "tier": "safe"
@@ -34455,9 +34298,9 @@
    "needsPrice": true,
    "needsSquadCheck": false,
    "pick": "Over 1.5 (Total goals)",
-   "rank": 6,
+   "rank": 5,
    "sharedWith": [
-    103
+    100
    ],
    "start": "2026-11-29T14:05:00Z",
    "tier": "safe"
@@ -34514,9 +34357,9 @@
    "needsPrice": true,
    "needsSquadCheck": false,
    "pick": "Cordoba over 0.5 (Team goals)",
-   "rank": 7,
+   "rank": 6,
    "sharedWith": [
-    72
+    69
    ],
    "start": "2026-11-29T17:30:00Z",
    "tier": "safe"
@@ -34573,9 +34416,9 @@
    "needsPrice": true,
    "needsSquadCheck": false,
    "pick": "AC Milan over 0.5 (Team goals)",
-   "rank": 8,
+   "rank": 7,
    "sharedWith": [
-    82
+    79
    ],
    "start": "2026-11-30T19:45:00Z",
    "tier": "safe"
@@ -34632,9 +34475,9 @@
    "needsPrice": true,
    "needsSquadCheck": false,
    "pick": "Anderlecht over 0.5 (Team goals)",
-   "rank": 9,
+   "rank": 8,
    "sharedWith": [
-    76
+    73
    ],
    "start": "2026-11-29T15:00:00Z",
    "tier": "safe"
@@ -34691,9 +34534,9 @@
    "needsPrice": true,
    "needsSquadCheck": false,
    "pick": "RB Leipzig over 0.5 (Team goals)",
-   "rank": 10,
+   "rank": 9,
    "sharedWith": [
-    79
+    76
    ],
    "start": "2026-11-29T14:30:00Z",
    "tier": "safe"
@@ -34750,9 +34593,9 @@
    "needsPrice": true,
    "needsSquadCheck": false,
    "pick": "Marseille over 0.5 (Team goals)",
-   "rank": 11,
+   "rank": 10,
    "sharedWith": [
-    70
+    67
    ],
    "start": "2026-11-29T14:00:00Z",
    "tier": "safe"
@@ -34809,9 +34652,9 @@
    "needsPrice": true,
    "needsSquadCheck": false,
    "pick": "Trabzonspor over 0.5 (Team goals)",
-   "rank": 12,
+   "rank": 11,
    "sharedWith": [
-    74
+    71
    ],
    "start": "2026-11-30T16:00:00Z",
    "tier": "safe"
@@ -34868,9 +34711,9 @@
    "needsPrice": true,
    "needsSquadCheck": false,
    "pick": "Over 1.5 (Total goals)",
-   "rank": 13,
+   "rank": 12,
    "sharedWith": [
-    81
+    78
    ],
    "start": "2026-11-29T14:00:00Z",
    "tier": "safe"
@@ -34932,9 +34775,9 @@
    "needsPrice": true,
    "needsSquadCheck": false,
    "pick": "Under 4.5 (Total goals)",
-   "rank": 14,
+   "rank": 13,
    "sharedWith": [
-    80
+    77
    ],
    "start": "2026-11-29T11:30:00Z",
    "tier": "safe"
@@ -34991,7 +34834,7 @@
    "needsPrice": true,
    "needsSquadCheck": false,
    "pick": "Over 1.5 (Total goals)",
-   "rank": 15,
+   "rank": 14,
    "sharedWith": [
     54
    ],
@@ -35050,9 +34893,9 @@
    "needsPrice": true,
    "needsSquadCheck": false,
    "pick": "Ajax over 0.5 (Team goals)",
-   "rank": 16,
+   "rank": 15,
    "sharedWith": [
-    83
+    80
    ],
    "start": "2026-11-29T13:30:00Z",
    "tier": "safe"
@@ -35109,9 +34952,9 @@
    "needsPrice": true,
    "needsSquadCheck": false,
    "pick": "Under 3.5 (Total goals)",
-   "rank": 17,
+   "rank": 16,
    "sharedWith": [
-    86
+    83
    ],
    "start": "2026-11-30T20:00:00Z",
    "tier": "safe"
@@ -35168,11 +35011,75 @@
    "needsPrice": true,
    "needsSquadCheck": false,
    "pick": "Sint Truidense over 0.5 (Team goals)",
-   "rank": 18,
+   "rank": 17,
    "sharedWith": [
-    108
+    105
    ],
    "start": "2026-11-29T12:30:00Z",
+   "tier": "safe"
+  },
+  {
+   "event": "Crystal Palace – Hull City",
+   "kind": "check",
+   "line": {
+    "anchored": "grid",
+    "drift": {
+     "kind": "grid",
+     "move": -0.7,
+     "since": "2026-11-27T19:46:25Z"
+    },
+    "ev": null,
+    "fair": 1.24,
+    "gap": null,
+    "group": "Team goals",
+    "key": "Team_goals_Crystal_Palace_over_0_5",
+    "minOdds": 1.28,
+    "minOddsV1": 1.28,
+    "minOddsV2": 1.28,
+    "nEff": 20000,
+    "odds": null,
+    "oddsAgeMin": 0,
+    "oddsStale": false,
+    "pMarket": null,
+    "pMarketKind": null,
+    "pQ": 80.3,
+    "prob": 80.5,
+    "probHigh": 80.5,
+    "probLow": 80.5,
+    "probModel": 80.1,
+    "qualityBreakdown": {
+     "data": 7,
+     "ev": 0,
+     "evidence": 9,
+     "info": 2,
+     "market": 5,
+     "model": 20
+    },
+    "qualityScore": 43,
+    "selection": "Crystal Palace over 0.5",
+    "status": "active",
+    "v1": {
+     "post": false,
+     "why": [
+      "quality 43 < 55"
+     ]
+    },
+    "v2": {
+     "post": false,
+     "why": [
+      "quality 43 < 55"
+     ]
+    }
+   },
+   "matchId": "2026-11-29-crystal-palace-hull-city",
+   "needsPrice": true,
+   "needsSquadCheck": false,
+   "pick": "Crystal Palace over 0.5 (Team goals)",
+   "rank": 18,
+   "sharedWith": [
+    101
+   ],
+   "start": "2026-11-29T14:05:00Z",
    "tier": "safe"
   },
   {
@@ -35229,7 +35136,7 @@
    "pick": "Gil Vicente over 0.5 (Team goals)",
    "rank": 19,
    "sharedWith": [
-    87
+    84
    ],
    "start": "2026-11-29T18:00:00Z",
    "tier": "safe"
@@ -35293,26 +35200,21 @@
    "pick": "Barcelona over 1.5 (Team goals)",
    "rank": 20,
    "sharedWith": [
-    89
+    86
    ],
    "start": "2026-11-29T15:15:00Z",
    "tier": "safe"
   },
   {
-   "event": "Crystal Palace – Hull City",
+   "event": "Toulouse – Rennes",
    "kind": "check",
    "line": {
     "anchored": "grid",
-    "drift": {
-     "kind": "grid",
-     "move": -0.8,
-     "since": "2026-11-27T19:46:25Z"
-    },
     "ev": null,
     "fair": 1.24,
     "gap": null,
-    "group": "Team goals",
-    "key": "Team_goals_Crystal_Palace_over_0_5",
+    "group": "Total goals",
+    "key": "Total_goals_Over_1_5",
     "minOdds": 1.29,
     "minOddsV1": 1.29,
     "minOddsV2": 1.29,
@@ -35322,11 +35224,11 @@
     "oddsStale": false,
     "pMarket": null,
     "pMarketKind": null,
-    "pQ": 80.2,
-    "prob": 80.4,
-    "probHigh": 80.4,
-    "probLow": 80.4,
-    "probModel": 80.1,
+    "pQ": 80.1,
+    "prob": 80.3,
+    "probHigh": 80.3,
+    "probLow": 80.3,
+    "probModel": 87.0,
     "qualityBreakdown": {
      "data": 7,
      "ev": 0,
@@ -35336,7 +35238,7 @@
      "model": 20
     },
     "qualityScore": 43,
-    "selection": "Crystal Palace over 0.5",
+    "selection": "Over 1.5",
     "status": "active",
     "v1": {
      "post": false,
@@ -35351,15 +35253,15 @@
      ]
     }
    },
-   "matchId": "2026-11-29-crystal-palace-hull-city",
+   "matchId": "2026-11-29-toulouse-rennes",
    "needsPrice": true,
    "needsSquadCheck": false,
-   "pick": "Crystal Palace over 0.5 (Team goals)",
+   "pick": "Over 1.5 (Total goals)",
    "rank": 21,
    "sharedWith": [
-    104
+    58
    ],
-   "start": "2026-11-29T14:05:00Z",
+   "start": "2026-11-29T16:15:00Z",
    "tier": "safe"
   },
   {
@@ -35421,68 +35323,9 @@
    "pick": "Porto over 0.5 (Team goals)",
    "rank": 22,
    "sharedWith": [
-    91
+    88
    ],
    "start": "2026-11-29T20:30:00Z",
-   "tier": "safe"
-  },
-  {
-   "event": "Toulouse – Rennes",
-   "kind": "check",
-   "line": {
-    "anchored": "grid",
-    "ev": null,
-    "fair": 1.25,
-    "gap": null,
-    "group": "Total goals",
-    "key": "Total_goals_Under_4_5",
-    "minOdds": 1.29,
-    "minOddsV1": 1.29,
-    "minOddsV2": 1.29,
-    "nEff": 20000,
-    "odds": null,
-    "oddsAgeMin": 0,
-    "oddsStale": false,
-    "pMarket": null,
-    "pMarketKind": null,
-    "pQ": 79.9,
-    "prob": 80.1,
-    "probHigh": 80.1,
-    "probLow": 80.1,
-    "probModel": 72.5,
-    "qualityBreakdown": {
-     "data": 7,
-     "ev": 0,
-     "evidence": 9,
-     "info": 2,
-     "market": 5,
-     "model": 20
-    },
-    "qualityScore": 43,
-    "selection": "Under 4.5",
-    "status": "active",
-    "v1": {
-     "post": false,
-     "why": [
-      "quality 43 < 55"
-     ]
-    },
-    "v2": {
-     "post": false,
-     "why": [
-      "quality 43 < 55"
-     ]
-    }
-   },
-   "matchId": "2026-11-29-toulouse-rennes",
-   "needsPrice": true,
-   "needsSquadCheck": false,
-   "pick": "Under 4.5 (Total goals)",
-   "rank": 23,
-   "sharedWith": [
-    61
-   ],
-   "start": "2026-11-29T16:15:00Z",
    "tier": "safe"
   },
   {
@@ -35542,9 +35385,9 @@
    "needsPrice": true,
    "needsSquadCheck": false,
    "pick": "Pisa over 0.5 (Team goals)",
-   "rank": 24,
+   "rank": 23,
    "sharedWith": [
-    100
+    97
    ],
    "start": "2026-11-29T18:30:00Z",
    "tier": "safe"
@@ -35606,9 +35449,9 @@
    "needsPrice": true,
    "needsSquadCheck": false,
    "pick": "FC Utrecht over 0.5 (Team goals)",
-   "rank": 25,
+   "rank": 24,
    "sharedWith": [
-    113
+    110
    ],
    "start": "2026-11-29T11:15:00Z",
    "tier": "safe"
@@ -35665,9 +35508,9 @@
    "needsPrice": true,
    "needsSquadCheck": false,
    "pick": "Como over 0.5 (Team goals)",
-   "rank": 26,
+   "rank": 25,
    "sharedWith": [
-    106
+    103
    ],
    "start": "2026-11-29T19:45:00Z",
    "tier": "safe"
@@ -35835,11 +35678,11 @@
    "needsSquadCheck": false,
    "odds": null,
    "pick": "Over 0.5 (Total goals) + Over 0.5 (Total goals) + Over 0.5 (Total goals)",
-   "rank": 27,
+   "rank": 26,
    "sharedWith": [
-    77,
-    95,
-    112
+    74,
+    92,
+    109
    ],
    "start": "2026-11-29T15:00:00Z",
    "tier": "combo"
@@ -35896,9 +35739,9 @@
    "needsPrice": true,
    "needsSquadCheck": false,
    "pick": "Under 3.5 (Total goals)",
-   "rank": 28,
+   "rank": 27,
    "sharedWith": [
-    90
+    87
    ],
    "start": "2026-11-29T13:00:00Z",
    "tier": "safe"
@@ -35955,7 +35798,7 @@
    "needsPrice": true,
    "needsSquadCheck": false,
    "pick": "Olympiakos over 0.5 (Team goals)",
-   "rank": 29,
+   "rank": 28,
    "start": "2026-11-29T17:00:00Z",
    "tier": "safe"
   },
@@ -36016,9 +35859,9 @@
    "needsPrice": true,
    "needsSquadCheck": false,
    "pick": "Roma over 1.5 (Team goals)",
-   "rank": 30,
+   "rank": 29,
    "sharedWith": [
-    107
+    104
    ],
    "start": "2026-11-29T17:00:00Z",
    "tier": "safe"
@@ -36080,9 +35923,9 @@
    "needsPrice": true,
    "needsSquadCheck": false,
    "pick": "Under 4.5 (Total goals)",
-   "rank": 31,
+   "rank": 30,
    "sharedWith": [
-    68
+    65
    ],
    "start": "2026-11-29T12:00:00Z",
    "tier": "safe"
@@ -36250,10 +36093,10 @@
    "needsSquadCheck": false,
    "odds": null,
    "pick": "Over 0.5 (Total goals) + Over 0.5 (Total goals) + Over 0.5 (Total goals)",
-   "rank": 32,
+   "rank": 31,
    "sharedWith": [
-    62,
-    97
+    59,
+    94
    ],
    "start": "2026-11-29T10:30:00Z",
    "tier": "combo"
@@ -36310,9 +36153,9 @@
    "needsPrice": true,
    "needsSquadCheck": false,
    "pick": "Over 1.5 (Total goals)",
-   "rank": 33,
+   "rank": 32,
    "sharedWith": [
-    78
+    75
    ],
    "start": "2026-11-29T14:05:00Z",
    "tier": "safe"
@@ -36369,9 +36212,9 @@
    "needsPrice": true,
    "needsSquadCheck": false,
    "pick": "Under 4.5 (Total goals)",
-   "rank": 34,
+   "rank": 33,
    "sharedWith": [
-    105
+    102
    ],
    "start": "2026-11-29T18:30:00Z",
    "tier": "safe"
@@ -36539,10 +36382,10 @@
    "needsSquadCheck": false,
    "odds": null,
    "pick": "Over 0.5 (Total goals) + Over 0.5 (Total goals) + Over 0.5 (Total goals)",
-   "rank": 35,
+   "rank": 34,
    "sharedWith": [
-    96,
-    102
+    93,
+    99
    ],
    "start": "2026-11-29T14:05:00Z",
    "tier": "combo"
@@ -36599,9 +36442,9 @@
    "needsPrice": true,
    "needsSquadCheck": false,
    "pick": "Over 2.5 (Total goals)",
-   "rank": 36,
+   "rank": 35,
    "sharedWith": [
-    69
+    66
    ],
    "start": "2026-11-29T16:30:00Z",
    "tier": "safe"
@@ -36625,10 +36468,10 @@
     "oddsStale": false,
     "pMarket": null,
     "pMarketKind": null,
-    "pQ": 67.2,
-    "prob": 67.5,
-    "probHigh": 67.5,
-    "probLow": 67.5,
+    "pQ": 67.1,
+    "prob": 67.4,
+    "probHigh": 67.4,
+    "probLow": 67.4,
     "probModel": 62.6,
     "qualityBreakdown": {
      "data": 7,
@@ -36658,9 +36501,9 @@
    "needsPrice": true,
    "needsSquadCheck": false,
    "pick": "Yes (Both teams to score)",
-   "rank": 37,
+   "rank": 36,
    "sharedWith": [
-    85
+    82
    ],
    "start": "2026-11-29T19:00:00Z",
    "tier": "value"
@@ -36722,9 +36565,9 @@
    "needsPrice": true,
    "needsSquadCheck": false,
    "pick": "Yes (Both teams to score)",
-   "rank": 38,
+   "rank": 37,
    "sharedWith": [
-    109
+    106
    ],
    "start": "2026-11-29T12:00:00Z",
    "tier": "value"
@@ -36781,9 +36624,9 @@
    "needsPrice": true,
    "needsSquadCheck": false,
    "pick": "Yes (Both teams to score)",
-   "rank": 39,
+   "rank": 38,
    "sharedWith": [
-    92
+    89
    ],
    "start": "2026-11-29T12:30:00Z",
    "tier": "value"
@@ -36838,9 +36681,9 @@
    "needsPrice": true,
    "needsSquadCheck": false,
    "pick": "Under 4.5 (Cards)",
-   "rank": 40,
+   "rank": 39,
    "sharedWith": [
-    15
+    14
    ],
    "start": "2026-11-30T19:45:00Z",
    "tier": "safe"
@@ -36895,7 +36738,7 @@
    "needsPrice": true,
    "needsSquadCheck": false,
    "pick": "Under 4.5 (Cards)",
-   "rank": 41,
+   "rank": 40,
    "sharedWith": [
     46
    ],
@@ -36952,68 +36795,11 @@
    "needsPrice": true,
    "needsSquadCheck": false,
    "pick": "Under 4.5 (Cards)",
-   "rank": 42,
+   "rank": 41,
    "sharedWith": [
-    16
+    15
    ],
    "start": "2026-11-29T13:30:00Z",
-   "tier": "safe"
-  },
-  {
-   "event": "Union Saint-Gilloise – Gent",
-   "kind": "check",
-   "line": {
-    "ev": null,
-    "fair": 1.28,
-    "gap": null,
-    "group": "Cards",
-    "key": "Cards_Under_4_5",
-    "minOdds": 1.34,
-    "minOddsV1": 1.34,
-    "minOddsV2": 1.33,
-    "nEff": 164,
-    "odds": null,
-    "oddsAgeMin": null,
-    "oddsStale": null,
-    "pMarket": null,
-    "pMarketKind": null,
-    "pQ": 75.4,
-    "prob": 78.2,
-    "probHigh": 83.2,
-    "probLow": 73.2,
-    "qualityBreakdown": {
-     "data": 7,
-     "ev": 0,
-     "evidence": 9,
-     "info": 2,
-     "market": 5,
-     "model": 10
-    },
-    "qualityScore": 33,
-    "selection": "Under 4.5",
-    "status": "trial",
-    "v1": {
-     "post": false,
-     "why": [
-      "quality 33 < 60"
-     ]
-    },
-    "v2": {
-     "post": false,
-     "why": [
-      "quality 33 < 60"
-     ]
-    }
-   },
-   "matchId": "2026-11-29-union-saint-gilloise-gent",
-   "needsPrice": true,
-   "needsSquadCheck": false,
-   "pick": "Under 4.5 (Cards)",
-   "rank": 43,
-   "sharedWith": [
-    38
-   ],
-   "start": "2026-11-29T18:15:00Z",
    "tier": "safe"
   },
   {
@@ -37066,9 +36852,9 @@
    "needsPrice": true,
    "needsSquadCheck": false,
    "pick": "Under 5.5 (Cards)",
-   "rank": 44,
+   "rank": 42,
    "sharedWith": [
-    24
+    23
    ],
    "start": "2026-11-29T20:30:00Z",
    "tier": "safe"
@@ -37078,7 +36864,7 @@
    "kind": "check",
    "line": {
     "ev": null,
-    "fair": 1.29,
+    "fair": 1.28,
     "gap": null,
     "group": "Cards",
     "key": "Cards_Under_5_5",
@@ -37091,10 +36877,10 @@
     "oddsStale": null,
     "pMarket": null,
     "pMarketKind": null,
-    "pQ": 74.9,
-    "prob": 77.8,
-    "probHigh": 82.8,
-    "probLow": 72.8,
+    "pQ": 75.1,
+    "prob": 77.9,
+    "probHigh": 82.9,
+    "probLow": 72.9,
     "qualityBreakdown": {
      "data": 7,
      "ev": 0,
@@ -37123,11 +36909,68 @@
    "needsPrice": true,
    "needsSquadCheck": false,
    "pick": "Under 5.5 (Cards)",
-   "rank": 45,
+   "rank": 43,
    "sharedWith": [
-    29
+    28
    ],
    "start": "2026-11-29T14:05:00Z",
+   "tier": "safe"
+  },
+  {
+   "event": "Union Saint-Gilloise – Gent",
+   "kind": "check",
+   "line": {
+    "ev": null,
+    "fair": 1.29,
+    "gap": null,
+    "group": "Cards",
+    "key": "Cards_Under_4_5",
+    "minOdds": 1.35,
+    "minOddsV1": 1.35,
+    "minOddsV2": 1.34,
+    "nEff": 164,
+    "odds": null,
+    "oddsAgeMin": null,
+    "oddsStale": null,
+    "pMarket": null,
+    "pMarketKind": null,
+    "pQ": 74.8,
+    "prob": 77.7,
+    "probHigh": 82.7,
+    "probLow": 72.7,
+    "qualityBreakdown": {
+     "data": 7,
+     "ev": 0,
+     "evidence": 9,
+     "info": 2,
+     "market": 5,
+     "model": 10
+    },
+    "qualityScore": 33,
+    "selection": "Under 4.5",
+    "status": "trial",
+    "v1": {
+     "post": false,
+     "why": [
+      "quality 33 < 60"
+     ]
+    },
+    "v2": {
+     "post": false,
+     "why": [
+      "quality 33 < 60"
+     ]
+    }
+   },
+   "matchId": "2026-11-29-union-saint-gilloise-gent",
+   "needsPrice": true,
+   "needsSquadCheck": false,
+   "pick": "Under 4.5 (Cards)",
+   "rank": 44,
+   "sharedWith": [
+    38
+   ],
+   "start": "2026-11-29T18:15:00Z",
    "tier": "safe"
   },
   {
@@ -37180,9 +37023,9 @@
    "needsPrice": true,
    "needsSquadCheck": false,
    "pick": "Under 5.5 (Cards)",
-   "rank": 46,
+   "rank": 45,
    "sharedWith": [
-    25
+    24
    ],
    "start": "2026-11-29T12:30:00Z",
    "tier": "safe"
@@ -37237,7 +37080,7 @@
    "needsPrice": true,
    "needsSquadCheck": false,
    "pick": "Under 5.5 (Cards)",
-   "rank": 47,
+   "rank": 46,
    "sharedWith": [
     53
    ],
@@ -37294,9 +37137,9 @@
    "needsPrice": true,
    "needsSquadCheck": false,
    "pick": "Under 5.5 (Cards)",
-   "rank": 48,
+   "rank": 47,
    "sharedWith": [
-    19
+    18
    ],
    "start": "2026-11-29T18:00:00Z",
    "tier": "safe"
@@ -37351,7 +37194,7 @@
    "needsPrice": true,
    "needsSquadCheck": false,
    "pick": "Under 5.5 (Cards)",
-   "rank": 49,
+   "rank": 48,
    "sharedWith": [
     52
    ],
@@ -37408,7 +37251,7 @@
    "needsPrice": true,
    "needsSquadCheck": false,
    "pick": "Under 4.5 (Cards)",
-   "rank": 50,
+   "rank": 49,
    "sharedWith": [
     40
    ],
@@ -37465,9 +37308,9 @@
    "needsPrice": true,
    "needsSquadCheck": false,
    "pick": "Under 5.5 (Cards)",
-   "rank": 51,
+   "rank": 50,
    "sharedWith": [
-    28
+    27
    ],
    "start": "2026-11-29T14:05:00Z",
    "tier": "safe"
@@ -37522,7 +37365,7 @@
    "needsPrice": true,
    "needsSquadCheck": false,
    "pick": "Under 5.5 (Cards)",
-   "rank": 52,
+   "rank": 51,
    "sharedWith": [
     51
    ],
@@ -37579,9 +37422,9 @@
    "needsPrice": true,
    "needsSquadCheck": false,
    "pick": "Under 4.5 (Cards)",
-   "rank": 53,
+   "rank": 52,
    "sharedWith": [
-    35
+    34
    ],
    "start": "2026-11-29T11:15:00Z",
    "tier": "safe"
@@ -37636,9 +37479,9 @@
    "needsPrice": true,
    "needsSquadCheck": false,
    "pick": "Over 2.5 (Cards)",
-   "rank": 54,
+   "rank": 53,
    "sharedWith": [
-    9
+    8
    ],
    "start": "2026-11-30T16:00:00Z",
    "tier": "safe"
@@ -37693,9 +37536,9 @@
    "needsPrice": true,
    "needsSquadCheck": false,
    "pick": "Over 2.5 (Cards)",
-   "rank": 55,
+   "rank": 54,
    "sharedWith": [
-    2
+    1
    ],
    "start": "2026-11-30T18:00:00Z",
    "tier": "safe"
@@ -37750,9 +37593,9 @@
    "needsPrice": true,
    "needsSquadCheck": false,
    "pick": "Under 4.5 (Cards)",
-   "rank": 56,
+   "rank": 55,
    "sharedWith": [
-    13
+    12
    ],
    "start": "2026-11-29T11:30:00Z",
    "tier": "safe"
@@ -37766,8 +37609,8 @@
     "gap": null,
     "group": "Cards",
     "key": "Cards_Under_4_5",
-    "minOdds": 1.41,
-    "minOddsV1": 1.41,
+    "minOdds": 1.42,
+    "minOddsV1": 1.42,
     "minOddsV2": 1.4,
     "nEff": 164,
     "odds": null,
@@ -37775,10 +37618,10 @@
     "oddsStale": null,
     "pMarket": null,
     "pMarketKind": null,
-    "pQ": 71.7,
-    "prob": 74.7,
-    "probHigh": 79.7,
-    "probLow": 69.7,
+    "pQ": 71.5,
+    "prob": 74.5,
+    "probHigh": 79.5,
+    "probLow": 69.5,
     "qualityBreakdown": {
      "data": 7,
      "ev": 0,
@@ -37807,9 +37650,9 @@
    "needsPrice": true,
    "needsSquadCheck": false,
    "pick": "Under 4.5 (Cards)",
-   "rank": 57,
+   "rank": 56,
    "sharedWith": [
-    7
+    6
    ],
    "start": "2026-11-29T14:00:00Z",
    "tier": "safe"
@@ -37864,9 +37707,9 @@
    "needsPrice": true,
    "needsSquadCheck": false,
    "pick": "Over 2.5 (Cards)",
-   "rank": 58,
+   "rank": 57,
    "sharedWith": [
-    5
+    4
    ],
    "start": "2026-11-29T12:00:00Z",
    "tier": "safe"
@@ -37889,10 +37732,10 @@
     "oddsStale": null,
     "pMarket": null,
     "pMarketKind": null,
-    "pQ": 71.1,
-    "prob": 74.1,
-    "probHigh": 79.1,
-    "probLow": 69.1,
+    "pQ": 71.2,
+    "prob": 74.2,
+    "probHigh": 79.2,
+    "probLow": 69.2,
     "qualityBreakdown": {
      "data": 7,
      "ev": 0,
@@ -37921,7 +37764,7 @@
    "needsPrice": true,
    "needsSquadCheck": false,
    "pick": "Over 2.5 (Cards)",
-   "rank": 59,
+   "rank": 58,
    "sharedWith": [
     53
    ],
@@ -37978,7 +37821,7 @@
    "needsPrice": true,
    "needsSquadCheck": false,
    "pick": "Over 2.5 (Cards)",
-   "rank": 60,
+   "rank": 59,
    "sharedWith": [
     41
    ],
@@ -38035,9 +37878,9 @@
    "needsPrice": true,
    "needsSquadCheck": false,
    "pick": "Over 2.5 (Cards)",
-   "rank": 61,
+   "rank": 60,
    "sharedWith": [
-    10
+    9
    ],
    "start": "2026-11-29T15:00:00Z",
    "tier": "safe"
@@ -38092,7 +37935,7 @@
    "needsPrice": true,
    "needsSquadCheck": false,
    "pick": "Under 4.5 (Cards)",
-   "rank": 62,
+   "rank": 61,
    "sharedWith": [
     52
    ],
@@ -38117,10 +37960,10 @@
     "oddsStale": null,
     "pMarket": null,
     "pMarketKind": null,
-    "pQ": 70.3,
-    "prob": 73.3,
-    "probHigh": 78.3,
-    "probLow": 68.3,
+    "pQ": 70.4,
+    "prob": 73.4,
+    "probHigh": 78.4,
+    "probLow": 68.4,
     "qualityBreakdown": {
      "data": 7,
      "ev": 0,
@@ -38149,9 +37992,9 @@
    "needsPrice": true,
    "needsSquadCheck": false,
    "pick": "Over 2.5 (Cards)",
-   "rank": 63,
+   "rank": 62,
    "sharedWith": [
-    111
+    108
    ],
    "start": "2026-11-29T12:30:00Z",
    "tier": "safe"
@@ -38206,9 +38049,9 @@
    "needsPrice": true,
    "needsSquadCheck": false,
    "pick": "Under 11.5 (Corners)",
-   "rank": 64,
+   "rank": 63,
    "sharedWith": [
-    18
+    17
    ],
    "start": "2026-11-30T20:00:00Z",
    "tier": "safe"
@@ -38263,9 +38106,9 @@
    "needsPrice": true,
    "needsSquadCheck": false,
    "pick": "Under 11.5 (Corners)",
-   "rank": 65,
+   "rank": 64,
    "sharedWith": [
-    20
+    19
    ],
    "start": "2026-11-29T17:30:00Z",
    "tier": "safe"
@@ -38320,9 +38163,9 @@
    "needsPrice": true,
    "needsSquadCheck": false,
    "pick": "Under 11.5 (Corners)",
-   "rank": 66,
+   "rank": 65,
    "sharedWith": [
-    27
+    26
    ],
    "start": "2026-11-29T16:30:00Z",
    "tier": "safe"
@@ -38377,9 +38220,9 @@
    "needsPrice": true,
    "needsSquadCheck": false,
    "pick": "Under 5.5 (Cards)",
-   "rank": 67,
+   "rank": 66,
    "sharedWith": [
-    11
+    10
    ],
    "start": "2026-11-29T14:05:00Z",
    "tier": "safe"
@@ -38434,9 +38277,9 @@
    "needsPrice": true,
    "needsSquadCheck": false,
    "pick": "Under 11.5 (Corners)",
-   "rank": 68,
+   "rank": 67,
    "sharedWith": [
-    26
+    25
    ],
    "start": "2026-11-29T18:30:00Z",
    "tier": "safe"
@@ -38491,7 +38334,7 @@
    "needsPrice": true,
    "needsSquadCheck": false,
    "pick": "Under 11.5 (Corners)",
-   "rank": 69,
+   "rank": 68,
    "sharedWith": [
     43
    ],
@@ -38548,11 +38391,68 @@
    "needsPrice": true,
    "needsSquadCheck": false,
    "pick": "Under 4.5 (Cards)",
-   "rank": 70,
+   "rank": 69,
    "sharedWith": [
-    99
+    96
    ],
    "start": "2026-11-29T14:00:00Z",
+   "tier": "safe"
+  },
+  {
+   "event": "Borussia Dortmund – Bayer Leverkusen",
+   "kind": "check",
+   "line": {
+    "ev": null,
+    "fair": 1.38,
+    "gap": null,
+    "group": "Cards",
+    "key": "Cards_Over_2_5",
+    "minOdds": 1.46,
+    "minOddsV1": 1.46,
+    "minOddsV2": 1.45,
+    "nEff": 164,
+    "odds": null,
+    "oddsAgeMin": null,
+    "oddsStale": null,
+    "pMarket": null,
+    "pMarketKind": null,
+    "pQ": 69.4,
+    "prob": 72.4,
+    "probHigh": 77.4,
+    "probLow": 67.4,
+    "qualityBreakdown": {
+     "data": 7,
+     "ev": 0,
+     "evidence": 9,
+     "info": 2,
+     "market": 5,
+     "model": 10
+    },
+    "qualityScore": 33,
+    "selection": "Over 2.5",
+    "status": "trial",
+    "v1": {
+     "post": false,
+     "why": [
+      "quality 33 < 60"
+     ]
+    },
+    "v2": {
+     "post": false,
+     "why": [
+      "quality 33 < 60"
+     ]
+    }
+   },
+   "matchId": "2026-11-29-borussia-dortmund-bayer-leverkusen",
+   "needsPrice": true,
+   "needsSquadCheck": false,
+   "pick": "Over 2.5 (Cards)",
+   "rank": 70,
+   "sharedWith": [
+    29
+   ],
+   "start": "2026-11-29T18:30:00Z",
    "tier": "safe"
   },
   {
@@ -38607,66 +38507,9 @@
    "pick": "Over 3.5 (Cards)",
    "rank": 71,
    "sharedWith": [
-    58
+    115
    ],
    "start": "2026-11-29T13:00:00Z",
-   "tier": "safe"
-  },
-  {
-   "event": "Borussia Dortmund – Bayer Leverkusen",
-   "kind": "check",
-   "line": {
-    "ev": null,
-    "fair": 1.38,
-    "gap": null,
-    "group": "Cards",
-    "key": "Cards_Over_2_5",
-    "minOdds": 1.46,
-    "minOddsV1": 1.46,
-    "minOddsV2": 1.45,
-    "nEff": 164,
-    "odds": null,
-    "oddsAgeMin": null,
-    "oddsStale": null,
-    "pMarket": null,
-    "pMarketKind": null,
-    "pQ": 69.4,
-    "prob": 72.4,
-    "probHigh": 77.4,
-    "probLow": 67.4,
-    "qualityBreakdown": {
-     "data": 7,
-     "ev": 0,
-     "evidence": 9,
-     "info": 2,
-     "market": 5,
-     "model": 10
-    },
-    "qualityScore": 33,
-    "selection": "Over 2.5",
-    "status": "trial",
-    "v1": {
-     "post": false,
-     "why": [
-      "quality 33 < 60"
-     ]
-    },
-    "v2": {
-     "post": false,
-     "why": [
-      "quality 33 < 60"
-     ]
-    }
-   },
-   "matchId": "2026-11-29-borussia-dortmund-bayer-leverkusen",
-   "needsPrice": true,
-   "needsSquadCheck": false,
-   "pick": "Over 2.5 (Cards)",
-   "rank": 72,
-   "sharedWith": [
-    30
-   ],
-   "start": "2026-11-29T18:30:00Z",
    "tier": "safe"
   },
   {
@@ -38719,7 +38562,7 @@
    "needsPrice": true,
    "needsSquadCheck": false,
    "pick": "Under 11.5 (Corners)",
-   "rank": 73,
+   "rank": 72,
    "start": "2026-11-29T20:00:00Z",
    "tier": "safe"
   },
@@ -38773,9 +38616,9 @@
    "needsPrice": true,
    "needsSquadCheck": false,
    "pick": "Under 11.5 (Corners)",
-   "rank": 74,
+   "rank": 73,
    "sharedWith": [
-    57
+    114
    ],
    "start": "2026-11-29T13:00:00Z",
    "tier": "safe"
@@ -38830,7 +38673,7 @@
    "needsPrice": true,
    "needsSquadCheck": false,
    "pick": "Under 5.5 (Cards)",
-   "rank": 75,
+   "rank": 74,
    "sharedWith": [
     51
    ],
@@ -38887,7 +38730,7 @@
    "needsPrice": true,
    "needsSquadCheck": false,
    "pick": "Under 3.5 (Cards)",
-   "rank": 76,
+   "rank": 75,
    "sharedWith": [
     50
    ],
@@ -38944,7 +38787,7 @@
    "needsPrice": true,
    "needsSquadCheck": false,
    "pick": "Under 4.5 (Cards)",
-   "rank": 77,
+   "rank": 76,
    "sharedWith": [
     47
    ],
@@ -39001,9 +38844,9 @@
    "needsPrice": true,
    "needsSquadCheck": false,
    "pick": "Under 4.5 (Cards)",
-   "rank": 78,
+   "rank": 77,
    "sharedWith": [
-    64
+    61
    ],
    "start": "2026-11-30T20:15:00Z",
    "tier": "safe"
@@ -39058,9 +38901,9 @@
    "needsPrice": true,
    "needsSquadCheck": false,
    "pick": "Under 11.5 (Corners)",
-   "rank": 79,
+   "rank": 78,
    "sharedWith": [
-    98
+    95
    ],
    "start": "2026-11-29T14:00:00Z",
    "tier": "value"
@@ -39115,9 +38958,9 @@
    "needsPrice": true,
    "needsSquadCheck": false,
    "pick": "Over 4.5 (Cards)",
-   "rank": 80,
+   "rank": 79,
    "sharedWith": [
-    8
+    7
    ],
    "start": "2026-11-29T17:30:00Z",
    "tier": "value"
@@ -39131,19 +38974,19 @@
     "gap": null,
     "group": "Corners",
     "key": "Corners_Under_11_5",
-    "minOdds": 1.53,
-    "minOddsV1": 1.53,
-    "minOddsV2": 1.52,
+    "minOdds": 1.54,
+    "minOddsV1": 1.54,
+    "minOddsV2": 1.53,
     "nEff": 164,
     "odds": null,
     "oddsAgeMin": null,
     "oddsStale": null,
     "pMarket": null,
     "pMarketKind": null,
-    "pQ": 66.0,
-    "prob": 69.1,
-    "probHigh": 74.1,
-    "probLow": 64.1,
+    "pQ": 65.8,
+    "prob": 68.9,
+    "probHigh": 73.9,
+    "probLow": 63.9,
     "qualityBreakdown": {
      "data": 7,
      "ev": 0,
@@ -39172,9 +39015,9 @@
    "needsPrice": true,
    "needsSquadCheck": false,
    "pick": "Under 11.5 (Corners)",
-   "rank": 81,
+   "rank": 80,
    "sharedWith": [
-    17
+    16
    ],
    "start": "2026-11-29T19:00:00Z",
    "tier": "value"
@@ -39229,9 +39072,9 @@
    "needsPrice": true,
    "needsSquadCheck": false,
    "pick": "Under 11.5 (Corners)",
-   "rank": 82,
+   "rank": 81,
    "sharedWith": [
-    63
+    60
    ],
    "start": "2026-11-30T20:15:00Z",
    "tier": "value"
@@ -39247,17 +39090,17 @@
     "key": "Team_corners_Greuther_Furth_over_3_5",
     "minOdds": 1.58,
     "minOddsV1": 1.58,
-    "minOddsV2": 1.57,
+    "minOddsV2": 1.56,
     "nEff": 164,
     "odds": null,
     "oddsAgeMin": null,
     "oddsStale": null,
     "pMarket": null,
     "pMarketKind": null,
-    "pQ": 64.0,
-    "prob": 67.2,
-    "probHigh": 72.2,
-    "probLow": 62.2,
+    "pQ": 64.1,
+    "prob": 67.3,
+    "probHigh": 72.3,
+    "probLow": 62.3,
     "qualityBreakdown": {
      "data": 7,
      "ev": 0,
@@ -39286,9 +39129,9 @@
    "needsPrice": true,
    "needsSquadCheck": false,
    "pick": "Greuther Furth over 3.5 (Team corners)",
-   "rank": 83,
+   "rank": 82,
    "sharedWith": [
-    110
+    107
    ],
    "start": "2026-11-29T12:30:00Z",
    "tier": "value"
@@ -39302,8 +39145,8 @@
     "gap": null,
     "group": "Team corners",
     "key": "Team_corners_Mallorca_over_3_5",
-    "minOdds": 1.59,
-    "minOddsV1": 1.59,
+    "minOdds": 1.6,
+    "minOddsV1": 1.6,
     "minOddsV2": 1.58,
     "nEff": 164,
     "odds": null,
@@ -39311,10 +39154,10 @@
     "oddsStale": null,
     "pMarket": null,
     "pMarketKind": null,
-    "pQ": 63.5,
-    "prob": 66.7,
-    "probHigh": 71.7,
-    "probLow": 61.7,
+    "pQ": 63.4,
+    "prob": 66.6,
+    "probHigh": 71.6,
+    "probLow": 61.6,
     "qualityBreakdown": {
      "data": 7,
      "ev": 0,
@@ -39343,7 +39186,7 @@
    "needsPrice": true,
    "needsSquadCheck": false,
    "pick": "Mallorca over 3.5 (Team corners)",
-   "rank": 84,
+   "rank": 83,
    "sharedWith": [
     51
    ],
@@ -39400,9 +39243,9 @@
    "needsPrice": true,
    "needsSquadCheck": true,
    "pick": "Igor Matanović 2+ (Player shots)",
-   "rank": 85,
+   "rank": 84,
    "sharedWith": [
-    12
+    11
    ],
    "start": "2026-11-29T14:30:00Z",
    "tier": "safe"
@@ -39457,9 +39300,9 @@
    "needsPrice": true,
    "needsSquadCheck": true,
    "pick": "Fisnik Asllani 2+ (Player shots)",
-   "rank": 86,
+   "rank": 85,
    "sharedWith": [
-    6
+    5
    ],
    "start": "2026-11-29T16:30:00Z",
    "tier": "safe"
@@ -39514,7 +39357,7 @@
    "needsPrice": true,
    "needsSquadCheck": true,
    "pick": "Nikola Krstović 2+ (Player shots)",
-   "rank": 87,
+   "rank": 86,
    "sharedWith": [
     0
    ],
@@ -39571,68 +39414,11 @@
    "needsPrice": true,
    "needsSquadCheck": true,
    "pick": "Casper Tengstedt 2+ (Player shots)",
-   "rank": 88,
+   "rank": 87,
    "sharedWith": [
-    3
+    2
    ],
    "start": "2026-11-29T16:15:00Z",
-   "tier": "safe"
-  },
-  {
-   "event": "Eyupspor – Istanbul Basaksehir",
-   "kind": "check",
-   "line": {
-    "ev": null,
-    "fair": 1.25,
-    "gap": null,
-    "group": "Player shots",
-    "key": "Player_shots_Ivan_Brni_2_",
-    "minOdds": 1.32,
-    "minOddsV1": 1.32,
-    "minOddsV2": 1.3,
-    "nEff": 164,
-    "odds": null,
-    "oddsAgeMin": null,
-    "oddsStale": null,
-    "pMarket": null,
-    "pMarketKind": null,
-    "pQ": 76.9,
-    "prob": 79.7,
-    "probHigh": 84.7,
-    "probLow": 74.7,
-    "qualityBreakdown": {
-     "data": 7,
-     "ev": 0,
-     "evidence": 9,
-     "info": 2,
-     "market": 5,
-     "model": 10
-    },
-    "qualityScore": 33,
-    "selection": "Ivan Brnić 2+",
-    "status": "trial",
-    "v1": {
-     "post": false,
-     "why": [
-      "quality 33 < 60"
-     ]
-    },
-    "v2": {
-     "post": false,
-     "why": [
-      "quality 33 < 60"
-     ]
-    }
-   },
-   "matchId": "2026-11-29-eyupspor-istanbul-basaksehir",
-   "needsPrice": true,
-   "needsSquadCheck": true,
-   "pick": "Ivan Brnić 2+ (Player shots)",
-   "rank": 89,
-   "sharedWith": [
-    45
-   ],
-   "start": "2026-11-29T13:00:00Z",
    "tier": "safe"
   },
   {
@@ -39685,9 +39471,9 @@
    "needsPrice": true,
    "needsSquadCheck": true,
    "pick": "Scott McTominay 2+ (Player shots)",
-   "rank": 90,
+   "rank": 88,
    "sharedWith": [
-    14
+    13
    ],
    "start": "2026-11-29T14:00:00Z",
    "tier": "safe"
@@ -39742,7 +39528,7 @@
    "needsPrice": true,
    "needsSquadCheck": true,
    "pick": "Montader Madjed 2+ (Player shots)",
-   "rank": 91,
+   "rank": 89,
    "sharedWith": [
     49
    ],
@@ -39799,9 +39585,9 @@
    "needsPrice": true,
    "needsSquadCheck": true,
    "pick": "Paulo Dybala 2+ (Player shots)",
-   "rank": 92,
+   "rank": 90,
    "sharedWith": [
-    32
+    31
    ],
    "start": "2026-11-29T17:00:00Z",
    "tier": "safe"
@@ -39856,7 +39642,7 @@
    "needsPrice": true,
    "needsSquadCheck": true,
    "pick": "Maxence Rivera 2+ (Player shots)",
-   "rank": 93,
+   "rank": 91,
    "sharedWith": [
     44
    ],
@@ -39913,9 +39699,9 @@
    "needsPrice": true,
    "needsSquadCheck": true,
    "pick": "Ante Budimir 2+ (Player shots)",
-   "rank": 94,
+   "rank": 92,
    "sharedWith": [
-    22
+    21
    ],
    "start": "2026-11-29T13:00:00Z",
    "tier": "safe"
@@ -39970,9 +39756,9 @@
    "needsPrice": true,
    "needsSquadCheck": true,
    "pick": "Nico Paz 2+ (Player shots)",
-   "rank": 95,
+   "rank": 93,
    "sharedWith": [
-    31
+    30
    ],
    "start": "2026-11-29T19:45:00Z",
    "tier": "safe"
@@ -40027,9 +39813,9 @@
    "needsPrice": true,
    "needsSquadCheck": true,
    "pick": "Lamine Yamal 3+ (Player shots)",
-   "rank": 96,
+   "rank": 94,
    "sharedWith": [
-    21
+    20
    ],
    "start": "2026-11-29T15:15:00Z",
    "tier": "safe"
@@ -40084,9 +39870,9 @@
    "needsPrice": true,
    "needsSquadCheck": true,
    "pick": "Daan Heymans 2+ (Player shots)",
-   "rank": 97,
+   "rank": 95,
    "sharedWith": [
-    33
+    32
    ],
    "start": "2026-11-29T12:30:00Z",
    "tier": "safe"
@@ -40141,9 +39927,9 @@
    "needsPrice": true,
    "needsSquadCheck": true,
    "pick": "Nikola Vasić 2+ (Player shots)",
-   "rank": 98,
+   "rank": 96,
    "sharedWith": [
-    37
+    36
    ],
    "start": "2026-11-29T14:00:00Z",
    "tier": "safe"
@@ -40198,11 +39984,68 @@
    "needsPrice": true,
    "needsSquadCheck": true,
    "pick": "Jack Moylan 2+ (Player shots)",
-   "rank": 99,
+   "rank": 97,
    "sharedWith": [
-    34
+    33
    ],
    "start": "2026-11-29T12:00:00Z",
+   "tier": "safe"
+  },
+  {
+   "event": "Eyupspor – Istanbul Basaksehir",
+   "kind": "check",
+   "line": {
+    "ev": null,
+    "fair": 1.37,
+    "gap": null,
+    "group": "Player shots",
+    "key": "Player_shots_Eldor_Shomurodov_2_",
+    "minOdds": 1.44,
+    "minOddsV1": 1.44,
+    "minOddsV2": 1.43,
+    "nEff": 164,
+    "odds": null,
+    "oddsAgeMin": null,
+    "oddsStale": null,
+    "pMarket": null,
+    "pMarketKind": null,
+    "pQ": 70.2,
+    "prob": 73.2,
+    "probHigh": 78.2,
+    "probLow": 68.2,
+    "qualityBreakdown": {
+     "data": 7,
+     "ev": 0,
+     "evidence": 9,
+     "info": 2,
+     "market": 5,
+     "model": 10
+    },
+    "qualityScore": 33,
+    "selection": "Eldor Shomurodov 2+",
+    "status": "trial",
+    "v1": {
+     "post": false,
+     "why": [
+      "quality 33 < 60"
+     ]
+    },
+    "v2": {
+     "post": false,
+     "why": [
+      "quality 33 < 60"
+     ]
+    }
+   },
+   "matchId": "2026-11-29-eyupspor-istanbul-basaksehir",
+   "needsPrice": true,
+   "needsSquadCheck": true,
+   "pick": "Eldor Shomurodov 2+ (Player shots)",
+   "rank": 98,
+   "sharedWith": [
+    45
+   ],
+   "start": "2026-11-29T13:00:00Z",
    "tier": "safe"
   },
   {
@@ -40255,9 +40098,9 @@
    "needsPrice": true,
    "needsSquadCheck": true,
    "pick": "Julius Lindberg 2+ (Player shots)",
-   "rank": 100,
+   "rank": 99,
    "sharedWith": [
-    4
+    3
    ],
    "start": "2026-11-29T14:00:00Z",
    "tier": "safe"
@@ -40312,69 +40155,12 @@
    "needsPrice": true,
    "needsSquadCheck": true,
    "pick": "Ali Youssef 2+ (Player shots)",
-   "rank": 101,
+   "rank": 100,
    "sharedWith": [
-    36
+    35
    ],
    "start": "2026-11-29T14:00:00Z",
    "tier": "safe"
-  },
-  {
-   "event": "Degerfors – Orgryte",
-   "kind": "check",
-   "line": {
-    "ev": null,
-    "fair": 1.5,
-    "gap": null,
-    "group": "Player shots",
-    "key": "Player_shots_Dijan_Vukojevi_2_",
-    "minOdds": 1.59,
-    "minOddsV1": 1.59,
-    "minOddsV2": 1.58,
-    "nEff": 164,
-    "odds": null,
-    "oddsAgeMin": null,
-    "oddsStale": null,
-    "pMarket": null,
-    "pMarketKind": null,
-    "pQ": 63.5,
-    "prob": 66.7,
-    "probHigh": 71.7,
-    "probLow": 61.7,
-    "qualityBreakdown": {
-     "data": 7,
-     "ev": 0,
-     "evidence": 9,
-     "info": 2,
-     "market": 5,
-     "model": 10
-    },
-    "qualityScore": 33,
-    "selection": "Dijan Vukojević 2+",
-    "status": "trial",
-    "v1": {
-     "post": false,
-     "why": [
-      "quality 33 < 60"
-     ]
-    },
-    "v2": {
-     "post": false,
-     "why": [
-      "quality 33 < 60"
-     ]
-    }
-   },
-   "matchId": "2026-11-29-degerfors-orgryte",
-   "needsPrice": true,
-   "needsSquadCheck": true,
-   "pick": "Dijan Vukojević 2+ (Player shots)",
-   "rank": 102,
-   "sharedWith": [
-    1
-   ],
-   "start": "2026-11-29T14:00:00Z",
-   "tier": "value"
   },
   {
    "confidence": 64.8,
@@ -40475,11 +40261,121 @@
    "needsPrice": true,
    "needsSquadCheck": true,
    "pick": "Over 0.5 (Total goals) + Orri Óskarsson 2+ (Player shots)",
-   "rank": 103,
+   "rank": 101,
    "sharedWith": [
-    75
+    72
    ],
    "start": "2026-11-29T20:00:00Z",
+   "tier": "builder"
+  },
+  {
+   "confidence": 64.7,
+   "event": "Eyupspor – Istanbul Basaksehir",
+   "kind": "playerBuilder",
+   "legs": [
+    {
+     "anchored": true,
+     "ev": -4.3,
+     "fair": 1.23,
+     "gap": 0.0,
+     "group": "Total goals",
+     "key": "Total_goals_Over_1_5",
+     "minOdds": 1.27,
+     "minOddsV1": 1.27,
+     "minOddsV2": 1.27,
+     "nEff": 20000,
+     "odds": 1.1795,
+     "oddsAgeMin": 0,
+     "oddsStale": false,
+     "pMarket": 81.2,
+     "pMarketKind": "novig",
+     "pQ": 80.9,
+     "prob": 81.2,
+     "probHigh": 81.2,
+     "probLow": 81.2,
+     "probModel": 76.1,
+     "qualityBreakdown": {
+      "data": 7,
+      "ev": 0.0,
+      "evidence": 9,
+      "info": 2,
+      "market": 10,
+      "model": 20
+     },
+     "qualityScore": 48,
+     "selection": "Over 1.5",
+     "status": "active",
+     "v1": {
+      "post": false,
+      "why": [
+       "price 1.18 below min 1.27 (edge)",
+       "quality 48 < 55",
+       "reference: Pinnacle's price only - worth it only if a bookmaker pays the minimum"
+      ]
+     },
+     "v2": {
+      "post": false,
+      "why": [
+       "price 1.18 below min 1.27",
+       "quality 48 < 55",
+       "reference: Pinnacle's price only - worth it only if a bookmaker pays the minimum"
+      ]
+     }
+    },
+    {
+     "ev": null,
+     "fair": 1.25,
+     "gap": null,
+     "group": "Player shots",
+     "key": "Player_shots_Ivan_Brni_2_",
+     "minOdds": 1.32,
+     "minOddsV1": 1.32,
+     "minOddsV2": 1.3,
+     "nEff": 164,
+     "odds": null,
+     "oddsAgeMin": null,
+     "oddsStale": null,
+     "pMarket": null,
+     "pMarketKind": null,
+     "pQ": 76.9,
+     "prob": 79.7,
+     "probHigh": 84.7,
+     "probLow": 74.7,
+     "qualityBreakdown": {
+      "data": 7,
+      "ev": 0,
+      "evidence": 9,
+      "info": 2,
+      "market": 5,
+      "model": 10
+     },
+     "qualityScore": 33,
+     "selection": "Ivan Brnić 2+",
+     "status": "trial",
+     "v1": {
+      "post": false,
+      "why": [
+       "quality 33 < 60"
+      ]
+     },
+     "v2": {
+      "post": false,
+      "why": [
+       "quality 33 < 60"
+      ]
+     }
+    }
+   ],
+   "matchId": "2026-11-29-eyupspor-istanbul-basaksehir",
+   "minOdds": 1.6,
+   "needsPrice": true,
+   "needsSquadCheck": true,
+   "pick": "Over 1.5 (Total goals) + Ivan Brnić 2+ (Player shots)",
+   "rank": 102,
+   "sharedWith": [
+    90
+   ],
+   "start": "2026-11-29T13:00:00Z",
    "tier": "builder"
   },
   {
@@ -40581,9 +40477,9 @@
    "needsPrice": true,
    "needsSquadCheck": true,
    "pick": "Over 0.5 (Total goals) + Nahir Besara 1+ (Player shots on target)",
-   "rank": 104,
+   "rank": 103,
    "sharedWith": [
-    115
+    112
    ],
    "start": "2026-11-29T14:00:00Z",
    "tier": "builder"
@@ -40687,9 +40583,9 @@
    "needsPrice": true,
    "needsSquadCheck": true,
    "pick": "Over 0.5 (Total goals) + Dylan Vente 2+ (Player shots)",
-   "rank": 105,
+   "rank": 104,
    "sharedWith": [
-    84
+    81
    ],
    "start": "2026-11-29T13:30:00Z",
    "tier": "builder"
@@ -40798,7 +40694,118 @@
    "needsPrice": true,
    "needsSquadCheck": true,
    "pick": "Sirius over 0.5 (Team goals) + Isak Bjerkebo 2+ (Player shots)",
+   "rank": 105,
+   "start": "2026-11-29T14:00:00Z",
+   "tier": "builder"
+  },
+  {
+   "confidence": 63.6,
+   "event": "Elfsborg – GAIS",
+   "kind": "playerBuilder",
+   "legs": [
+    {
+     "anchored": "grid",
+     "drift": {
+      "kind": "grid",
+      "move": 0.8,
+      "since": "2026-11-27T19:46:25Z"
+     },
+     "ev": null,
+     "fair": 1.05,
+     "gap": null,
+     "group": "Total goals",
+     "key": "Total_goals_Over_0_5",
+     "minOdds": 1.09,
+     "minOddsV1": 1.09,
+     "minOddsV2": 1.09,
+     "nEff": 20000,
+     "odds": null,
+     "oddsAgeMin": 0,
+     "oddsStale": false,
+     "pMarket": null,
+     "pMarketKind": null,
+     "pQ": 94.8,
+     "prob": 94.9,
+     "probHigh": 94.9,
+     "probLow": 94.9,
+     "probModel": 93.0,
+     "qualityBreakdown": {
+      "data": 7,
+      "ev": 0,
+      "evidence": 9,
+      "info": 2,
+      "market": 5,
+      "model": 20
+     },
+     "qualityScore": 43,
+     "selection": "Over 0.5",
+     "status": "active",
+     "v1": {
+      "post": false,
+      "why": [
+       "quality 43 < 55"
+      ]
+     },
+     "v2": {
+      "post": false,
+      "why": [
+       "quality 43 < 55"
+      ]
+     }
+    },
+    {
+     "ev": null,
+     "fair": 1.49,
+     "gap": null,
+     "group": "Player shots",
+     "key": "Player_shots_Momoh_Kamara_2_",
+     "minOdds": 1.59,
+     "minOddsV1": 1.59,
+     "minOddsV2": 1.57,
+     "nEff": 164,
+     "odds": null,
+     "oddsAgeMin": null,
+     "oddsStale": null,
+     "pMarket": null,
+     "pMarketKind": null,
+     "pQ": 63.8,
+     "prob": 67.0,
+     "probHigh": 72.0,
+     "probLow": 62.0,
+     "qualityBreakdown": {
+      "data": 7,
+      "ev": 0,
+      "evidence": 9,
+      "info": 2,
+      "market": 5,
+      "model": 10
+     },
+     "qualityScore": 33,
+     "selection": "Momoh Kamara 2+",
+     "status": "trial",
+     "v1": {
+      "post": false,
+      "why": [
+       "quality 33 < 60"
+      ]
+     },
+     "v2": {
+      "post": false,
+      "why": [
+       "quality 33 < 60"
+      ]
+     }
+    }
+   ],
+   "matchId": "2026-11-29-elfsborg-gais",
+   "minOdds": 1.62,
+   "needsPrice": true,
+   "needsSquadCheck": true,
+   "pick": "Over 0.5 (Total goals) + Momoh Kamara 2+ (Player shots)",
    "rank": 106,
+   "sharedWith": [
+    56
+   ],
    "start": "2026-11-29T14:00:00Z",
    "tier": "builder"
   },
@@ -40907,120 +40914,9 @@
    "pick": "Over 1.5 (Total goals) + Mexx Meerdink 2+ (Player shots)",
    "rank": 107,
    "sharedWith": [
-    116
+    113
    ],
    "start": "2026-11-29T15:45:00Z",
-   "tier": "builder"
-  },
-  {
-   "confidence": 63.4,
-   "event": "Elfsborg – GAIS",
-   "kind": "playerBuilder",
-   "legs": [
-    {
-     "anchored": "grid",
-     "drift": {
-      "kind": "grid",
-      "move": 0.5,
-      "since": "2026-11-27T19:46:25Z"
-     },
-     "ev": null,
-     "fair": 1.06,
-     "gap": null,
-     "group": "Total goals",
-     "key": "Total_goals_Over_0_5",
-     "minOdds": 1.09,
-     "minOddsV1": 1.09,
-     "minOddsV2": 1.09,
-     "nEff": 20000,
-     "odds": null,
-     "oddsAgeMin": 0,
-     "oddsStale": false,
-     "pMarket": null,
-     "pMarketKind": null,
-     "pQ": 94.5,
-     "prob": 94.7,
-     "probHigh": 94.7,
-     "probLow": 94.7,
-     "probModel": 93.0,
-     "qualityBreakdown": {
-      "data": 7,
-      "ev": 0,
-      "evidence": 9,
-      "info": 2,
-      "market": 5,
-      "model": 20
-     },
-     "qualityScore": 43,
-     "selection": "Over 0.5",
-     "status": "active",
-     "v1": {
-      "post": false,
-      "why": [
-       "quality 43 < 55"
-      ]
-     },
-     "v2": {
-      "post": false,
-      "why": [
-       "quality 43 < 55"
-      ]
-     }
-    },
-    {
-     "ev": null,
-     "fair": 1.49,
-     "gap": null,
-     "group": "Player shots",
-     "key": "Player_shots_Momoh_Kamara_2_",
-     "minOdds": 1.59,
-     "minOddsV1": 1.59,
-     "minOddsV2": 1.57,
-     "nEff": 164,
-     "odds": null,
-     "oddsAgeMin": null,
-     "oddsStale": null,
-     "pMarket": null,
-     "pMarketKind": null,
-     "pQ": 63.8,
-     "prob": 67.0,
-     "probHigh": 72.0,
-     "probLow": 62.0,
-     "qualityBreakdown": {
-      "data": 7,
-      "ev": 0,
-      "evidence": 9,
-      "info": 2,
-      "market": 5,
-      "model": 10
-     },
-     "qualityScore": 33,
-     "selection": "Momoh Kamara 2+",
-     "status": "trial",
-     "v1": {
-      "post": false,
-      "why": [
-       "quality 33 < 60"
-      ]
-     },
-     "v2": {
-      "post": false,
-      "why": [
-       "quality 33 < 60"
-      ]
-     }
-    }
-   ],
-   "matchId": "2026-11-29-elfsborg-gais",
-   "minOdds": 1.63,
-   "needsPrice": true,
-   "needsSquadCheck": true,
-   "pick": "Over 0.5 (Total goals) + Momoh Kamara 2+ (Player shots)",
-   "rank": 108,
-   "sharedWith": [
-    56
-   ],
-   "start": "2026-11-29T14:00:00Z",
    "tier": "builder"
   },
   {
@@ -41122,6 +41018,109 @@
    "needsPrice": true,
    "needsSquadCheck": true,
    "pick": "Over 0.5 (Total goals) + Sead Hakšabanović 2+ (Player shots)",
+   "rank": 108,
+   "start": "2026-11-29T14:00:00Z",
+   "tier": "builder"
+  },
+  {
+   "confidence": 62.7,
+   "event": "Degerfors – Orgryte",
+   "kind": "playerBuilder",
+   "legs": [
+    {
+     "anchored": "grid",
+     "ev": null,
+     "fair": 1.06,
+     "gap": null,
+     "group": "Total goals",
+     "key": "Total_goals_Over_0_5",
+     "minOdds": 1.1,
+     "minOddsV1": 1.1,
+     "minOddsV2": 1.1,
+     "nEff": 20000,
+     "odds": null,
+     "oddsAgeMin": 0,
+     "oddsStale": false,
+     "pMarket": null,
+     "pMarketKind": null,
+     "pQ": 93.9,
+     "prob": 94.0,
+     "probHigh": 94.0,
+     "probLow": 94.0,
+     "probModel": 94.2,
+     "qualityBreakdown": {
+      "data": 7,
+      "ev": 0,
+      "evidence": 9,
+      "info": 2,
+      "market": 5,
+      "model": 20
+     },
+     "qualityScore": 43,
+     "selection": "Over 0.5",
+     "status": "active",
+     "v1": {
+      "post": false,
+      "why": [
+       "quality 43 < 55"
+      ]
+     },
+     "v2": {
+      "post": false,
+      "why": [
+       "quality 43 < 55"
+      ]
+     }
+    },
+    {
+     "ev": null,
+     "fair": 1.5,
+     "gap": null,
+     "group": "Player shots",
+     "key": "Player_shots_Dijan_Vukojevi_2_",
+     "minOdds": 1.59,
+     "minOddsV1": 1.59,
+     "minOddsV2": 1.58,
+     "nEff": 164,
+     "odds": null,
+     "oddsAgeMin": null,
+     "oddsStale": null,
+     "pMarket": null,
+     "pMarketKind": null,
+     "pQ": 63.5,
+     "prob": 66.7,
+     "probHigh": 71.7,
+     "probLow": 61.7,
+     "qualityBreakdown": {
+      "data": 7,
+      "ev": 0,
+      "evidence": 9,
+      "info": 2,
+      "market": 5,
+      "model": 10
+     },
+     "qualityScore": 33,
+     "selection": "Dijan Vukojević 2+",
+     "status": "trial",
+     "v1": {
+      "post": false,
+      "why": [
+       "quality 33 < 60"
+      ]
+     },
+     "v2": {
+      "post": false,
+      "why": [
+       "quality 33 < 60"
+      ]
+     }
+    }
+   ],
+   "matchId": "2026-11-29-degerfors-orgryte",
+   "minOdds": 1.65,
+   "needsPrice": true,
+   "needsSquadCheck": true,
+   "pick": "Over 0.5 (Total goals) + Dijan Vukojević 2+ (Player shots)",
    "rank": 109,
    "start": "2026-11-29T14:00:00Z",
    "tier": "builder"
@@ -41231,7 +41230,7 @@
    "pick": "Over 1.5 (Total goals) + Nicolò Tresoldi 2+ (Player shots)",
    "rank": 110,
    "sharedWith": [
-    94
+    91
    ],
    "start": "2026-11-29T17:30:00Z",
    "tier": "builder"
@@ -41348,7 +41347,7 @@
    "tier": "builder"
   },
   {
-   "confidence": 61.3,
+   "confidence": 61.2,
    "event": "Union Saint-Gilloise – Gent",
    "kind": "playerBuilder",
    "legs": [
@@ -41368,10 +41367,10 @@
      "oddsStale": false,
      "pMarket": null,
      "pMarketKind": null,
-     "pQ": 93.0,
-     "prob": 93.2,
-     "probHigh": 93.2,
-     "probLow": 93.2,
+     "pQ": 92.9,
+     "prob": 93.0,
+     "probHigh": 93.0,
+     "probLow": 93.0,
      "probModel": 94.1,
      "qualityBreakdown": {
       "data": 7,
@@ -41442,13 +41441,13 @@
     }
    ],
    "matchId": "2026-11-29-union-saint-gilloise-gent",
-   "minOdds": 1.68,
+   "minOdds": 1.69,
    "needsPrice": true,
    "needsSquadCheck": true,
    "pick": "Over 0.5 (Total goals) + Raul Florucz 2+ (Player shots)",
    "rank": 112,
    "sharedWith": [
-    65
+    62
    ],
    "start": "2026-11-29T18:15:00Z",
    "tier": "builder"
@@ -41554,37 +41553,42 @@
    "pick": "Celtic over 0.5 (Team goals) + Cláudio Braga 2+ (Player shots)",
    "rank": 113,
    "sharedWith": [
-    114
+    111
    ],
    "start": "2026-11-29T15:00:00Z",
    "tier": "builder"
   },
   {
-   "confidence": 59.6,
-   "event": "Eyupspor – Istanbul Basaksehir",
+   "confidence": 59.4,
+   "event": "Fenerbahce – Erzurumspor",
    "kind": "playerBuilder",
    "legs": [
     {
      "anchored": true,
-     "ev": -4.3,
-     "fair": 1.23,
+     "drift": {
+      "kind": "price",
+      "move": -0.5,
+      "since": "2026-11-27T20:47:13Z"
+     },
+     "ev": -4.9,
+     "fair": 1.24,
      "gap": 0.0,
      "group": "Total goals",
      "key": "Total_goals_Over_1_5",
-     "minOdds": 1.27,
-     "minOddsV1": 1.27,
-     "minOddsV2": 1.27,
+     "minOdds": 1.28,
+     "minOddsV1": 1.28,
+     "minOddsV2": 1.28,
      "nEff": 20000,
      "odds": 1.1754,
      "oddsAgeMin": 0,
      "oddsStale": false,
-     "pMarket": 81.4,
+     "pMarket": 80.9,
      "pMarketKind": "novig",
-     "pQ": 81.2,
-     "prob": 81.4,
-     "probHigh": 81.4,
-     "probLow": 81.4,
-     "probModel": 76.1,
+     "pQ": 80.6,
+     "prob": 80.9,
+     "probHigh": 80.9,
+     "probLow": 80.9,
+     "probModel": 82.7,
      "qualityBreakdown": {
       "data": 7,
       "ev": 0.0,
@@ -41599,7 +41603,7 @@
      "v1": {
       "post": false,
       "why": [
-       "price 1.18 below min 1.27 (edge)",
+       "price 1.18 below min 1.28 (edge)",
        "quality 48 < 55",
        "reference: Pinnacle's price only - worth it only if a bookmaker pays the minimum"
       ]
@@ -41607,7 +41611,7 @@
      "v2": {
       "post": false,
       "why": [
-       "price 1.18 below min 1.27",
+       "price 1.18 below min 1.28",
        "quality 48 < 55",
        "reference: Pinnacle's price only - worth it only if a bookmaker pays the minimum"
       ]
@@ -41615,10 +41619,10 @@
     },
     {
      "ev": null,
-     "fair": 1.37,
+     "fair": 1.36,
      "gap": null,
      "group": "Player shots",
-     "key": "Player_shots_Eldor_Shomurodov_2_",
+     "key": "Player_shots_Mason_Greenwood_2_",
      "minOdds": 1.44,
      "minOddsV1": 1.44,
      "minOddsV2": 1.43,
@@ -41628,10 +41632,10 @@
      "oddsStale": null,
      "pMarket": null,
      "pMarketKind": null,
-     "pQ": 70.2,
-     "prob": 73.2,
-     "probHigh": 78.2,
-     "probLow": 68.2,
+     "pQ": 70.4,
+     "prob": 73.4,
+     "probHigh": 78.4,
+     "probLow": 68.4,
      "qualityBreakdown": {
       "data": 7,
       "ev": 0,
@@ -41641,7 +41645,7 @@
       "model": 10
      },
      "qualityScore": 33,
-     "selection": "Eldor Shomurodov 2+",
+     "selection": "Mason Greenwood 2+",
      "status": "trial",
      "v1": {
       "post": false,
@@ -41657,16 +41661,16 @@
      }
     }
    ],
-   "matchId": "2026-11-29-eyupspor-istanbul-basaksehir",
-   "minOdds": 1.73,
+   "matchId": "2026-11-29-fenerbahce-erzurumspor",
+   "minOdds": 1.74,
    "needsPrice": true,
    "needsSquadCheck": true,
-   "pick": "Over 1.5 (Total goals) + Eldor Shomurodov 2+ (Player shots)",
+   "pick": "Over 1.5 (Total goals) + Mason Greenwood 2+ (Player shots)",
    "rank": 114,
    "sharedWith": [
-    93
+    64
    ],
-   "start": "2026-11-29T13:00:00Z",
+   "start": "2026-11-29T16:00:00Z",
    "tier": "builder"
   },
   {
@@ -41770,124 +41774,9 @@
    "pick": "Over 0.5 (Total goals) + Ricardo Horta 2+ (Player shots)",
    "rank": 115,
    "sharedWith": [
-    71
+    68
    ],
    "start": "2026-11-30T20:15:00Z",
-   "tier": "builder"
-  },
-  {
-   "confidence": 59.3,
-   "event": "Fenerbahce – Erzurumspor",
-   "kind": "playerBuilder",
-   "legs": [
-    {
-     "anchored": true,
-     "drift": {
-      "kind": "price",
-      "move": -0.5,
-      "since": "2026-11-27T20:47:13Z"
-     },
-     "ev": -4.9,
-     "fair": 1.24,
-     "gap": 0.0,
-     "group": "Total goals",
-     "key": "Total_goals_Over_1_5",
-     "minOdds": 1.28,
-     "minOddsV1": 1.28,
-     "minOddsV2": 1.28,
-     "nEff": 20000,
-     "odds": 1.1764,
-     "oddsAgeMin": 0,
-     "oddsStale": false,
-     "pMarket": 80.8,
-     "pMarketKind": "novig",
-     "pQ": 80.6,
-     "prob": 80.8,
-     "probHigh": 80.8,
-     "probLow": 80.8,
-     "probModel": 82.7,
-     "qualityBreakdown": {
-      "data": 7,
-      "ev": 0.0,
-      "evidence": 9,
-      "info": 2,
-      "market": 10,
-      "model": 20
-     },
-     "qualityScore": 48,
-     "selection": "Over 1.5",
-     "status": "active",
-     "v1": {
-      "post": false,
-      "why": [
-       "price 1.18 below min 1.28 (edge)",
-       "quality 48 < 55",
-       "reference: Pinnacle's price only - worth it only if a bookmaker pays the minimum"
-      ]
-     },
-     "v2": {
-      "post": false,
-      "why": [
-       "price 1.18 below min 1.28",
-       "quality 48 < 55",
-       "reference: Pinnacle's price only - worth it only if a bookmaker pays the minimum"
-      ]
-     }
-    },
-    {
-     "ev": null,
-     "fair": 1.36,
-     "gap": null,
-     "group": "Player shots",
-     "key": "Player_shots_Mason_Greenwood_2_",
-     "minOdds": 1.44,
-     "minOddsV1": 1.44,
-     "minOddsV2": 1.43,
-     "nEff": 164,
-     "odds": null,
-     "oddsAgeMin": null,
-     "oddsStale": null,
-     "pMarket": null,
-     "pMarketKind": null,
-     "pQ": 70.4,
-     "prob": 73.4,
-     "probHigh": 78.4,
-     "probLow": 68.4,
-     "qualityBreakdown": {
-      "data": 7,
-      "ev": 0,
-      "evidence": 9,
-      "info": 2,
-      "market": 5,
-      "model": 10
-     },
-     "qualityScore": 33,
-     "selection": "Mason Greenwood 2+",
-     "status": "trial",
-     "v1": {
-      "post": false,
-      "why": [
-       "quality 33 < 60"
-      ]
-     },
-     "v2": {
-      "post": false,
-      "why": [
-       "quality 33 < 60"
-      ]
-     }
-    }
-   ],
-   "matchId": "2026-11-29-fenerbahce-erzurumspor",
-   "minOdds": 1.74,
-   "needsPrice": true,
-   "needsSquadCheck": true,
-   "pick": "Over 1.5 (Total goals) + Mason Greenwood 2+ (Player shots)",
-   "rank": 116,
-   "sharedWith": [
-    67
-   ],
-   "start": "2026-11-29T16:00:00Z",
    "tier": "builder"
   },
   {
@@ -41989,7 +41878,7 @@
    "needsPrice": true,
    "needsSquadCheck": true,
    "pick": "Kalmar over 0.5 (Team goals) + Linus Carlstrand 2+ (Player shots)",
-   "rank": 117,
+   "rank": 116,
    "start": "2026-11-29T14:00:00Z",
    "tier": "builder"
   }
@@ -41997,8 +41886,8 @@
  "skipped": [],
  "summary": {
   "both": 0,
-  "lines": 5246,
-  "priced": 1178,
+  "lines": 5233,
+  "priced": 1174,
   "v1Only": 0,
   "v1Post": 0,
   "v2Only": 1,
