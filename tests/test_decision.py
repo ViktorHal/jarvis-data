@@ -9,7 +9,11 @@ D.DEFAULT_CONFIG["marketAnchor"] = False   # the legacy tests below describe 3.7
 import model  # noqa: E402
 from datetime import datetime, timedelta
 
-CFG = D.load_config()
+# Every test written before 3.14 exercises a mechanism that still has to work when the verified-price gate
+# is off (he can turn it off, and the price checks, combos and builders are all still in the code). So the
+# shared config here keeps the gate OFF, and the 3.14 tests below switch it on explicitly.
+CFG = D.load_config({"verifiedOnly": {"on": False}})
+CFG_314 = D.load_config({"marketAnchor": True})   # 3.14 only ever offers a market-priced line
 NOW = "2026-11-25T12:00:00Z"
 
 
@@ -288,7 +292,7 @@ def test_basketball_is_off_but_still_priced():
 def test_products_respect_exposure_and_run_limits():
     ms = [priced_match(i) for i in range(12)]
     res = D.run({"now": NOW, "matches": ms, "markets": STATUSES, "openBets": [{"matchId": "m0"}, {"matchId": "m0"}],
-                 "config": {"mode": "active", "maxPerEvent": 2}})       # a cap still works when the owner sets one
+                 "config": {"verifiedOnly": {"on": False}, "mode": "active", "maxPerEvent": 2}})       # a cap still works when the owner sets one
     prods = res["products"]
     assert len([p for p in prods if p["tier"] in ("safe", "value", "long")]) == 11   # no quotas: one per free match
     per = {}
@@ -304,7 +308,7 @@ def test_no_cap_per_match_when_switched_off_and_shared_matches_flagged():
     assert CFG["maxPerEvent"] == 2                 # 3.6 default: two products per match
     ms = [priced_match(i) for i in range(4)]
     res = D.run({"now": NOW, "matches": ms, "markets": STATUSES, "openBets": [{"matchId": "m0"}, {"matchId": "m0"}],
-                 "config": {"mode": "active", "maxPerEvent": None}})
+                 "config": {"verifiedOnly": {"on": False}, "mode": "active", "maxPerEvent": None}})
     prods = res["products"]
     assert any(p.get("matchId") == "m0" for p in prods)          # two open bets no longer block a match
     mids = [D._mids(p) for p in prods]
@@ -322,7 +326,7 @@ def test_no_cap_per_match_when_switched_off_and_shared_matches_flagged():
 
 def test_no_value_means_no_products():
     ms = [priced_match(i, odds_factor=0.95) for i in range(5)]   # every price below fair
-    res = D.run({"now": NOW, "matches": ms, "markets": STATUSES, "openBets": [], "config": {"mode": "active"}})
+    res = D.run({"now": NOW, "matches": ms, "markets": STATUSES, "openBets": [], "config": {"verifiedOnly": {"on": False}, "mode": "active"}})
     assert not [p for p in res["products"] if p["tier"] != "builder"]
 
 
@@ -406,7 +410,7 @@ def test_one_builder_per_match_allowed():
     for m in ms:   # make the model disagree mildly with the market so builders exist
         for k in list(m["marketOdds"]):
             m["marketOdds"][k] = round(m["marketOdds"][k] * 1.06, 2)
-    res = D.run({"now": NOW, "matches": ms, "markets": STATUSES, "openBets": [], "config": {"mode": "active"}})
+    res = D.run({"now": NOW, "matches": ms, "markets": STATUSES, "openBets": [], "config": {"verifiedOnly": {"on": False}, "mode": "active"}})
     b = [p for p in res["products"] if p["tier"] == "builder"]
     assert len({p["matchId"] for p in b}) == len(b)
 
@@ -912,7 +916,7 @@ def test_36_line_window_and_favourites():
     assert near("Team corners", "A over 4.5") and not near("Team corners", "A over 2.5")
     assert near("Total goals", "Over 1.5")
     ms = [priced_match(i) for i in range(3)]
-    res = D.run({"now": NOW, "matches": ms, "markets": STATUSES, "openBets": [], "config": {"mode": "active"}})
+    res = D.run({"now": NOW, "matches": ms, "markets": STATUSES, "openBets": [], "config": {"verifiedOnly": {"on": False}, "mode": "active"}})
     assert isinstance(res["favourites"], list)
     assert len({f["matchId"] for f in res["favourites"]}) == len(res["favourites"])
     assert all(f["prob"] >= 72 for f in res["favourites"])
@@ -926,9 +930,9 @@ def test_36_line_window_and_favourites():
 def test_38_market_anchor():
     D.DEFAULT_CONFIG["marketAnchor"] = True
     try:
-        cfg = D.load_config()
+        cfg = D.load_config({"verifiedOnly": {"on": False}})
         ms = [priced_match(i) for i in range(3)]
-        res = D.run({"now": NOW, "matches": ms, "markets": STATUSES, "openBets": [], "config": {"mode": "active"}})
+        res = D.run({"now": NOW, "matches": ms, "markets": STATUSES, "openBets": [], "config": {"verifiedOnly": {"on": False}, "mode": "active"}})
         rows = [r for m in res["matches"] for r in m["markets"]]
         anchored = [r for r in rows if r.get("anchored") is True]
         assert anchored, "complete Pinnacle sets anchor the probability"
@@ -946,7 +950,7 @@ def test_38_market_anchor():
         key = next(r["key"] for r in anchored if r["key"].startswith("Match_result") and r["key"] in m["marketOdds"])
         prow = next(r for r in anchored if r["key"] == key)
         m["mgmLines"] = {key: round(prow["minOdds"] + 0.3, 2)}
-        res2 = D.run({"now": NOW, "matches": [m], "markets": STATUSES, "openBets": [], "config": {"mode": "active"}})
+        res2 = D.run({"now": NOW, "matches": [m], "markets": STATUSES, "openBets": [], "config": {"verifiedOnly": {"on": False}, "mode": "active"}})
         r2 = next(r for r in res2["matches"][0]["markets"] if r["key"] == key)
         assert "reference" not in " ".join(r2["v1"]["why"])
     finally:
@@ -958,10 +962,10 @@ def test_39_the_price_hunt_needs_pinnacle_to_have_moved_toward_the_pick():
     where Pinnacle itself has moved >= 2 points toward the pick. So no movement, no hunt."""
     D.DEFAULT_CONFIG["marketAnchor"] = True
     try:
-        cfg = D.load_config()
+        cfg = D.load_config({"verifiedOnly": {"on": False}})
         ms = [priced_match(i) for i in range(4)]
         quiet = D.run({"now": NOW, "matches": [dict(m) for m in ms], "markets": STATUSES, "openBets": [],
-                       "config": {"mode": "active"}})
+                       "config": {"verifiedOnly": {"on": False}, "mode": "active"}})
         assert quiet["hunts"] == [], "nothing has moved, so nothing is hunted"
         # give one long-odds outcome of each match a drift, two of them big enough
         picked = []
@@ -969,7 +973,7 @@ def test_39_the_price_hunt_needs_pinnacle_to_have_moved_toward_the_pick():
             key = max((k for k in m["marketOdds"] if k.startswith("Match_result")), key=lambda k: m["marketOdds"][k])
             m["drift"] = {key: {"move": move, "first": 0.20, "since": "2026-11-25T09:00:00Z"}}
             picked.append((m["id"], key, move))
-        res = D.run({"now": NOW, "matches": ms, "markets": STATUSES, "openBets": [], "config": {"mode": "active"}})
+        res = D.run({"now": NOW, "matches": ms, "markets": STATUSES, "openBets": [], "config": {"verifiedOnly": {"on": False}, "mode": "active"}})
         got = {(h["matchId"], h["key"]) for h in res["hunts"]}
         for mid, key, move in picked:
             fair_ok = any(r["key"] == key and cfg["hunt"]["fair"][0] <= 100 / r["prob"] <= cfg["hunt"]["fair"][1]
@@ -986,7 +990,7 @@ def test_39_the_price_hunt_needs_pinnacle_to_have_moved_toward_the_pick():
 def test_39_only_lines_a_bookmaker_quotes_are_offered():
     """Pinnacle quoted corner totals of 8.5-11.5 on 117 matches and never 12.5, and the owner found 12.5 corners
     and 6.5 cards missing at all three of his bookmakers. Such lines are no longer offered, however likely."""
-    cfg = D.load_config()
+    cfg = D.load_config({"verifiedOnly": {"on": False}})
     rng = cfg["hitrate"]["offerLines"]
     m = {"expected": {"corners": 11.0, "cards": 5.2, "corners_home": 5.8, "corners_away": 5.2},
          "grid": {"home": "Alpha", "away": "Beta"}}
@@ -1039,9 +1043,9 @@ def test_310_fit_market_grid_recovers_the_rates_that_made_the_prices():
 def test_310_goal_lines_pinnacle_does_not_quote_are_priced_by_the_fitted_grid():
     D.DEFAULT_CONFIG["marketAnchor"] = True
     try:
-        cfg = D.load_config()
+        cfg = D.load_config({"verifiedOnly": {"on": False}})
         res = D.run({"now": NOW, "matches": [priced_match(i) for i in range(3)], "markets": STATUSES,
-                     "openBets": [], "config": {"mode": "active", "profile": "hitrate"}})
+                     "openBets": [], "config": {"verifiedOnly": {"on": False}, "mode": "active", "profile": "hitrate"}})
         for m in res["matches"]:
             g = m["grid"]
             assert g["source"] == "market" and g["cv"] == cfg["marketGrid"]["cv"] and "modelLh" in g
@@ -1079,7 +1083,7 @@ def test_310_the_market_move_reaches_the_lines_pinnacle_does_not_quote():
             if k.startswith("Match_result") or k.startswith("Total_goals"):
                 first = p - 0.03 if "_Over_" in k else p + 0.03 if "_Under_" in k else p
                 m["drift"][k] = {"move": round(p - first, 5), "first": round(first, 5), "since": "2026-11-25T09:00:00Z"}
-        res = D.run({"now": NOW, "matches": [m], "markets": STATUSES, "openBets": [], "config": {"mode": "active"}})
+        res = D.run({"now": NOW, "matches": [m], "markets": STATUSES, "openBets": [], "config": {"verifiedOnly": {"on": False}, "mode": "active"}})
         rows = {(r["group"], r["selection"]): r for r in res["matches"][0]["markets"]}
         quoted = rows[("Total goals", "Over 2.5")]
         assert quoted["anchored"] is True and quoted["drift"]["kind"] == "price"
@@ -1093,7 +1097,7 @@ def test_310_the_market_move_reaches_the_lines_pinnacle_does_not_quote():
                 assert rows[key]["drift"]["move"] < 0
         # no drift recorded means no drift field anywhere
         plain = D.run({"now": NOW, "matches": [priced_match(0)], "markets": STATUSES, "openBets": [],
-                       "config": {"mode": "active"}})
+                       "config": {"verifiedOnly": {"on": False}, "mode": "active"}})
         assert not [r for r in plain["matches"][0]["markets"] if r.get("drift")]
     finally:
         D.DEFAULT_CONFIG["marketAnchor"] = False
@@ -1105,7 +1109,7 @@ def test_311_the_cushion_drops_only_where_the_market_is_moving():
     movement: same line, same probability, two different minimum prices."""
     D.DEFAULT_CONFIG["marketAnchor"] = True
     try:
-        cfg = D.load_config()
+        cfg = D.load_config({"verifiedOnly": {"on": False}})
         base = priced_match(0)
         novig = D.market_probs([{"group": r["group"], "selection": r["selection"]}
                                 for r in model.run({"sport": "football", **base["inputs"]})["markets"]],
@@ -1121,7 +1125,7 @@ def test_311_the_cushion_drops_only_where_the_market_is_moving():
                                   for k, p in novig.items() if k.startswith(("Match_result", "Total_goals"))})
         out = {}
         for tag, m in (("moving", moving), ("still", still)):
-            res = D.run({"now": NOW, "matches": [m], "markets": STATUSES, "openBets": [], "config": {"mode": "active"}})
+            res = D.run({"now": NOW, "matches": [m], "markets": STATUSES, "openBets": [], "config": {"verifiedOnly": {"on": False}, "mode": "active"}})
             out[tag] = {(r["group"], r["selection"]): r for r in res["matches"][0]["markets"]}
         key = ("Total goals", "Over 2.5")
         a, b = out["moving"][key], out["still"][key]
@@ -1136,7 +1140,7 @@ def test_311_the_cushion_drops_only_where_the_market_is_moving():
         assert away is not None and not away.get("driftEdged") and away["minOddsV1"] > 100 / away["prob"]
         # and the hunt list still asks for the full cushion, never the relaxed price
         hunted = D.run({"now": NOW, "matches": [moving], "markets": STATUSES, "openBets": [],
-                        "config": {"mode": "active"}})["hunts"]
+                        "config": {"verifiedOnly": {"on": False}, "mode": "active"}})["hunts"]
         for h in hunted:
             assert h["minOdds"] >= h["fair"]
     finally:
@@ -1149,12 +1153,12 @@ def test_312_a_grid_priced_line_is_as_stale_as_the_prices_it_was_fitted_to():
     staleness rule never looked at them. Now they inherit the age of the prices the grid was fitted to."""
     D.DEFAULT_CONFIG["marketAnchor"] = True
     try:
-        cfg = D.load_config()
+        cfg = D.load_config({"verifiedOnly": {"on": False}})
         stale_min = cfg.get("staleOddsMin", 180)
         m = priced_match(0)
         old = (datetime.fromisoformat(NOW.replace("Z", "+00:00")) - timedelta(minutes=stale_min + 120)).isoformat()
         m["oddsAt"] = {k: old.replace("+00:00", "Z") for k in m["marketOdds"]}
-        res = D.run({"now": NOW, "matches": [m], "markets": STATUSES, "openBets": [], "config": {"mode": "active"}})
+        res = D.run({"now": NOW, "matches": [m], "markets": STATUSES, "openBets": [], "config": {"verifiedOnly": {"on": False}, "mode": "active"}})
         rows = res["matches"][0]["markets"]
         grid = [r for r in rows if r.get("anchored") == "grid"]
         assert grid, "the grid still prices them"
@@ -1170,7 +1174,7 @@ def test_312_a_grid_priced_line_is_as_stale_as_the_prices_it_was_fitted_to():
         # fresh prices: the same lines are posted again
         m["oddsAt"] = {k: NOW for k in m["marketOdds"]}
         fresh = D.run({"now": NOW, "matches": [m], "markets": STATUSES, "openBets": [],
-                       "config": {"mode": "active", "profile": "hitrate"}})
+                       "config": {"verifiedOnly": {"on": False}, "mode": "active", "profile": "hitrate"}})
         assert [b for b in fresh["products"] if any(r.get("anchored") == "grid" for _, r in D._rows_of(b))]
     finally:
         D.DEFAULT_CONFIG["marketAnchor"] = False
@@ -1185,14 +1189,14 @@ def test_313_a_bookmaker_price_from_the_feed_decides_instead_of_a_price_check():
         base = priced_match(0)
         key = D.line_key("Total goals", "Over 1.5")
         # what the line needs, from a run with no bookmaker prices at all
-        plain = D.process_match(dict(base), STATUSES, NOW, D.load_config())
+        plain = D.process_match(dict(base), STATUSES, NOW, D.load_config({"verifiedOnly": {"on": False}}))
         row = [r for r in plain["markets"] if r["key"] == key][0]
         need = row["minOdds"]
         assert row.get("book") is None and row.get("odds") is not None   # Pinnacle's own price, not his
         assert [w for w in row["v1"]["why"] if w.startswith("reference: Pinnacle")]
 
         generous = dict(base, bookOdds={key: {"svenskaspel": round(need + 0.05, 2), "betmgm": round(need - 0.03, 2)}})
-        r2 = [r for r in D.process_match(generous, STATUSES, NOW, D.load_config())["markets"] if r["key"] == key][0]
+        r2 = [r for r in D.process_match(generous, STATUSES, NOW, D.load_config({"verifiedOnly": {"on": False}}))["markets"] if r["key"] == key][0]
         assert r2["book"] == "svenskaspel" and r2["bookPrice"] == round(need + 0.05, 2)
         assert r2["odds"] == r2["bookPrice"], "the best of his own bookmakers is the price that counts"
         assert not [w for w in r2["v1"]["why"] if w.startswith("reference: Pinnacle")]
@@ -1200,13 +1204,91 @@ def test_313_a_bookmaker_price_from_the_feed_decides_instead_of_a_price_check():
         assert r2["ev"] is not None and r2["ev"] > 0
 
         stingy = dict(base, bookOdds={key: {"svenskaspel": round(need - 0.10, 2)}})
-        r3 = [r for r in D.process_match(stingy, STATUSES, NOW, D.load_config())["markets"] if r["key"] == key][0]
+        r3 = [r for r in D.process_match(stingy, STATUSES, NOW, D.load_config({"verifiedOnly": {"on": False}}))["markets"] if r["key"] == key][0]
         assert r3["book"] == "svenskaspel" and not r3["v1"]["post"]
         assert [w for w in r3["v1"]["why"] if w.startswith("price ")], r3["v1"]["why"]
 
         # a price he typed himself still wins: it is what he actually saw
         typed = dict(base, bookOdds={key: {"svenskaspel": 9.0}}, mgmLines={key: round(need + 0.01, 2)})
-        r4 = [r for r in D.process_match(typed, STATUSES, NOW, D.load_config())["markets"] if r["key"] == key][0]
+        r4 = [r for r in D.process_match(typed, STATUSES, NOW, D.load_config({"verifiedOnly": {"on": False}}))["markets"] if r["key"] == key][0]
         assert r4["odds"] == round(need + 0.01, 2) and r4["bookPrice"] == 9.0
     finally:
         D.DEFAULT_CONFIG["marketAnchor"] = False
+
+
+# --- 3.14: a verified price, or nothing -------------------------------------------------------------------
+
+def _314_match(book_price=None, pinnacle=(1.96, 3.25, 4.66), odds_at=None):
+    """A match with a complete Pinnacle 1X2 set, so the probability is the market's, and optionally one of his
+    own bookmakers' prices on the home side."""
+    m = football_match()
+    m["marketOdds"] = {"Match_result_Alpha": pinnacle[0], "Match_result_Draw": pinnacle[1],
+                       "Match_result_Beta": pinnacle[2]}
+    m["oddsAt"] = {k: (odds_at or NOW) for k in m["marketOdds"]}
+    if book_price is not None:
+        m["bookOdds"] = {"Match_result_Alpha": {"svenskaspel_se": book_price}}
+    return m
+
+
+def _314_row(m, key="Match_result_Alpha", cfg=None):
+    rows = D.process_match(m, STATUSES, NOW, cfg or CFG_314)["markets"]
+    return [r for r in rows if r["key"] == key][0]
+
+
+def test_314_nothing_is_offered_without_a_price_from_his_own_bookmakers():
+    r = _314_row(_314_match())                      # Pinnacle's price only
+    assert r["odds"] == 1.96 and not r["v1"]["post"]
+    assert [w for w in r["v1"]["why"] if "no price from his own bookmakers" in w], r["v1"]["why"]
+    # and with the gate off the old behaviour is untouched
+    assert not [w for w in _314_row(_314_match(), cfg=CFG)["v1"]["why"] if "no price from his own" in w]
+
+
+def test_314_a_bookmaker_price_above_the_minimum_is_offered_ready_to_play():
+    r = _314_row(_314_match(book_price=2.15))
+    assert r["anchored"] is True, "the probability must be the market's, never the model's"
+    assert r["book"] == "svenskaspel_se" and r["bookPrice"] == 2.15 and r["odds"] == 2.15
+    assert r["odds"] >= r["minOdds"] and r["v1"]["post"]
+    assert not r["v1"]["why"], r["v1"]["why"]
+
+
+def test_314_a_bookmaker_price_below_the_minimum_is_not_offered_at_all():
+    r = _314_row(_314_match(book_price=2.05))       # under the 3% cushion over Pinnacle's fair price
+    assert r["odds"] == 2.05 and r["odds"] < r["minOdds"] and not r["v1"]["post"]
+    # it is refused on the price, not on the missing-price rule: he has nothing to go and check
+    assert not [w for w in r["v1"]["why"] if "no price from his own bookmakers" in w]
+
+
+def test_314_short_odds_are_refused_however_likely_they_are():
+    # The whole fault of 29 Nov: six near-certainties at 1.21-1.34, all correct, none playable.
+    m = _314_match(book_price=1.40, pinnacle=(1.30, 5.0, 11.0))
+    r = _314_row(m)
+    assert r["prob"] > 70 and not r["v1"]["post"]
+    assert [w for w in r["v1"]["why"] if "below the 1.5 floor" in w], r["v1"]["why"]
+
+
+def test_314_long_odds_are_refused_because_no_edge_was_measured_there():
+    m = _314_match(book_price=6.0, pinnacle=(5.5, 4.0, 1.6))
+    r = _314_row(m)
+    assert 1 / (r["prob"] / 100) > 3.5
+    assert not r["v1"]["post"]
+    assert [w for w in r["v1"]["why"] if "longer than 3.5" in w], r["v1"]["why"]
+
+
+def test_314_no_product_ever_asks_him_to_check_a_price():
+    ms = [_314_match(book_price=2.15)]
+    ms[0]["id"], ms[0]["bookOddsAt"] = "m314", NOW
+    res = D.run({"now": NOW, "matches": ms, "markets": STATUSES, "openBets": [],
+                 "config": {"mode": "active", "profile": "value", "marketAnchor": True}})
+    assert res["products"], "a verified price must still produce a bet"
+    for b in res["products"]:
+        for _, r in D._rows_of(b):
+            assert r.get("odds") is not None, "a posted line without a price means a price check for him"
+            assert r.get("bookPrice") is not None, f"{r.get('selection')} has no bookmaker price"
+        assert b.get("needsPrice") is not True
+
+
+def test_314_the_window_matches_the_measured_research():
+    vo = CFG_314["verifiedOnly"]
+    assert vo["on"] is True
+    assert vo["minOdds"] == 1.50          # at odds under 1.4 only 7.6% of lines ever reach fair + 3%
+    assert vo["maxFair"] == 3.50          # above fair 3.5 the measured return is flat

@@ -37,7 +37,7 @@ try:  # hockey model 1.2 (production for hockey from 26 Nov 2026 when its inputs
 except Exception:  # a missing or broken hockey12.py falls back to 1.1, recorded per match
     hockey12 = None
 
-VERSION = "3.13"
+VERSION = "3.14"
 
 DEFAULT_CONFIG = {
     "mode": "shadow",                 # "shadow" | "active"
@@ -125,6 +125,27 @@ DEFAULT_CONFIG = {
     # where the model was 4.0-5.6 points out. cv is the extra spread the market's own distribution has over
     # independent Poisson (0.25 fitted on those lines; 0 is the plain grid).
     "marketGrid": {"cv": 0.25, "maxResidual": 0.02},
+    # 3.14 A VERIFIED PRICE, OR NOTHING (owner, 29 Nov 2026: "I am expected to do far too much. Check a pile of
+    # bets. Check the odds at all three. Tick off whether I played them. It is far too much.")
+    #
+    # On 29 Nov Jarvis posted sixteen products and every one of them said "check the price". Six reached a final
+    # call, all six were right, and not one could be played: Lyon, Gil Vicente, Hoffenheim, Antwerp, Palace and
+    # Roma were all marked price_below_min. They were near-certainties - "Besiktas to score", "over 1.5 goals" -
+    # at fair odds 1.21 to 1.34, needing 1.25 to 1.33 from a Swedish bookmaker. At those odds the margin takes
+    # the whole overlay, so they are not long shots that missed, they are structurally unplayable. A 6 of 6 hit
+    # rate that returns nothing measures nothing, and the price check fell on him every single time.
+    #
+    # So: a line is offered only when a bookmaker he has an account at ALREADY pays the minimum. No product
+    # asks him to go and look, which also removes typing the price in and marking what he played. The window
+    # comes from research/where_is_the_edge.json (125,000 lines): a soft price at or above fair + 3% returned
+    # +6.2% over 12,163 bets, but only about a tenth of lines ever qualify, and at odds under 1.4 only 7.6% do,
+    # while above fair 3.5 the return is flat. minOdds is the floor on the price he would take; maxFair the
+    # ceiling on the line's own fair price.
+    #
+    # The cost is honest: far fewer bets, some days none at all. On the board of 29 Nov it turned sixteen price
+    # checks into one ready bet - Espanyol at Svenska Spel 2.07 against Pinnacle's fair 2.02, with Pinnacle
+    # moving 2.3 points toward it. That is the trade he chose: few but finished.
+    "verifiedOnly": {"on": True, "minOdds": 1.50, "maxFair": 3.50},
     # 3.11 THE MOVEMENT EXCEPTION (owner, 28 Nov 2026: "choose for yourself about the margin; think that he should
     # make money"). Jarvis' standing rule is a 3% cushion over fair - a price that is positive expected value by
     # the market's own reckoning. On lines the market is MOVING toward, that cushion costs more than it earns:
@@ -833,6 +854,17 @@ def process_match(m, statuses, now, cfg):
         if cfg.get("marketAnchor") and odds is not None and not typed:
             msg = "reference: Pinnacle's price only - worth it only if a bookmaker pays the minimum"
             ok1, ok2, why1, why2 = False, False, why1 + [msg], why2 + [msg]
+        vo = cfg.get("verifiedOnly") or {}
+        if vo.get("on"):                        # 3.14: a price he can actually take, or no offer at all
+            msg = None
+            if not typed:
+                msg = "price: no price from his own bookmakers, so nothing to offer"
+            elif odds is not None and odds < vo.get("minOdds", 1.5):
+                msg = f"price: {odds} is below the {vo.get('minOdds', 1.5)} floor (the margin eats short odds)"
+            elif p > 0 and 1 / p > vo.get("maxFair", 3.5):
+                msg = f"price: fair {round(1 / p, 2)} is longer than {vo.get('maxFair', 3.5)} (no measured edge)"
+            if msg:
+                ok1, ok2, why1, why2 = False, False, why1 + [msg], why2 + [msg]
         age = odds_age_minutes(odds_at.get(k), now) if k in odds_at else None
         if age is None and anchored == "grid":
             age = grid_age                 # 3.12: as old as the prices the grid was fitted to
@@ -1005,10 +1037,12 @@ def _offerable(r):
     return True
 
 
-def _checkable(r, rules):
+def _checkable(r, rules, cfg=None):
     """An unpriced line that passes everything except the price check (and the quality score, which an unpriced
     line cannot reach because quality rewards a known price): market active/trial, sport on, starts late
     enough, its required data verified."""
+    if ((cfg or {}).get("verifiedOnly") or {}).get("on"):
+        return False            # 3.14: nothing is offered that he would have to go and price himself
     if r["odds"] is not None or r["status"] not in ("active", "trial") or not _offerable(r):
         return False
     return not [w for w in r[rules]["why"] if not w.startswith("quality")]
@@ -1092,7 +1126,7 @@ def extra_products(processed, cfg, rules, room, add, taken):
             continue
         goal = [r for r in m["markets"] if r["group"] in ("Total goals", "Team goals", "Both teams to score")
                 and GOAL_OVER.search(r["selection"]) and r["prob"] / 100 >= pb["goalMinProb"] and ok_trust(m, r)
-                and (r[rules]["post"] or _checkable(r, rules) or (r.get("gap") is not None and abs(r["gap"]) / 100 <= cfg["gapMax"]
+                and (r[rules]["post"] or _checkable(r, rules, cfg) or (r.get("gap") is not None and abs(r["gap"]) / 100 <= cfg["gapMax"]
                                                                and not [w for w in r[rules]["why"] if w.startswith(("data", "sport", "market", "starts"))]))
                 and _offerable(r)]
         plays = [r for r in m["markets"] if r["group"] in PLAYER_FAMILIES and r["prob"] / 100 >= pb["playerMinProb"]
@@ -1124,7 +1158,7 @@ def extra_products(processed, cfg, rules, room, add, taken):
                     or (m["id"], _gkey(r)) in used_keys:
                 continue
             # unpriced corners/cards are not calibrated yet: they may be single checks, never legs of a combo
-            if not (r[rules]["post"] or (_checkable(r, rules) and r["group"] in COMBO_UNPRICED and _calibrated(m, r) and _near(m, r, cfg))):
+            if not (r[rules]["post"] or (_checkable(r, rules, cfg) and r["group"] in COMBO_UNPRICED and _calibrated(m, r) and _near(m, r, cfg))):
                 continue
             if best is None or (_rank(r), -r["prob"]) < (_rank(best), -best["prob"]):
                 best = r
