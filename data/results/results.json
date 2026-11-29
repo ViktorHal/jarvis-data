@@ -35853,11 +35853,30 @@
    ],
    "sport": "nhl",
    "start": "2026-11-29T02:00:00Z"
+  },
+  {
+   "away": "Oilers",
+   "awayAbbrev": "EDM",
+   "ended": "OT",
+   "home": "Kraken",
+   "homeAbbrev": "SEA",
+   "id": "2026020427",
+   "league": "NHL",
+   "reg": [
+    2,
+    2
+   ],
+   "score": [
+    2,
+    3
+   ],
+   "sport": "nhl",
+   "start": "2026-11-29T03:00:00Z"
   }
  ],
  "meta": {
-  "fetchedAt": "2026-11-29T05:16:18Z",
-  "matches": 195,
+  "fetchedAt": "2026-11-29T06:16:34Z",
+  "matches": 196,
   "note": "settle bets with jarvis/settle.py; football cards = yellow + red as FotMob counts them; goals markets settle on the score after 90 minutes (ended AET/Pen -> needs a manual check)",
   "sources": {
    "fotmob": {
@@ -35866,7 +35885,7 @@
     "pending": 0
    },
    "nhl": {
-    "new": 2,
+    "new": 1,
     "ok": true
    },
    "shl": {
