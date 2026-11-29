@@ -1258,12 +1258,31 @@ def test_314_a_bookmaker_price_below_the_minimum_is_not_offered_at_all():
     assert not [w for w in r["v1"]["why"] if "no price from his own bookmakers" in w]
 
 
-def test_314_short_odds_are_refused_however_likely_they_are():
-    # The whole fault of 29 Nov: six near-certainties at 1.21-1.34, all correct, none playable.
-    m = _314_match(book_price=1.40, pinnacle=(1.30, 5.0, 11.0))
+def test_314_a_short_price_that_beats_fair_is_offered_the_floor_is_only_for_no_evidence():
+    # The owner's objection of 30 Nov, and he was right: research/odds_floor.json measures lines under 1.50
+    # that beat fair by 3% at +12.75% over 199 bets (t 3.30), the best bucket there is. A short price is only
+    # ruinous when it is BELOW fair, which the cushion already refuses.
+    m = _314_match(book_price=1.45, pinnacle=(1.30, 5.0, 11.0))   # market fair 1.38, so 1.42 is the minimum
     r = _314_row(m)
-    assert r["prob"] > 70 and not r["v1"]["post"]
-    assert [w for w in r["v1"]["why"] if "below the 1.5 floor" in w], r["v1"]["why"]
+    assert r["prob"] > 70 and r["odds"] == 1.45
+    assert r["odds"] >= r["minOdds"] and r["v1"]["post"], r["v1"]["why"]
+    assert not [w for w in r["v1"]["why"] if "floor" in w]
+
+
+def test_314_below_the_floor_there_is_no_evidence_so_nothing_is_offered():
+    m = _314_match(book_price=1.15, pinnacle=(1.08, 9.0, 20.0))
+    r = _314_row(m)
+    assert [w for w in r["v1"]["why"] if "below the 1.2 floor" in w], r["v1"]["why"]
+    assert not r["v1"]["post"]
+
+
+def test_314_a_price_below_fair_is_what_actually_ruins_a_short_bet():
+    # Lyon, 29 Nov: the market put over 1.5 goals at 76.4% (fair 1.31) and Bet365 paid 1.25. It won, and it
+    # was still a losing bet: 0.764 x 1.25 - 1 = -4.5%. The cushion, not the floor, is what refuses this.
+    m = _314_match(book_price=1.25, pinnacle=(1.31, 5.0, 11.0))
+    r = _314_row(m)
+    assert r["odds"] == 1.25 and r["odds"] < r["minOdds"] and not r["v1"]["post"]
+    assert not [w for w in r["v1"]["why"] if "floor" in w]
 
 
 def test_314_long_odds_are_refused_because_no_edge_was_measured_there():
@@ -1290,5 +1309,5 @@ def test_314_no_product_ever_asks_him_to_check_a_price():
 def test_314_the_window_matches_the_measured_research():
     vo = CFG_314["verifiedOnly"]
     assert vo["on"] is True
-    assert vo["minOdds"] == 1.50          # at odds under 1.4 only 7.6% of lines ever reach fair + 3%
+    assert vo["minOdds"] == 1.20          # a no-evidence boundary: the history holds 3 bets below it
     assert vo["maxFair"] == 3.50          # above fair 3.5 the measured return is flat

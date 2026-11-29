@@ -145,7 +145,25 @@ DEFAULT_CONFIG = {
     # The cost is honest: far fewer bets, some days none at all. On the board of 29 Nov it turned sixteen price
     # checks into one ready bet - Espanyol at Svenska Spel 2.07 against Pinnacle's fair 2.02, with Pinnacle
     # moving 2.3 points toward it. That is the trade he chose: few but finished.
-    "verifiedOnly": {"on": True, "minOdds": 1.50, "maxFair": 3.50},
+    #
+    # THE FLOOR WAS WRONG AND IS NOW 1.20 (30 Nov 2026). It started at 1.50, taken from how RARELY a short
+    # line is ever playable (7.6% under 1.4), which was the wrong basis the moment the price check stopped
+    # costing him anything. He objected - "isn't it all the same what the odds were? I win money on all six" -
+    # and research/odds_floor.json measured it: among the only lines 3.14 offers at all, where the soft price
+    # already beats the sharp fair price by 3%, flat stakes returned, by the price actually on offer
+    #     1.20-1.30      24 bets  +10.2%        1.70-2.00   1,847 bets  +10.1%
+    #     1.30-1.40      53 bets   +3.6%        2.00-2.50   2,587 bets   +2.4%
+    #     1.40-1.50     119 bets  +17.2%        2.50-3.50   2,888 bets  +13.4%
+    #     under 1.50    199 bets  +12.75% (SE 3.86, t 3.30)
+    #     1.50 and over 11,956 bets +6.15% (SE 1.44)        3.50-5.00   2,274 bets   +1.6% (SE 3.6)
+    #                                                       5.00 and up 1,667 bets   +0.8% (SE 6.0)
+    # So a short line whose price beats fair is the BEST bucket, not the worst, and the floor was discarding
+    # it. What ruins short odds is a price BELOW fair, which the cushion already refuses - on 29 Nov Bet365
+    # paid 1.25 on Lyon over 1.5 where fair was 1.31, so that bet lost 4.5% in expectation and still won.
+    # 1.20 is kept as a no-evidence boundary, not a measured one: below it the history holds 3 bets, and one
+    # loss there needs ten wins to repair. The ceiling of 3.50 stands, because above it the return is
+    # indistinguishable from zero.
+    "verifiedOnly": {"on": True, "minOdds": 1.20, "maxFair": 3.50},
     # 3.11 THE MOVEMENT EXCEPTION (owner, 28 Nov 2026: "choose for yourself about the margin; think that he should
     # make money"). Jarvis' standing rule is a 3% cushion over fair - a price that is positive expected value by
     # the market's own reckoning. On lines the market is MOVING toward, that cushion costs more than it earns:
@@ -859,8 +877,8 @@ def process_match(m, statuses, now, cfg):
             msg = None
             if not typed:
                 msg = "price: no price from his own bookmakers, so nothing to offer"
-            elif odds is not None and odds < vo.get("minOdds", 1.5):
-                msg = f"price: {odds} is below the {vo.get('minOdds', 1.5)} floor (the margin eats short odds)"
+            elif odds is not None and odds < vo.get("minOdds", 1.2):
+                msg = f"price: {odds} is below the {vo.get('minOdds', 1.2)} floor (no evidence that far down)"
             elif p > 0 and 1 / p > vo.get("maxFair", 3.5):
                 msg = f"price: fair {round(1 / p, 2)} is longer than {vo.get('maxFair', 3.5)} (no measured edge)"
             if msg:
