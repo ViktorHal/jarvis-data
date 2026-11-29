@@ -35663,11 +35663,144 @@
    ],
    "sport": "nhl",
    "start": "2026-11-28T23:00:00Z"
+  },
+  {
+   "away": "Predators",
+   "awayAbbrev": "NSH",
+   "ended": "REG",
+   "home": "Red Wings",
+   "homeAbbrev": "DET",
+   "id": "2026020417",
+   "league": "NHL",
+   "reg": [
+    2,
+    3
+   ],
+   "score": [
+    2,
+    3
+   ],
+   "sport": "nhl",
+   "start": "2026-11-29T00:00:00Z"
+  },
+  {
+   "away": "Jets",
+   "awayAbbrev": "WPG",
+   "ended": "REG",
+   "home": "Devils",
+   "homeAbbrev": "NJD",
+   "id": "2026020418",
+   "league": "NHL",
+   "reg": [
+    2,
+    1
+   ],
+   "score": [
+    2,
+    1
+   ],
+   "sport": "nhl",
+   "start": "2026-11-29T00:00:00Z"
+  },
+  {
+   "away": "Flames",
+   "awayAbbrev": "CGY",
+   "ended": "REG",
+   "home": "Rangers",
+   "homeAbbrev": "NYR",
+   "id": "2026020419",
+   "league": "NHL",
+   "reg": [
+    1,
+    0
+   ],
+   "score": [
+    1,
+    0
+   ],
+   "sport": "nhl",
+   "start": "2026-11-29T00:00:00Z"
+  },
+  {
+   "away": "Maple Leafs",
+   "awayAbbrev": "TOR",
+   "ended": "OT",
+   "home": "Penguins",
+   "homeAbbrev": "PIT",
+   "id": "2026020420",
+   "league": "NHL",
+   "reg": [
+    2,
+    2
+   ],
+   "score": [
+    3,
+    2
+   ],
+   "sport": "nhl",
+   "start": "2026-11-29T00:00:00Z"
+  },
+  {
+   "away": "Senators",
+   "awayAbbrev": "OTT",
+   "ended": "REG",
+   "home": "Hurricanes",
+   "homeAbbrev": "CAR",
+   "id": "2026020421",
+   "league": "NHL",
+   "reg": [
+    3,
+    2
+   ],
+   "score": [
+    3,
+    2
+   ],
+   "sport": "nhl",
+   "start": "2026-11-29T00:00:00Z"
+  },
+  {
+   "away": "Capitals",
+   "awayAbbrev": "WSH",
+   "ended": "REG",
+   "home": "Blues",
+   "homeAbbrev": "STL",
+   "id": "2026020422",
+   "league": "NHL",
+   "reg": [
+    1,
+    4
+   ],
+   "score": [
+    1,
+    4
+   ],
+   "sport": "nhl",
+   "start": "2026-11-29T00:00:00Z"
+  },
+  {
+   "away": "Islanders",
+   "awayAbbrev": "NYI",
+   "ended": "REG",
+   "home": "Flyers",
+   "homeAbbrev": "PHI",
+   "id": "2026020423",
+   "league": "NHL",
+   "reg": [
+    1,
+    2
+   ],
+   "score": [
+    1,
+    2
+   ],
+   "sport": "nhl",
+   "start": "2026-11-29T00:30:00Z"
   }
  ],
  "meta": {
-  "fetchedAt": "2026-11-29T02:17:19Z",
-  "matches": 185,
+  "fetchedAt": "2026-11-29T03:17:49Z",
+  "matches": 192,
   "note": "settle bets with jarvis/settle.py; football cards = yellow + red as FotMob counts them; goals markets settle on the score after 90 minutes (ended AET/Pen -> needs a manual check)",
   "sources": {
    "fotmob": {
@@ -35676,7 +35809,7 @@
     "pending": 0
    },
    "nhl": {
-    "new": 1,
+    "new": 7,
     "ok": true
    },
    "shl": {
