@@ -35625,11 +35625,30 @@
     6,
     3
    ]
+  },
+  {
+   "away": "Canadiens",
+   "awayAbbrev": "MTL",
+   "ended": "REG",
+   "home": "Golden Knights",
+   "homeAbbrev": "VGK",
+   "id": "2026020415",
+   "league": "NHL",
+   "reg": [
+    6,
+    2
+   ],
+   "score": [
+    6,
+    2
+   ],
+   "sport": "nhl",
+   "start": "2026-11-28T21:00:00Z"
   }
  ],
  "meta": {
-  "fetchedAt": "2026-11-28T23:16:32Z",
-  "matches": 183,
+  "fetchedAt": "2026-11-29T00:16:47Z",
+  "matches": 184,
   "note": "settle bets with jarvis/settle.py; football cards = yellow + red as FotMob counts them; goals markets settle on the score after 90 minutes (ended AET/Pen -> needs a manual check)",
   "sources": {
    "fotmob": {
@@ -35638,7 +35657,7 @@
     "pending": 0
    },
    "nhl": {
-    "new": 0,
+    "new": 1,
     "ok": true
    },
    "shl": {
