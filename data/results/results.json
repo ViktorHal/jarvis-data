@@ -35644,11 +35644,30 @@
    ],
    "sport": "nhl",
    "start": "2026-11-28T21:00:00Z"
+  },
+  {
+   "away": "Lightning",
+   "awayAbbrev": "TBL",
+   "ended": "REG",
+   "home": "Panthers",
+   "homeAbbrev": "FLA",
+   "id": "2026020416",
+   "league": "NHL",
+   "reg": [
+    1,
+    2
+   ],
+   "score": [
+    1,
+    2
+   ],
+   "sport": "nhl",
+   "start": "2026-11-28T23:00:00Z"
   }
  ],
  "meta": {
-  "fetchedAt": "2026-11-29T01:17:04Z",
-  "matches": 184,
+  "fetchedAt": "2026-11-29T02:17:19Z",
+  "matches": 185,
   "note": "settle bets with jarvis/settle.py; football cards = yellow + red as FotMob counts them; goals markets settle on the score after 90 minutes (ended AET/Pen -> needs a manual check)",
   "sources": {
    "fotmob": {
@@ -35657,7 +35676,7 @@
     "pending": 0
    },
    "nhl": {
-    "new": 0,
+    "new": 1,
     "ok": true
    },
    "shl": {
