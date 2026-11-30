@@ -36892,20 +36892,39 @@
     2,
     3
    ]
+  },
+  {
+   "away": "Senators",
+   "awayAbbrev": "OTT",
+   "ended": "REG",
+   "home": "Predators",
+   "homeAbbrev": "NSH",
+   "id": "2026020430",
+   "league": "NHL",
+   "reg": [
+    2,
+    3
+   ],
+   "score": [
+    2,
+    3
+   ],
+   "sport": "nhl",
+   "start": "2026-11-30T18:00:00Z"
   }
  ],
  "meta": {
-  "fetchedAt": "2026-11-30T20:16:38Z",
-  "matches": 184,
+  "fetchedAt": "2026-11-30T21:17:06Z",
+  "matches": 185,
   "note": "settle bets with jarvis/settle.py; football cards = yellow + red as FotMob counts them; goals markets settle on the score after 90 minutes (ended AET/Pen -> needs a manual check)",
   "sources": {
    "fotmob": {
-    "new": 2,
+    "new": 0,
     "ok": true,
     "pending": 0
    },
    "nhl": {
-    "new": 0,
+    "new": 1,
     "ok": true
    },
    "shl": {
