@@ -38387,11 +38387,87 @@
     1,
     0
    ]
+  },
+  {
+   "away": "Hurricanes",
+   "awayAbbrev": "CAR",
+   "ended": "REG",
+   "home": "Rangers",
+   "homeAbbrev": "NYR",
+   "id": "2026020431",
+   "league": "NHL",
+   "reg": [
+    0,
+    5
+   ],
+   "score": [
+    0,
+    5
+   ],
+   "sport": "nhl",
+   "start": "2026-12-01T00:00:00Z"
+  },
+  {
+   "away": "Blue Jackets",
+   "awayAbbrev": "CBJ",
+   "ended": "REG",
+   "home": "Penguins",
+   "homeAbbrev": "PIT",
+   "id": "2026020432",
+   "league": "NHL",
+   "reg": [
+    3,
+    5
+   ],
+   "score": [
+    3,
+    5
+   ],
+   "sport": "nhl",
+   "start": "2026-12-01T00:00:00Z"
+  },
+  {
+   "away": "Flyers",
+   "awayAbbrev": "PHI",
+   "ended": "REG",
+   "home": "Maple Leafs",
+   "homeAbbrev": "TOR",
+   "id": "2026020433",
+   "league": "NHL",
+   "reg": [
+    3,
+    2
+   ],
+   "score": [
+    3,
+    2
+   ],
+   "sport": "nhl",
+   "start": "2026-12-01T00:30:00Z"
+  },
+  {
+   "away": "Blackhawks",
+   "awayAbbrev": "CHI",
+   "ended": "REG",
+   "home": "Jets",
+   "homeAbbrev": "WPG",
+   "id": "2026020434",
+   "league": "NHL",
+   "reg": [
+    2,
+    3
+   ],
+   "score": [
+    2,
+    3
+   ],
+   "sport": "nhl",
+   "start": "2026-12-01T00:30:00Z"
   }
  ],
  "meta": {
-  "fetchedAt": "2026-12-01T02:17:03Z",
-  "matches": 191,
+  "fetchedAt": "2026-12-01T03:17:34Z",
+  "matches": 195,
   "note": "settle bets with jarvis/settle.py; football cards = yellow + red as FotMob counts them; goals markets settle on the score after 90 minutes (ended AET/Pen -> needs a manual check)",
   "sources": {
    "fotmob": {
@@ -38400,7 +38476,7 @@
     "pending": 0
    },
    "nhl": {
-    "new": 0,
+    "new": 4,
     "ok": true
    },
    "shl": {
