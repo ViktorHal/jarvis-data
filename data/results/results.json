@@ -38463,11 +38463,30 @@
    ],
    "sport": "nhl",
    "start": "2026-12-01T00:30:00Z"
+  },
+  {
+   "away": "Canadiens",
+   "awayAbbrev": "MTL",
+   "ended": "OT",
+   "home": "Mammoth",
+   "homeAbbrev": "UTA",
+   "id": "2026020435",
+   "league": "NHL",
+   "reg": [
+    0,
+    0
+   ],
+   "score": [
+    1,
+    0
+   ],
+   "sport": "nhl",
+   "start": "2026-12-01T02:30:00Z"
   }
  ],
  "meta": {
-  "fetchedAt": "2026-12-01T04:17:56Z",
-  "matches": 195,
+  "fetchedAt": "2026-12-01T05:16:23Z",
+  "matches": 196,
   "note": "settle bets with jarvis/settle.py; football cards = yellow + red as FotMob counts them; goals markets settle on the score after 90 minutes (ended AET/Pen -> needs a manual check)",
   "sources": {
    "fotmob": {
@@ -38476,7 +38495,7 @@
     "pending": 0
    },
    "nhl": {
-    "new": 0,
+    "new": 1,
     "ok": true
    },
    "shl": {
