@@ -193,20 +193,20 @@
     "Total_goals_Under_4_5": "Pinnacle via pinnapi (jarvis-data)"
    },
    "oddsAt": {
-    "Match_result_Abha_Club": "2026-12-02T11:47:17Z",
-    "Match_result_Al_Taawoun": "2026-12-02T11:47:17Z",
-    "Match_result_Draw": "2026-12-02T11:47:17Z",
-    "Team_goals_Abha_Club_over_0_5": "2026-12-02T11:47:17Z",
-    "Team_goals_Abha_Club_over_1_5": "2026-12-02T11:47:17Z",
-    "Team_goals_Al_Taawoun_over_1_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Over_1_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Over_2_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Over_3_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Over_4_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Under_1_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Under_2_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Under_3_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Under_4_5": "2026-12-02T11:47:17Z"
+    "Match_result_Abha_Club": "2026-12-02T12:47:34Z",
+    "Match_result_Al_Taawoun": "2026-12-02T12:47:34Z",
+    "Match_result_Draw": "2026-12-02T12:47:34Z",
+    "Team_goals_Abha_Club_over_0_5": "2026-12-02T12:47:34Z",
+    "Team_goals_Abha_Club_over_1_5": "2026-12-02T12:47:34Z",
+    "Team_goals_Al_Taawoun_over_1_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Over_1_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Over_2_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Over_3_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Over_4_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Under_1_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Under_2_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Under_3_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Under_4_5": "2026-12-02T12:47:34Z"
    },
    "pinnacleEventId": 1640545236,
    "priceSets": [
@@ -234,10 +234,10 @@
    ],
    "provenance": {
     "F1": {
-     "at": "2026-12-02T11:47:17Z",
+     "at": "2026-12-02T12:47:34Z",
      "note": "market-implied goal rates (Pinnacle 1X2 + 2.5): no team statistics for Al-Taawoun, Abha Club",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
-     "repoFetchedAt": "2026-12-02T11:47:17Z",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
+     "repoFetchedAt": "2026-12-02T12:47:34Z",
      "source": "jarvis-data/data/pinnacle/odds.json",
      "status": "verified",
      "values": {
@@ -270,13 +270,163 @@
      "status": "not_available"
     },
     "F6": {
-     "at": "2026-12-02T11:47:17Z",
+     "at": "2026-12-02T12:47:34Z",
      "source": "Pinnacle via pinnapi (jarvis-data)",
      "status": "verified"
     }
    },
    "sport": "Football",
    "start": "2026-12-03T14:45:00Z"
+  },
+  {
+   "auto": {
+    "goalModel": "market",
+    "names": {
+     "away": {},
+     "home": {}
+    },
+    "xgStale": []
+   },
+   "event": "Neom – Al-Kholood",
+   "flags": {
+    "defaulted": 0,
+    "lineup": "unknown",
+    "priceSources": 1,
+    "primarySource": false,
+    "refereeKnown": false,
+    "stale": 0
+   },
+   "id": "2026-12-04-neom-al-kholood",
+   "inputs": {
+    "away": {
+     "name": "Al-Kholood",
+     "xga": 1.8155,
+     "xgf": 1.0828
+    },
+    "home": {
+     "name": "Neom",
+     "xga": 1.0828,
+     "xgf": 1.8155
+    }
+   },
+   "league": "Saudi Arabia - Pro League",
+   "marketOdds": {
+    "Match_result_Al_Kholood": 4.76,
+    "Match_result_Draw": 4.05,
+    "Match_result_Neom": 1.6329,
+    "Team_goals_Al_Kholood_over_0_5": 1.4545,
+    "Team_goals_Al_Kholood_over_1_5": 3.29,
+    "Team_goals_Neom_over_1_5": 1.5917,
+    "Total_goals_Over_1_5": 1.2024,
+    "Total_goals_Over_2_5": 1.6757,
+    "Total_goals_Over_3_5": 2.69,
+    "Total_goals_Over_4_5": 4.88,
+    "Total_goals_Under_1_5": 4.22,
+    "Total_goals_Under_2_5": 2.16,
+    "Total_goals_Under_3_5": 1.4348,
+    "Total_goals_Under_4_5": 1.1595
+   },
+   "marketSources": {
+    "Match_result_Al_Kholood": "Pinnacle via pinnapi (jarvis-data)",
+    "Match_result_Draw": "Pinnacle via pinnapi (jarvis-data)",
+    "Match_result_Neom": "Pinnacle via pinnapi (jarvis-data)",
+    "Team_goals_Al_Kholood_over_0_5": "Pinnacle via pinnapi (jarvis-data)",
+    "Team_goals_Al_Kholood_over_1_5": "Pinnacle via pinnapi (jarvis-data)",
+    "Team_goals_Neom_over_1_5": "Pinnacle via pinnapi (jarvis-data)",
+    "Total_goals_Over_1_5": "Pinnacle via pinnapi (jarvis-data)",
+    "Total_goals_Over_2_5": "Pinnacle via pinnapi (jarvis-data)",
+    "Total_goals_Over_3_5": "Pinnacle via pinnapi (jarvis-data)",
+    "Total_goals_Over_4_5": "Pinnacle via pinnapi (jarvis-data)",
+    "Total_goals_Under_1_5": "Pinnacle via pinnapi (jarvis-data)",
+    "Total_goals_Under_2_5": "Pinnacle via pinnapi (jarvis-data)",
+    "Total_goals_Under_3_5": "Pinnacle via pinnapi (jarvis-data)",
+    "Total_goals_Under_4_5": "Pinnacle via pinnapi (jarvis-data)"
+   },
+   "oddsAt": {
+    "Match_result_Al_Kholood": "2026-12-02T12:47:34Z",
+    "Match_result_Draw": "2026-12-02T12:47:34Z",
+    "Match_result_Neom": "2026-12-02T12:47:34Z",
+    "Team_goals_Al_Kholood_over_0_5": "2026-12-02T12:47:34Z",
+    "Team_goals_Al_Kholood_over_1_5": "2026-12-02T12:47:34Z",
+    "Team_goals_Neom_over_1_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Over_1_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Over_2_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Over_3_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Over_4_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Under_1_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Under_2_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Under_3_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Under_4_5": "2026-12-02T12:47:34Z"
+   },
+   "pinnacleEventId": 1640545239,
+   "priceSets": [
+    [
+     "Match_result_Neom",
+     "Match_result_Draw",
+     "Match_result_Al_Kholood"
+    ],
+    [
+     "Total_goals_Over_1_5",
+     "Total_goals_Under_1_5"
+    ],
+    [
+     "Total_goals_Over_2_5",
+     "Total_goals_Under_2_5"
+    ],
+    [
+     "Total_goals_Over_3_5",
+     "Total_goals_Under_3_5"
+    ],
+    [
+     "Total_goals_Over_4_5",
+     "Total_goals_Under_4_5"
+    ]
+   ],
+   "provenance": {
+    "F1": {
+     "at": "2026-12-02T12:47:34Z",
+     "note": "market-implied goal rates (Pinnacle 1X2 + 2.5): no team statistics for Neom, Al-Kholood",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
+     "repoFetchedAt": "2026-12-02T12:47:34Z",
+     "source": "jarvis-data/data/pinnacle/odds.json",
+     "status": "verified",
+     "values": {
+      "lam_away": 1.031,
+      "lam_home": 1.906
+     }
+    },
+    "F1b": {
+     "note": "market-implied",
+     "status": "not_available"
+    },
+    "F1c": {
+     "note": "market-implied",
+     "status": "not_available"
+    },
+    "F2": {
+     "note": "no football-data team file for one side",
+     "status": "not_available"
+    },
+    "F3": {
+     "note": "no football-data team file for one side",
+     "status": "not_available"
+    },
+    "F4": {
+     "note": "referee not known to the robot",
+     "status": "not_published"
+    },
+    "F5": {
+     "note": "no FotMob player file for these teams",
+     "status": "not_available"
+    },
+    "F6": {
+     "at": "2026-12-02T12:47:34Z",
+     "source": "Pinnacle via pinnapi (jarvis-data)",
+     "status": "verified"
+    }
+   },
+   "sport": "Football",
+   "start": "2026-12-04T12:40:00Z"
   },
   {
    "auto": {
@@ -400,20 +550,20 @@
     "Total_goals_Under_4_5": "Pinnacle via pinnapi (jarvis-data)"
    },
    "oddsAt": {
-    "Match_result_Al_Ettifaq": "2026-12-02T11:47:17Z",
-    "Match_result_Al_Shabab": "2026-12-02T11:47:17Z",
-    "Match_result_Draw": "2026-12-02T11:47:17Z",
-    "Team_goals_Al_Ettifaq_over_0_5": "2026-12-02T11:47:17Z",
-    "Team_goals_Al_Ettifaq_over_1_5": "2026-12-02T11:47:17Z",
-    "Team_goals_Al_Shabab_over_1_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Over_1_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Over_2_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Over_3_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Over_4_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Under_1_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Under_2_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Under_3_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Under_4_5": "2026-12-02T11:47:17Z"
+    "Match_result_Al_Ettifaq": "2026-12-02T12:47:34Z",
+    "Match_result_Al_Shabab": "2026-12-02T12:47:34Z",
+    "Match_result_Draw": "2026-12-02T12:47:34Z",
+    "Team_goals_Al_Ettifaq_over_0_5": "2026-12-02T12:47:34Z",
+    "Team_goals_Al_Ettifaq_over_1_5": "2026-12-02T12:47:34Z",
+    "Team_goals_Al_Shabab_over_1_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Over_1_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Over_2_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Over_3_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Over_4_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Under_1_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Under_2_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Under_3_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Under_4_5": "2026-12-02T12:47:34Z"
    },
    "pinnacleEventId": 1640546205,
    "priceSets": [
@@ -441,10 +591,10 @@
    ],
    "provenance": {
     "F1": {
-     "at": "2026-12-02T11:47:17Z",
+     "at": "2026-12-02T12:47:34Z",
      "note": "market-implied goal rates (Pinnacle 1X2 + 2.5): no team statistics for Al-Shabab, Al-Ettifaq",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
-     "repoFetchedAt": "2026-12-02T11:47:17Z",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
+     "repoFetchedAt": "2026-12-02T12:47:34Z",
      "source": "jarvis-data/data/pinnacle/odds.json",
      "status": "verified",
      "values": {
@@ -477,7 +627,7 @@
      "status": "not_available"
     },
     "F6": {
-     "at": "2026-12-02T11:47:17Z",
+     "at": "2026-12-02T12:47:34Z",
      "source": "Pinnacle via pinnapi (jarvis-data)",
      "status": "verified"
     }
@@ -550,57 +700,57 @@
     },
     "Match_result_Aberdeen": {
      "first": 0.19043,
-     "move": -0.01408,
+     "move": -0.0272,
      "since": "2026-11-30T19:46:29Z"
     },
     "Match_result_Draw": {
      "first": 0.20613,
-     "move": 0.00126,
+     "move": -0.00812,
      "since": "2026-11-30T19:46:29Z"
     },
     "Match_result_Hearts": {
      "first": 0.60344,
-     "move": 0.01282,
+     "move": 0.03532,
      "since": "2026-11-30T19:46:29Z"
     },
     "Total_goals_Over_1_5": {
      "first": 0.81573,
-     "move": 0.00914,
+     "move": 0.01923,
      "since": "2026-11-30T19:46:29Z"
     },
     "Total_goals_Over_2_5": {
      "first": 0.62055,
-     "move": 0.01517,
+     "move": 0.03015,
      "since": "2026-11-30T19:46:29Z"
     },
     "Total_goals_Over_3_5": {
      "first": 0.40701,
-     "move": 0.01041,
+     "move": 0.02872,
      "since": "2026-11-30T19:46:29Z"
     },
     "Total_goals_Over_4_5": {
      "first": 0.23284,
-     "move": 0.00396,
+     "move": 0.01862,
      "since": "2026-11-30T19:46:29Z"
     },
     "Total_goals_Under_1_5": {
      "first": 0.18427,
-     "move": -0.00914,
+     "move": -0.01923,
      "since": "2026-11-30T19:46:29Z"
     },
     "Total_goals_Under_2_5": {
      "first": 0.37945,
-     "move": -0.01517,
+     "move": -0.03015,
      "since": "2026-11-30T19:46:29Z"
     },
     "Total_goals_Under_3_5": {
      "first": 0.59299,
-     "move": -0.01041,
+     "move": -0.02872,
      "since": "2026-11-30T19:46:29Z"
     },
     "Total_goals_Under_4_5": {
      "first": 0.76716,
-     "move": -0.00396,
+     "move": -0.01862,
      "since": "2026-11-30T19:46:29Z"
     }
    },
@@ -713,20 +863,20 @@
     "Corners_Under_10_5": 1.9615,
     "Corners_Under_11_5": 1.5917,
     "Corners_Under_9_5": 2.51,
-    "Match_result_Aberdeen": 5.48,
-    "Match_result_Draw": 4.66,
-    "Match_result_Hearts": 1.5682,
-    "Team_goals_Aberdeen_over_0_5": 1.4386,
-    "Team_goals_Aberdeen_over_1_5": 3.09,
-    "Team_goals_Hearts_over_1_5": 1.4566,
-    "Total_goals_Over_1_5": 1.1656,
-    "Total_goals_Over_2_5": 1.5128,
-    "Total_goals_Over_3_5": 2.32,
-    "Total_goals_Over_4_5": 4.06,
-    "Total_goals_Under_1_5": 5.49,
-    "Total_goals_Under_2_5": 2.64,
-    "Total_goals_Under_3_5": 1.6623,
-    "Total_goals_Under_4_5": 1.2597
+    "Match_result_Aberdeen": 5.92,
+    "Match_result_Draw": 4.88,
+    "Match_result_Hearts": 1.5128,
+    "Team_goals_Aberdeen_over_0_5": 1.4651,
+    "Team_goals_Aberdeen_over_1_5": 3.22,
+    "Team_goals_Hearts_over_1_5": 1.4132,
+    "Total_goals_Over_1_5": 1.1524,
+    "Total_goals_Over_2_5": 1.4762,
+    "Total_goals_Over_3_5": 2.22,
+    "Total_goals_Over_4_5": 3.82,
+    "Total_goals_Under_1_5": 5.83,
+    "Total_goals_Under_2_5": 2.75,
+    "Total_goals_Under_3_5": 1.7143,
+    "Total_goals_Under_4_5": 1.2833
    },
    "marketSources": {
     "Corners_Over_10_5": "Pinnacle via pinnapi (jarvis-data)",
@@ -751,26 +901,26 @@
     "Total_goals_Under_4_5": "Pinnacle via pinnapi (jarvis-data)"
    },
    "oddsAt": {
-    "Corners_Over_10_5": "2026-12-02T11:47:17Z",
-    "Corners_Over_11_5": "2026-12-02T11:47:17Z",
-    "Corners_Over_9_5": "2026-12-02T11:47:17Z",
-    "Corners_Under_10_5": "2026-12-02T11:47:17Z",
-    "Corners_Under_11_5": "2026-12-02T11:47:17Z",
-    "Corners_Under_9_5": "2026-12-02T11:47:17Z",
-    "Match_result_Aberdeen": "2026-12-02T11:47:17Z",
-    "Match_result_Draw": "2026-12-02T11:47:17Z",
-    "Match_result_Hearts": "2026-12-02T11:47:17Z",
-    "Team_goals_Aberdeen_over_0_5": "2026-12-02T11:47:17Z",
-    "Team_goals_Aberdeen_over_1_5": "2026-12-02T11:47:17Z",
-    "Team_goals_Hearts_over_1_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Over_1_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Over_2_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Over_3_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Over_4_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Under_1_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Under_2_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Under_3_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Under_4_5": "2026-12-02T11:47:17Z"
+    "Corners_Over_10_5": "2026-12-02T12:47:34Z",
+    "Corners_Over_11_5": "2026-12-02T12:47:34Z",
+    "Corners_Over_9_5": "2026-12-02T12:47:34Z",
+    "Corners_Under_10_5": "2026-12-02T12:47:34Z",
+    "Corners_Under_11_5": "2026-12-02T12:47:34Z",
+    "Corners_Under_9_5": "2026-12-02T12:47:34Z",
+    "Match_result_Aberdeen": "2026-12-02T12:47:34Z",
+    "Match_result_Draw": "2026-12-02T12:47:34Z",
+    "Match_result_Hearts": "2026-12-02T12:47:34Z",
+    "Team_goals_Aberdeen_over_0_5": "2026-12-02T12:47:34Z",
+    "Team_goals_Aberdeen_over_1_5": "2026-12-02T12:47:34Z",
+    "Team_goals_Hearts_over_1_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Over_1_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Over_2_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Over_3_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Over_4_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Under_1_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Under_2_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Under_3_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Under_4_5": "2026-12-02T12:47:34Z"
    },
    "otherBooks": {
     "Match_result_Aberdeen": [
@@ -826,7 +976,7 @@
     "F1": {
      "at": "2026-12-02T10:33:23Z",
      "note": null,
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-02T10:33:23Z",
      "source": "jarvis-data/data/xg/scottish-premiership.json",
      "status": "verified",
@@ -854,7 +1004,7 @@
     "F1b": {
      "at": "2026-12-02T10:33:23Z",
      "note": "venue split in F1 values",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-02T10:33:23Z",
      "source": "jarvis-data/data/xg/scottish-premiership.json",
      "status": "verified",
@@ -882,7 +1032,7 @@
     "F1c": {
      "at": "2026-12-02T10:33:23Z",
      "note": "last five (xG) / last six (goals) in F1 values",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-02T10:33:23Z",
      "source": "jarvis-data/data/xg/scottish-premiership.json",
      "status": "verified",
@@ -909,7 +1059,7 @@
     },
     "F2": {
      "at": "2026-12-02T10:32:39Z",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-02T10:32:39Z",
      "source": "jarvis-data/data/football/teams_SC0.json",
      "status": "verified",
@@ -939,7 +1089,7 @@
     },
     "F3": {
      "at": "2026-12-02T10:32:39Z",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-02T10:32:39Z",
      "source": "jarvis-data/data/football/teams_SC0.json",
      "status": "verified",
@@ -965,7 +1115,7 @@
     "F5": {
      "at": "2026-12-01T07:03:31Z",
      "note": "FotMob rates; line-ups and injuries NOT checked by the robot (squad check before posting)",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-01T07:03:31Z",
      "source": "jarvis-data/data/players_fm/scottish-premiership.json",
      "status": "verified",
@@ -1027,7 +1177,7 @@
      }
     },
     "F6": {
-     "at": "2026-12-02T11:47:17Z",
+     "at": "2026-12-02T12:47:34Z",
      "source": "Pinnacle via pinnapi (jarvis-data)",
      "status": "verified"
     }
@@ -1090,57 +1240,57 @@
     },
     "Match_result_Celtic": {
      "first": 0.7126,
-     "move": -0.0024,
+     "move": -0.00805,
      "since": "2026-11-30T19:46:29Z"
     },
     "Match_result_Draw": {
      "first": 0.17029,
-     "move": 0.00246,
+     "move": 0.00785,
      "since": "2026-11-30T19:46:29Z"
     },
     "Match_result_Dundee_FC": {
      "first": 0.1171,
-     "move": -5e-05,
+     "move": 0.00022,
      "since": "2026-11-30T19:46:29Z"
     },
     "Total_goals_Over_1_5": {
      "first": 0.83483,
-     "move": -0.01193,
+     "move": -0.02714,
      "since": "2026-11-30T19:46:29Z"
     },
     "Total_goals_Over_2_5": {
      "first": 0.65501,
-     "move": -0.02486,
+     "move": -0.05033,
      "since": "2026-11-30T19:46:29Z"
     },
     "Total_goals_Over_3_5": {
      "first": 0.44436,
-     "move": -0.03541,
+     "move": -0.06454,
      "since": "2026-11-30T19:46:29Z"
     },
     "Total_goals_Over_4_5": {
      "first": 0.26395,
-     "move": -0.02551,
+     "move": -0.04716,
      "since": "2026-11-30T19:46:29Z"
     },
     "Total_goals_Under_1_5": {
      "first": 0.16517,
-     "move": 0.01193,
+     "move": 0.02714,
      "since": "2026-11-30T19:46:29Z"
     },
     "Total_goals_Under_2_5": {
      "first": 0.34499,
-     "move": 0.02486,
+     "move": 0.05033,
      "since": "2026-11-30T19:46:29Z"
     },
     "Total_goals_Under_3_5": {
      "first": 0.55564,
-     "move": 0.03541,
+     "move": 0.06454,
      "since": "2026-11-30T19:46:29Z"
     },
     "Total_goals_Under_4_5": {
      "first": 0.73605,
-     "move": 0.02551,
+     "move": 0.04716,
      "since": "2026-11-30T19:46:29Z"
     }
    },
@@ -1251,20 +1401,20 @@
     "Corners_Over_11_5": 2.17,
     "Corners_Under_10_5": 2.06,
     "Corners_Under_11_5": 1.6667,
-    "Match_result_Celtic": 1.3597,
-    "Match_result_Draw": 5.59,
-    "Match_result_Dundee_FC": 8.25,
-    "Team_goals_Celtic_over_1_5": 1.369,
-    "Team_goals_Dundee_FC_over_0_5": 1.6623,
-    "Team_goals_Dundee_FC_over_1_5": 4.24,
-    "Total_goals_Over_1_5": 1.1686,
-    "Total_goals_Over_2_5": 1.5319,
-    "Total_goals_Over_3_5": 2.36,
-    "Total_goals_Over_4_5": 4.03,
-    "Total_goals_Under_1_5": 5.43,
-    "Total_goals_Under_2_5": 2.61,
-    "Total_goals_Under_3_5": 1.6329,
-    "Total_goals_Under_4_5": 1.2618
+    "Match_result_Celtic": 1.3704,
+    "Match_result_Draw": 5.42,
+    "Match_result_Dundee_FC": 8.23,
+    "Team_goals_Celtic_over_1_5": 1.4065,
+    "Team_goals_Dundee_FC_over_0_5": 1.7092,
+    "Team_goals_Dundee_FC_over_1_5": 4.52,
+    "Total_goals_Over_1_5": 1.1905,
+    "Total_goals_Over_2_5": 1.5952,
+    "Total_goals_Over_3_5": 2.54,
+    "Total_goals_Over_4_5": 4.43,
+    "Total_goals_Under_1_5": 5,
+    "Total_goals_Under_2_5": 2.44,
+    "Total_goals_Under_3_5": 1.5556,
+    "Total_goals_Under_4_5": 1.2262
    },
    "marketSources": {
     "Corners_Over_10_5": "Pinnacle via pinnapi (jarvis-data)",
@@ -1287,24 +1437,24 @@
     "Total_goals_Under_4_5": "Pinnacle via pinnapi (jarvis-data)"
    },
    "oddsAt": {
-    "Corners_Over_10_5": "2026-12-02T11:47:17Z",
-    "Corners_Over_11_5": "2026-12-02T11:47:17Z",
-    "Corners_Under_10_5": "2026-12-02T11:47:17Z",
-    "Corners_Under_11_5": "2026-12-02T11:47:17Z",
-    "Match_result_Celtic": "2026-12-02T11:47:17Z",
-    "Match_result_Draw": "2026-12-02T11:47:17Z",
-    "Match_result_Dundee_FC": "2026-12-02T11:47:17Z",
-    "Team_goals_Celtic_over_1_5": "2026-12-02T11:47:17Z",
-    "Team_goals_Dundee_FC_over_0_5": "2026-12-02T11:47:17Z",
-    "Team_goals_Dundee_FC_over_1_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Over_1_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Over_2_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Over_3_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Over_4_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Under_1_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Under_2_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Under_3_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Under_4_5": "2026-12-02T11:47:17Z"
+    "Corners_Over_10_5": "2026-12-02T12:47:34Z",
+    "Corners_Over_11_5": "2026-12-02T12:47:34Z",
+    "Corners_Under_10_5": "2026-12-02T12:47:34Z",
+    "Corners_Under_11_5": "2026-12-02T12:47:34Z",
+    "Match_result_Celtic": "2026-12-02T12:47:34Z",
+    "Match_result_Draw": "2026-12-02T12:47:34Z",
+    "Match_result_Dundee_FC": "2026-12-02T12:47:34Z",
+    "Team_goals_Celtic_over_1_5": "2026-12-02T12:47:34Z",
+    "Team_goals_Dundee_FC_over_0_5": "2026-12-02T12:47:34Z",
+    "Team_goals_Dundee_FC_over_1_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Over_1_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Over_2_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Over_3_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Over_4_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Under_1_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Under_2_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Under_3_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Under_4_5": "2026-12-02T12:47:34Z"
    },
    "otherBooks": {
     "Match_result_Celtic": [
@@ -1356,7 +1506,7 @@
     "F1": {
      "at": "2026-12-02T10:33:23Z",
      "note": null,
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-02T10:33:23Z",
      "source": "jarvis-data/data/xg/scottish-premiership.json",
      "status": "verified",
@@ -1384,7 +1534,7 @@
     "F1b": {
      "at": "2026-12-02T10:33:23Z",
      "note": "venue split in F1 values",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-02T10:33:23Z",
      "source": "jarvis-data/data/xg/scottish-premiership.json",
      "status": "verified",
@@ -1412,7 +1562,7 @@
     "F1c": {
      "at": "2026-12-02T10:33:23Z",
      "note": "last five (xG) / last six (goals) in F1 values",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-02T10:33:23Z",
      "source": "jarvis-data/data/xg/scottish-premiership.json",
      "status": "verified",
@@ -1439,7 +1589,7 @@
     },
     "F2": {
      "at": "2026-12-02T10:32:39Z",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-02T10:32:39Z",
      "source": "jarvis-data/data/football/teams_SC0.json",
      "status": "verified",
@@ -1469,7 +1619,7 @@
     },
     "F3": {
      "at": "2026-12-02T10:32:39Z",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-02T10:32:39Z",
      "source": "jarvis-data/data/football/teams_SC0.json",
      "status": "verified",
@@ -1495,7 +1645,7 @@
     "F5": {
      "at": "2026-12-01T07:03:31Z",
      "note": "FotMob rates; line-ups and injuries NOT checked by the robot (squad check before posting)",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-01T07:03:31Z",
      "source": "jarvis-data/data/players_fm/scottish-premiership.json",
      "status": "verified",
@@ -1557,7 +1707,7 @@
      }
     },
     "F6": {
-     "at": "2026-12-02T11:47:17Z",
+     "at": "2026-12-02T12:47:34Z",
      "source": "Pinnacle via pinnapi (jarvis-data)",
      "status": "verified"
     }
@@ -1630,57 +1780,57 @@
     },
     "Match_result_Draw": {
      "first": 0.26076,
-     "move": 0.00907,
+     "move": 0.02386,
      "since": "2026-11-30T19:46:29Z"
     },
     "Match_result_Falkirk": {
      "first": 0.40786,
-     "move": -0.0081,
+     "move": -0.04161,
      "since": "2026-11-30T19:46:29Z"
     },
     "Match_result_Motherwell": {
      "first": 0.33138,
-     "move": -0.00097,
+     "move": 0.01774,
      "since": "2026-11-30T19:46:29Z"
     },
     "Total_goals_Over_1_5": {
      "first": 0.79339,
-     "move": -0.02427,
+     "move": -0.05944,
      "since": "2026-11-30T19:46:29Z"
     },
     "Total_goals_Over_2_5": {
      "first": 0.57511,
-     "move": -0.04202,
+     "move": -0.09219,
      "since": "2026-11-30T19:46:29Z"
     },
     "Total_goals_Over_3_5": {
      "first": 0.36094,
-     "move": -0.04487,
+     "move": -0.08637,
      "since": "2026-11-30T19:46:29Z"
     },
     "Total_goals_Over_4_5": {
      "first": 0.20007,
-     "move": -0.03561,
+     "move": -0.06346,
      "since": "2026-11-30T19:46:29Z"
     },
     "Total_goals_Under_1_5": {
      "first": 0.20661,
-     "move": 0.02427,
+     "move": 0.05944,
      "since": "2026-11-30T19:46:29Z"
     },
     "Total_goals_Under_2_5": {
      "first": 0.42489,
-     "move": 0.04202,
+     "move": 0.09219,
      "since": "2026-11-30T19:46:29Z"
     },
     "Total_goals_Under_3_5": {
      "first": 0.63906,
-     "move": 0.04487,
+     "move": 0.08637,
      "since": "2026-11-30T19:46:29Z"
     },
     "Total_goals_Under_4_5": {
      "first": 0.79993,
-     "move": 0.03561,
+     "move": 0.06346,
      "since": "2026-11-30T19:46:29Z"
     }
    },
@@ -1793,21 +1943,21 @@
     "Corners_Under_10_5": 1.8772,
     "Corners_Under_11_5": 1.5435,
     "Corners_Under_9_5": 2.35,
-    "Match_result_Draw": 3.6,
-    "Match_result_Falkirk": 2.43,
-    "Match_result_Motherwell": 2.94,
-    "Team_goals_Falkirk_over_0_5": 1.2457,
-    "Team_goals_Falkirk_over_1_5": 2.26,
-    "Team_goals_Motherwell_over_0_5": 1.2959,
-    "Team_goals_Motherwell_over_1_5": 2.54,
-    "Total_goals_Over_1_5": 1.2488,
-    "Total_goals_Over_2_5": 1.813,
-    "Total_goals_Over_3_5": 3.04,
-    "Total_goals_Over_4_5": 5.85,
-    "Total_goals_Under_1_5": 4.16,
-    "Total_goals_Under_2_5": 2.07,
-    "Total_goals_Under_3_5": 1.4049,
-    "Total_goals_Under_4_5": 1.1515
+    "Match_result_Draw": 3.41,
+    "Match_result_Falkirk": 2.65,
+    "Match_result_Motherwell": 2.78,
+    "Team_goals_Falkirk_over_0_5": 1.2849,
+    "Team_goals_Falkirk_over_1_5": 2.5,
+    "Team_goals_Motherwell_over_0_5": 1.2994,
+    "Team_goals_Motherwell_over_1_5": 2.57,
+    "Total_goals_Over_1_5": 1.3086,
+    "Total_goals_Over_2_5": 2.01,
+    "Total_goals_Over_3_5": 3.5,
+    "Total_goals_Over_4_5": 7.05,
+    "Total_goals_Under_1_5": 3.61,
+    "Total_goals_Under_2_5": 1.8772,
+    "Total_goals_Under_3_5": 1.3247,
+    "Total_goals_Under_4_5": 1.1155
    },
    "marketSources": {
     "Corners_Over_10_5": "Pinnacle via pinnapi (jarvis-data)",
@@ -1833,27 +1983,27 @@
     "Total_goals_Under_4_5": "Pinnacle via pinnapi (jarvis-data)"
    },
    "oddsAt": {
-    "Corners_Over_10_5": "2026-12-02T11:47:17Z",
-    "Corners_Over_11_5": "2026-12-02T11:47:17Z",
-    "Corners_Over_9_5": "2026-12-02T11:47:17Z",
-    "Corners_Under_10_5": "2026-12-02T11:47:17Z",
-    "Corners_Under_11_5": "2026-12-02T11:47:17Z",
-    "Corners_Under_9_5": "2026-12-02T11:47:17Z",
-    "Match_result_Draw": "2026-12-02T11:47:17Z",
-    "Match_result_Falkirk": "2026-12-02T11:47:17Z",
-    "Match_result_Motherwell": "2026-12-02T11:47:17Z",
-    "Team_goals_Falkirk_over_0_5": "2026-12-02T11:47:17Z",
-    "Team_goals_Falkirk_over_1_5": "2026-12-02T11:47:17Z",
-    "Team_goals_Motherwell_over_0_5": "2026-12-02T11:47:17Z",
-    "Team_goals_Motherwell_over_1_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Over_1_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Over_2_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Over_3_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Over_4_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Under_1_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Under_2_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Under_3_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Under_4_5": "2026-12-02T11:47:17Z"
+    "Corners_Over_10_5": "2026-12-02T12:47:34Z",
+    "Corners_Over_11_5": "2026-12-02T12:47:34Z",
+    "Corners_Over_9_5": "2026-12-02T12:47:34Z",
+    "Corners_Under_10_5": "2026-12-02T12:47:34Z",
+    "Corners_Under_11_5": "2026-12-02T12:47:34Z",
+    "Corners_Under_9_5": "2026-12-02T12:47:34Z",
+    "Match_result_Draw": "2026-12-02T12:47:34Z",
+    "Match_result_Falkirk": "2026-12-02T12:47:34Z",
+    "Match_result_Motherwell": "2026-12-02T12:47:34Z",
+    "Team_goals_Falkirk_over_0_5": "2026-12-02T12:47:34Z",
+    "Team_goals_Falkirk_over_1_5": "2026-12-02T12:47:34Z",
+    "Team_goals_Motherwell_over_0_5": "2026-12-02T12:47:34Z",
+    "Team_goals_Motherwell_over_1_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Over_1_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Over_2_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Over_3_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Over_4_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Under_1_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Under_2_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Under_3_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Under_4_5": "2026-12-02T12:47:34Z"
    },
    "otherBooks": {
     "Match_result_Draw": [
@@ -1909,7 +2059,7 @@
     "F1": {
      "at": "2026-12-02T10:33:23Z",
      "note": null,
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-02T10:33:23Z",
      "source": "jarvis-data/data/xg/scottish-premiership.json",
      "status": "verified",
@@ -1937,7 +2087,7 @@
     "F1b": {
      "at": "2026-12-02T10:33:23Z",
      "note": "venue split in F1 values",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-02T10:33:23Z",
      "source": "jarvis-data/data/xg/scottish-premiership.json",
      "status": "verified",
@@ -1965,7 +2115,7 @@
     "F1c": {
      "at": "2026-12-02T10:33:23Z",
      "note": "last five (xG) / last six (goals) in F1 values",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-02T10:33:23Z",
      "source": "jarvis-data/data/xg/scottish-premiership.json",
      "status": "verified",
@@ -1992,7 +2142,7 @@
     },
     "F2": {
      "at": "2026-12-02T10:32:39Z",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-02T10:32:39Z",
      "source": "jarvis-data/data/football/teams_SC0.json",
      "status": "verified",
@@ -2022,7 +2172,7 @@
     },
     "F3": {
      "at": "2026-12-02T10:32:39Z",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-02T10:32:39Z",
      "source": "jarvis-data/data/football/teams_SC0.json",
      "status": "verified",
@@ -2048,7 +2198,7 @@
     "F5": {
      "at": "2026-12-01T07:03:31Z",
      "note": "FotMob rates; line-ups and injuries NOT checked by the robot (squad check before posting)",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-01T07:03:31Z",
      "source": "jarvis-data/data/players_fm/scottish-premiership.json",
      "status": "verified",
@@ -2110,7 +2260,7 @@
      }
     },
     "F6": {
-     "at": "2026-12-02T11:47:17Z",
+     "at": "2026-12-02T12:47:34Z",
      "source": "Pinnacle via pinnapi (jarvis-data)",
      "status": "verified"
     }
@@ -2183,57 +2333,57 @@
     },
     "Match_result_Draw": {
      "first": 0.24983,
-     "move": 0.00268,
+     "move": -0.0013,
      "since": "2026-11-30T19:46:29Z"
     },
     "Match_result_St_Johnstone": {
      "first": 0.48654,
-     "move": 0.00307,
+     "move": 0.01448,
      "since": "2026-11-30T19:46:29Z"
     },
     "Match_result_St_Mirren": {
      "first": 0.26363,
-     "move": -0.00575,
+     "move": -0.01317,
      "since": "2026-11-30T19:46:29Z"
     },
     "Total_goals_Over_1_5": {
      "first": 0.79063,
-     "move": -0.01156,
+     "move": -0.01103,
      "since": "2026-11-30T19:46:29Z"
     },
     "Total_goals_Over_2_5": {
      "first": 0.57747,
-     "move": -0.02531,
+     "move": -0.02338,
      "since": "2026-11-30T19:46:29Z"
     },
     "Total_goals_Over_3_5": {
      "first": 0.35935,
-     "move": -0.02456,
+     "move": -0.02317,
      "since": "2026-11-30T19:46:29Z"
     },
     "Total_goals_Over_4_5": {
      "first": 0.19846,
-     "move": -0.01937,
+     "move": -0.01801,
      "since": "2026-11-30T19:46:29Z"
     },
     "Total_goals_Under_1_5": {
      "first": 0.20937,
-     "move": 0.01156,
+     "move": 0.01103,
      "since": "2026-11-30T19:46:29Z"
     },
     "Total_goals_Under_2_5": {
      "first": 0.42253,
-     "move": 0.02531,
+     "move": 0.02338,
      "since": "2026-11-30T19:46:29Z"
     },
     "Total_goals_Under_3_5": {
      "first": 0.64065,
-     "move": 0.02456,
+     "move": 0.02317,
      "since": "2026-11-30T19:46:29Z"
     },
     "Total_goals_Under_4_5": {
      "first": 0.80154,
-     "move": 0.01937,
+     "move": 0.01801,
      "since": "2026-11-30T19:46:29Z"
     }
    },
@@ -2346,20 +2496,20 @@
     "Corners_Under_10_5": 1.9174,
     "Corners_Under_11_5": 1.5682,
     "Corners_Under_9_5": 2.42,
-    "Match_result_Draw": 3.84,
-    "Match_result_St_Johnstone": 1.9804,
-    "Match_result_St_Mirren": 3.76,
-    "Team_goals_St_Johnstone_over_1_5": 1.8929,
-    "Team_goals_St_Mirren_over_0_5": 1.3623,
-    "Team_goals_St_Mirren_over_1_5": 2.94,
-    "Total_goals_Over_1_5": 1.2336,
-    "Total_goals_Over_2_5": 1.7519,
-    "Total_goals_Over_3_5": 2.87,
-    "Total_goals_Over_4_5": 5.37,
-    "Total_goals_Under_1_5": 4.35,
-    "Total_goals_Under_2_5": 2.16,
-    "Total_goals_Under_3_5": 1.4444,
-    "Total_goals_Under_4_5": 1.1715
+    "Match_result_Draw": 3.9,
+    "Match_result_St_Johnstone": 1.9346,
+    "Match_result_St_Mirren": 3.87,
+    "Team_goals_St_Johnstone_over_1_5": 1.8696,
+    "Team_goals_St_Mirren_over_0_5": 1.3717,
+    "Team_goals_St_Mirren_over_1_5": 2.99,
+    "Total_goals_Over_1_5": 1.2326,
+    "Total_goals_Over_2_5": 1.7463,
+    "Total_goals_Over_3_5": 2.86,
+    "Total_goals_Over_4_5": 5.33,
+    "Total_goals_Under_1_5": 4.36,
+    "Total_goals_Under_2_5": 2.17,
+    "Total_goals_Under_3_5": 1.4484,
+    "Total_goals_Under_4_5": 1.1736
    },
    "marketSources": {
     "Corners_Over_10_5": "Pinnacle via pinnapi (jarvis-data)",
@@ -2384,26 +2534,26 @@
     "Total_goals_Under_4_5": "Pinnacle via pinnapi (jarvis-data)"
    },
    "oddsAt": {
-    "Corners_Over_10_5": "2026-12-02T11:47:17Z",
-    "Corners_Over_11_5": "2026-12-02T11:47:17Z",
-    "Corners_Over_9_5": "2026-12-02T11:47:17Z",
-    "Corners_Under_10_5": "2026-12-02T11:47:17Z",
-    "Corners_Under_11_5": "2026-12-02T11:47:17Z",
-    "Corners_Under_9_5": "2026-12-02T11:47:17Z",
-    "Match_result_Draw": "2026-12-02T11:47:17Z",
-    "Match_result_St_Johnstone": "2026-12-02T11:47:17Z",
-    "Match_result_St_Mirren": "2026-12-02T11:47:17Z",
-    "Team_goals_St_Johnstone_over_1_5": "2026-12-02T11:47:17Z",
-    "Team_goals_St_Mirren_over_0_5": "2026-12-02T11:47:17Z",
-    "Team_goals_St_Mirren_over_1_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Over_1_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Over_2_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Over_3_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Over_4_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Under_1_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Under_2_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Under_3_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Under_4_5": "2026-12-02T11:47:17Z"
+    "Corners_Over_10_5": "2026-12-02T12:47:34Z",
+    "Corners_Over_11_5": "2026-12-02T12:47:34Z",
+    "Corners_Over_9_5": "2026-12-02T12:47:34Z",
+    "Corners_Under_10_5": "2026-12-02T12:47:34Z",
+    "Corners_Under_11_5": "2026-12-02T12:47:34Z",
+    "Corners_Under_9_5": "2026-12-02T12:47:34Z",
+    "Match_result_Draw": "2026-12-02T12:47:34Z",
+    "Match_result_St_Johnstone": "2026-12-02T12:47:34Z",
+    "Match_result_St_Mirren": "2026-12-02T12:47:34Z",
+    "Team_goals_St_Johnstone_over_1_5": "2026-12-02T12:47:34Z",
+    "Team_goals_St_Mirren_over_0_5": "2026-12-02T12:47:34Z",
+    "Team_goals_St_Mirren_over_1_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Over_1_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Over_2_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Over_3_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Over_4_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Under_1_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Under_2_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Under_3_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Under_4_5": "2026-12-02T12:47:34Z"
    },
    "otherBooks": {
     "Match_result_Draw": [
@@ -2459,7 +2609,7 @@
     "F1": {
      "at": "2026-12-02T10:33:23Z",
      "note": null,
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-02T10:33:23Z",
      "source": "jarvis-data/data/xg/scottish-premiership.json",
      "status": "verified",
@@ -2487,7 +2637,7 @@
     "F1b": {
      "at": "2026-12-02T10:33:23Z",
      "note": "venue split in F1 values",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-02T10:33:23Z",
      "source": "jarvis-data/data/xg/scottish-premiership.json",
      "status": "verified",
@@ -2515,7 +2665,7 @@
     "F1c": {
      "at": "2026-12-02T10:33:23Z",
      "note": "last five (xG) / last six (goals) in F1 values",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-02T10:33:23Z",
      "source": "jarvis-data/data/xg/scottish-premiership.json",
      "status": "verified",
@@ -2542,7 +2692,7 @@
     },
     "F2": {
      "at": "2026-12-02T10:32:39Z",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-02T10:32:39Z",
      "source": "jarvis-data/data/football/teams_SC0.json",
      "status": "verified",
@@ -2572,7 +2722,7 @@
     },
     "F3": {
      "at": "2026-12-02T10:32:39Z",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-02T10:32:39Z",
      "source": "jarvis-data/data/football/teams_SC0.json",
      "status": "verified",
@@ -2598,7 +2748,7 @@
     "F5": {
      "at": "2026-12-01T07:03:31Z",
      "note": "FotMob rates; line-ups and injuries NOT checked by the robot (squad check before posting)",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-01T07:03:31Z",
      "source": "jarvis-data/data/players_fm/scottish-premiership.json",
      "status": "verified",
@@ -2660,534 +2810,7 @@
      }
     },
     "F6": {
-     "at": "2026-12-02T11:47:17Z",
-     "source": "Pinnacle via pinnapi (jarvis-data)",
-     "status": "verified"
-    }
-   },
-   "sport": "Football",
-   "start": "2026-12-02T19:45:00Z"
-  },
-  {
-   "auto": {
-    "goalModel": "stats",
-    "names": {
-     "away": {
-      "fd": "Dundee United",
-      "fm": "Dundee United",
-      "xg": "Dundee United"
-     },
-     "home": {
-      "fd": "Rangers",
-      "fm": "Rangers",
-      "xg": "Rangers"
-     }
-    },
-    "xgStale": []
-   },
-   "bookOdds": {
-    "Match_result_Draw": {
-     "betmgm_se": 6.4,
-     "svenskaspel_se": 7.0
-    },
-    "Match_result_Dundee_United": {
-     "betmgm_se": 10.5,
-     "svenskaspel_se": 12.0
-    },
-    "Match_result_Rangers": {
-     "betmgm_se": 1.21,
-     "svenskaspel_se": 1.24
-    }
-   },
-   "bookOddsAt": "2026-12-02T11:47:18Z",
-   "drift": {
-    "Corners_Over_10_5": {
-     "first": 0.60621,
-     "move": 0.00527,
-     "since": "2026-12-01T20:46:48Z"
-    },
-    "Corners_Over_11_5": {
-     "first": 0.48832,
-     "move": 0.00528,
-     "since": "2026-12-01T20:46:48Z"
-    },
-    "Corners_Over_12_5": {
-     "first": 0.3914,
-     "move": 0.00386,
-     "since": "2026-12-01T20:46:48Z"
-    },
-    "Corners_Under_10_5": {
-     "first": 0.39379,
-     "move": -0.00527,
-     "since": "2026-12-01T20:46:48Z"
-    },
-    "Corners_Under_11_5": {
-     "first": 0.51168,
-     "move": -0.00528,
-     "since": "2026-12-01T20:46:48Z"
-    },
-    "Corners_Under_12_5": {
-     "first": 0.6086,
-     "move": -0.00386,
-     "since": "2026-12-01T20:46:48Z"
-    },
-    "Match_result_Draw": {
-     "first": 0.14133,
-     "move": -0.00256,
-     "since": "2026-11-30T19:46:29Z"
-    },
-    "Match_result_Dundee_United": {
-     "first": 0.09899,
-     "move": -0.00566,
-     "since": "2026-11-30T19:46:29Z"
-    },
-    "Match_result_Rangers": {
-     "first": 0.75968,
-     "move": 0.00822,
-     "since": "2026-11-30T19:46:29Z"
-    },
-    "Total_goals_Over_2_5": {
-     "first": 0.74384,
-     "move": -0.01914,
-     "since": "2026-11-30T19:46:29Z"
-    },
-    "Total_goals_Over_3_5": {
-     "first": 0.55949,
-     "move": -0.03621,
-     "since": "2026-11-30T19:46:29Z"
-    },
-    "Total_goals_Over_4_5": {
-     "first": 0.35952,
-     "move": -0.03518,
-     "since": "2026-11-30T19:46:29Z"
-    },
-    "Total_goals_Under_2_5": {
-     "first": 0.25616,
-     "move": 0.01914,
-     "since": "2026-11-30T19:46:29Z"
-    },
-    "Total_goals_Under_3_5": {
-     "first": 0.44051,
-     "move": 0.03621,
-     "since": "2026-11-30T19:46:29Z"
-    },
-    "Total_goals_Under_4_5": {
-     "first": 0.64048,
-     "move": 0.03518,
-     "since": "2026-11-30T19:46:29Z"
-    }
-   },
-   "event": "Rangers – Dundee United",
-   "flags": {
-    "defaulted": 0,
-    "lineup": "unknown",
-    "priceSources": 1,
-    "primarySource": true,
-    "refereeKnown": false,
-    "stale": 0
-   },
-   "id": "2026-12-02-rangers-dundee-united",
-   "inputs": {
-    "away": {
-     "cards": 2.0,
-     "cards_n": 14,
-     "corners_against": 6.286,
-     "corners_for": 4.857,
-     "corners_n": 7,
-     "name": "Dundee United",
-     "xga": 1.984,
-     "xgf": 1.553
-    },
-    "home": {
-     "cards": 1.733,
-     "cards_n": 15,
-     "corners_against": 2.571,
-     "corners_for": 8.571,
-     "corners_n": 7,
-     "name": "Rangers",
-     "xga": 1.058,
-     "xgf": 3.093
-    },
-    "league": {
-     "corners_away_pg": 5.225,
-     "corners_home_pg": 6.112,
-     "matches": 89,
-     "yellow_matches": 89,
-     "yellow_pg": 3.82
-    },
-    "players": [
-     {
-      "exp_minutes": 76.1,
-      "minutes": 972,
-      "name": "Djeidi Gassama",
-      "opp_factor": 1.062,
-      "shots_p90": 4.352,
-      "sot_p90": 1.019,
-      "status": "probable",
-      "team": "home"
-     },
-     {
-      "exp_minutes": 72.5,
-      "minutes": 515,
-      "name": "Badredine Bouanani",
-      "opp_factor": 1.062,
-      "shots_p90": 3.845,
-      "sot_p90": 1.223,
-      "status": "probable",
-      "team": "home"
-     },
-     {
-      "exp_minutes": 76.9,
-      "minutes": 921,
-      "name": "Min-Su Kim",
-      "opp_factor": 1.062,
-      "shots_p90": 3.811,
-      "sot_p90": 1.368,
-      "status": "probable",
-      "team": "home"
-     },
-     {
-      "exp_minutes": 62.9,
-      "minutes": 794,
-      "name": "Daniel Bennie",
-      "opp_factor": 0.8,
-      "shots_p90": 3.401,
-      "sot_p90": 0.907,
-      "status": "probable",
-      "team": "away"
-     },
-     {
-      "exp_minutes": 78.9,
-      "minutes": 1011,
-      "name": "Jesse Randall",
-      "opp_factor": 0.8,
-      "shots_p90": 2.76,
-      "sot_p90": 1.246,
-      "status": "probable",
-      "team": "away"
-     },
-     {
-      "exp_minutes": 80.4,
-      "minutes": 724,
-      "name": "Lyall Cameron",
-      "opp_factor": 0.8,
-      "shots_p90": 2.735,
-      "sot_p90": 1.367,
-      "status": "probable",
-      "team": "away"
-     }
-    ]
-   },
-   "league": "Scotland - Premiership",
-   "marketOdds": {
-    "Corners_Over_10_5": 1.5376,
-    "Corners_Over_11_5": 1.9259,
-    "Corners_Over_12_5": 2.38,
-    "Corners_Under_10_5": 2.42,
-    "Corners_Under_11_5": 1.8772,
-    "Corners_Under_12_5": 1.5556,
-    "Match_result_Draw": 6.88,
-    "Match_result_Dundee_United": 10.23,
-    "Match_result_Rangers": 1.2433,
-    "Team_goals_Dundee_United_over_0_5": 1.6098,
-    "Team_goals_Dundee_United_over_1_5": 3.96,
-    "Total_goals_Over_2_5": 1.3106,
-    "Total_goals_Over_3_5": 1.8403,
-    "Total_goals_Over_4_5": 2.93,
-    "Total_goals_Under_2_5": 3.45,
-    "Total_goals_Under_3_5": 2.02,
-    "Total_goals_Under_4_5": 1.4065
-   },
-   "marketSources": {
-    "Corners_Over_10_5": "Pinnacle via pinnapi (jarvis-data)",
-    "Corners_Over_11_5": "Pinnacle via pinnapi (jarvis-data)",
-    "Corners_Over_12_5": "Pinnacle via pinnapi (jarvis-data)",
-    "Corners_Under_10_5": "Pinnacle via pinnapi (jarvis-data)",
-    "Corners_Under_11_5": "Pinnacle via pinnapi (jarvis-data)",
-    "Corners_Under_12_5": "Pinnacle via pinnapi (jarvis-data)",
-    "Match_result_Draw": "Pinnacle via pinnapi (jarvis-data)",
-    "Match_result_Dundee_United": "Pinnacle via pinnapi (jarvis-data)",
-    "Match_result_Rangers": "Pinnacle via pinnapi (jarvis-data)",
-    "Team_goals_Dundee_United_over_0_5": "Pinnacle via pinnapi (jarvis-data)",
-    "Team_goals_Dundee_United_over_1_5": "Pinnacle via pinnapi (jarvis-data)",
-    "Total_goals_Over_2_5": "Pinnacle via pinnapi (jarvis-data)",
-    "Total_goals_Over_3_5": "Pinnacle via pinnapi (jarvis-data)",
-    "Total_goals_Over_4_5": "Pinnacle via pinnapi (jarvis-data)",
-    "Total_goals_Under_2_5": "Pinnacle via pinnapi (jarvis-data)",
-    "Total_goals_Under_3_5": "Pinnacle via pinnapi (jarvis-data)",
-    "Total_goals_Under_4_5": "Pinnacle via pinnapi (jarvis-data)"
-   },
-   "oddsAt": {
-    "Corners_Over_10_5": "2026-12-02T11:47:17Z",
-    "Corners_Over_11_5": "2026-12-02T11:47:17Z",
-    "Corners_Over_12_5": "2026-12-02T11:47:17Z",
-    "Corners_Under_10_5": "2026-12-02T11:47:17Z",
-    "Corners_Under_11_5": "2026-12-02T11:47:17Z",
-    "Corners_Under_12_5": "2026-12-02T11:47:17Z",
-    "Match_result_Draw": "2026-12-02T11:47:17Z",
-    "Match_result_Dundee_United": "2026-12-02T11:47:17Z",
-    "Match_result_Rangers": "2026-12-02T11:47:17Z",
-    "Team_goals_Dundee_United_over_0_5": "2026-12-02T11:47:17Z",
-    "Team_goals_Dundee_United_over_1_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Over_2_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Over_3_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Over_4_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Under_2_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Under_3_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Under_4_5": "2026-12-02T11:47:17Z"
-   },
-   "otherBooks": {
-    "Match_result_Draw": [
-     "atg_se",
-     7.0
-    ],
-    "Match_result_Dundee_United": [
-     "atg_se",
-     12.0
-    ],
-    "Match_result_Rangers": [
-     "betinia_se",
-     1.25
-    ]
-   },
-   "pinnacleEventId": 1640912271,
-   "priceSets": [
-    [
-     "Match_result_Rangers",
-     "Match_result_Draw",
-     "Match_result_Dundee_United"
-    ],
-    [
-     "Total_goals_Over_2_5",
-     "Total_goals_Under_2_5"
-    ],
-    [
-     "Total_goals_Over_3_5",
-     "Total_goals_Under_3_5"
-    ],
-    [
-     "Total_goals_Over_4_5",
-     "Total_goals_Under_4_5"
-    ],
-    [
-     "Corners_Over_10_5",
-     "Corners_Under_10_5"
-    ],
-    [
-     "Corners_Over_11_5",
-     "Corners_Under_11_5"
-    ],
-    [
-     "Corners_Over_12_5",
-     "Corners_Under_12_5"
-    ]
-   ],
-   "provenance": {
-    "F1": {
-     "at": "2026-12-02T10:33:23Z",
-     "note": null,
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
-     "repoFetchedAt": "2026-12-02T10:33:23Z",
-     "source": "jarvis-data/data/xg/scottish-premiership.json",
-     "status": "verified",
-     "values": {
-      "away": {
-       "last5_xg_pg": 1.74,
-       "last5_xga_pg": 2.24,
-       "source": "jarvis-data/data/xg/scottish-premiership.json",
-       "split": "away",
-       "team": "Dundee United",
-       "xg_pg": 1.429,
-       "xga_pg": 1.814
-      },
-      "home": {
-       "last5_xg_pg": 3.04,
-       "last5_xga_pg": 1.06,
-       "source": "jarvis-data/data/xg/scottish-premiership.json",
-       "split": "home",
-       "team": "Rangers",
-       "xg_pg": 3.129,
-       "xga_pg": 1.057
-      }
-     }
-    },
-    "F1b": {
-     "at": "2026-12-02T10:33:23Z",
-     "note": "venue split in F1 values",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
-     "repoFetchedAt": "2026-12-02T10:33:23Z",
-     "source": "jarvis-data/data/xg/scottish-premiership.json",
-     "status": "verified",
-     "values": {
-      "away": {
-       "last5_xg_pg": 1.74,
-       "last5_xga_pg": 2.24,
-       "source": "jarvis-data/data/xg/scottish-premiership.json",
-       "split": "away",
-       "team": "Dundee United",
-       "xg_pg": 1.429,
-       "xga_pg": 1.814
-      },
-      "home": {
-       "last5_xg_pg": 3.04,
-       "last5_xga_pg": 1.06,
-       "source": "jarvis-data/data/xg/scottish-premiership.json",
-       "split": "home",
-       "team": "Rangers",
-       "xg_pg": 3.129,
-       "xga_pg": 1.057
-      }
-     }
-    },
-    "F1c": {
-     "at": "2026-12-02T10:33:23Z",
-     "note": "last five (xG) / last six (goals) in F1 values",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
-     "repoFetchedAt": "2026-12-02T10:33:23Z",
-     "source": "jarvis-data/data/xg/scottish-premiership.json",
-     "status": "verified",
-     "values": {
-      "away": {
-       "last5_xg_pg": 1.74,
-       "last5_xga_pg": 2.24,
-       "source": "jarvis-data/data/xg/scottish-premiership.json",
-       "split": "away",
-       "team": "Dundee United",
-       "xg_pg": 1.429,
-       "xga_pg": 1.814
-      },
-      "home": {
-       "last5_xg_pg": 3.04,
-       "last5_xga_pg": 1.06,
-       "source": "jarvis-data/data/xg/scottish-premiership.json",
-       "split": "home",
-       "team": "Rangers",
-       "xg_pg": 3.129,
-       "xga_pg": 1.057
-      }
-     }
-    },
-    "F2": {
-     "at": "2026-12-02T10:32:39Z",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
-     "repoFetchedAt": "2026-12-02T10:32:39Z",
-     "source": "jarvis-data/data/football/teams_SC0.json",
-     "status": "verified",
-     "values": {
-      "away": {
-       "corners_against_pg": 6.286,
-       "corners_for_pg": 4.857,
-       "source": "jarvis-data/data/football/teams_SC0.json",
-       "split": "away",
-       "team": "Dundee United"
-      },
-      "home": {
-       "corners_against_pg": 2.571,
-       "corners_for_pg": 8.571,
-       "source": "jarvis-data/data/football/teams_SC0.json",
-       "split": "home",
-       "team": "Rangers"
-      },
-      "league": {
-       "corners_away_pg": 5.225,
-       "corners_home_pg": 6.112,
-       "matches": 89,
-       "yellow_matches": 89,
-       "yellow_pg": 3.82
-      }
-     }
-    },
-    "F3": {
-     "at": "2026-12-02T10:32:39Z",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
-     "repoFetchedAt": "2026-12-02T10:32:39Z",
-     "source": "jarvis-data/data/football/teams_SC0.json",
-     "status": "verified",
-     "values": {
-      "away": {
-       "source": "jarvis-data/data/football/teams_SC0.json",
-       "split": "all",
-       "team": "Dundee United",
-       "yellow_for_pg": 2.0
-      },
-      "home": {
-       "source": "jarvis-data/data/football/teams_SC0.json",
-       "split": "all",
-       "team": "Rangers",
-       "yellow_for_pg": 1.733
-      }
-     }
-    },
-    "F4": {
-     "note": "referee not known to the robot",
-     "status": "not_published"
-    },
-    "F5": {
-     "at": "2026-12-01T07:03:31Z",
-     "note": "FotMob rates; line-ups and injuries NOT checked by the robot (squad check before posting)",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
-     "repoFetchedAt": "2026-12-01T07:03:31Z",
-     "source": "jarvis-data/data/players_fm/scottish-premiership.json",
-     "status": "verified",
-     "values": {
-      "Badredine Bouanani": {
-       "avg_start_minutes": 72.5,
-       "lastDate": "2026-11-28",
-       "minutes": 515,
-       "shots_p90": 3.845,
-       "sot_p90": 1.223,
-       "starts": 6,
-       "team": "Rangers"
-      },
-      "Daniel Bennie": {
-       "avg_start_minutes": 62.9,
-       "lastDate": "2026-11-28",
-       "minutes": 794,
-       "shots_p90": 3.401,
-       "sot_p90": 0.907,
-       "starts": 11,
-       "team": "Dundee United"
-      },
-      "Djeidi Gassama": {
-       "avg_start_minutes": 76.1,
-       "lastDate": "2026-11-28",
-       "minutes": 972,
-       "shots_p90": 4.352,
-       "sot_p90": 1.019,
-       "starts": 12,
-       "team": "Rangers"
-      },
-      "Jesse Randall": {
-       "avg_start_minutes": 78.9,
-       "lastDate": "2026-11-28",
-       "minutes": 1011,
-       "shots_p90": 2.76,
-       "sot_p90": 1.246,
-       "starts": 11,
-       "team": "Dundee United"
-      },
-      "Lyall Cameron": {
-       "avg_start_minutes": 80.4,
-       "lastDate": "2026-11-28",
-       "minutes": 724,
-       "shots_p90": 2.735,
-       "sot_p90": 1.367,
-       "starts": 9,
-       "team": "Dundee United"
-      },
-      "Min-Su Kim": {
-       "avg_start_minutes": 76.9,
-       "lastDate": "2026-11-28",
-       "minutes": 921,
-       "shots_p90": 3.811,
-       "sot_p90": 1.368,
-       "starts": 11,
-       "team": "Rangers"
-      }
-     }
-    },
-    "F6": {
-     "at": "2026-12-02T11:47:17Z",
+     "at": "2026-12-02T12:47:34Z",
      "source": "Pinnacle via pinnapi (jarvis-data)",
      "status": "verified"
     }
@@ -3461,26 +3084,26 @@
     "Total_goals_Under_4_5": "Pinnacle via pinnapi (jarvis-data)"
    },
    "oddsAt": {
-    "Corners_Over_10_5": "2026-12-02T11:47:17Z",
-    "Corners_Over_11_5": "2026-12-02T11:47:17Z",
-    "Corners_Over_9_5": "2026-12-02T11:47:17Z",
-    "Corners_Under_10_5": "2026-12-02T11:47:17Z",
-    "Corners_Under_11_5": "2026-12-02T11:47:17Z",
-    "Corners_Under_9_5": "2026-12-02T11:47:17Z",
-    "Match_result_Draw": "2026-12-02T11:47:17Z",
-    "Match_result_Hibernian": "2026-12-02T11:47:17Z",
-    "Match_result_Kilmarnock": "2026-12-02T11:47:17Z",
-    "Team_goals_Hibernian_over_1_5": "2026-12-02T11:47:17Z",
-    "Team_goals_Kilmarnock_over_0_5": "2026-12-02T11:47:17Z",
-    "Team_goals_Kilmarnock_over_1_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Over_1_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Over_2_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Over_3_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Over_4_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Under_1_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Under_2_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Under_3_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Under_4_5": "2026-12-02T11:47:17Z"
+    "Corners_Over_10_5": "2026-12-02T12:47:34Z",
+    "Corners_Over_11_5": "2026-12-02T12:47:34Z",
+    "Corners_Over_9_5": "2026-12-02T12:47:34Z",
+    "Corners_Under_10_5": "2026-12-02T12:47:34Z",
+    "Corners_Under_11_5": "2026-12-02T12:47:34Z",
+    "Corners_Under_9_5": "2026-12-02T12:47:34Z",
+    "Match_result_Draw": "2026-12-02T12:47:34Z",
+    "Match_result_Hibernian": "2026-12-02T12:47:34Z",
+    "Match_result_Kilmarnock": "2026-12-02T12:47:34Z",
+    "Team_goals_Hibernian_over_1_5": "2026-12-02T12:47:34Z",
+    "Team_goals_Kilmarnock_over_0_5": "2026-12-02T12:47:34Z",
+    "Team_goals_Kilmarnock_over_1_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Over_1_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Over_2_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Over_3_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Over_4_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Under_1_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Under_2_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Under_3_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Under_4_5": "2026-12-02T12:47:34Z"
    },
    "otherBooks": {
     "Match_result_Draw": [
@@ -3536,7 +3159,7 @@
     "F1": {
      "at": "2026-12-02T10:33:23Z",
      "note": null,
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-02T10:33:23Z",
      "source": "jarvis-data/data/xg/scottish-premiership.json",
      "status": "verified",
@@ -3564,7 +3187,7 @@
     "F1b": {
      "at": "2026-12-02T10:33:23Z",
      "note": "venue split in F1 values",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-02T10:33:23Z",
      "source": "jarvis-data/data/xg/scottish-premiership.json",
      "status": "verified",
@@ -3592,7 +3215,7 @@
     "F1c": {
      "at": "2026-12-02T10:33:23Z",
      "note": "last five (xG) / last six (goals) in F1 values",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-02T10:33:23Z",
      "source": "jarvis-data/data/xg/scottish-premiership.json",
      "status": "verified",
@@ -3619,7 +3242,7 @@
     },
     "F2": {
      "at": "2026-12-02T10:32:39Z",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-02T10:32:39Z",
      "source": "jarvis-data/data/football/teams_SC0.json",
      "status": "verified",
@@ -3649,7 +3272,7 @@
     },
     "F3": {
      "at": "2026-12-02T10:32:39Z",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-02T10:32:39Z",
      "source": "jarvis-data/data/football/teams_SC0.json",
      "status": "verified",
@@ -3675,7 +3298,7 @@
     "F5": {
      "at": "2026-12-01T07:03:31Z",
      "note": "FotMob rates; line-ups and injuries NOT checked by the robot (squad check before posting)",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-01T07:03:31Z",
      "source": "jarvis-data/data/players_fm/scottish-premiership.json",
      "status": "verified",
@@ -3737,7 +3360,7 @@
      }
     },
     "F6": {
-     "at": "2026-12-02T11:47:17Z",
+     "at": "2026-12-02T12:47:34Z",
      "source": "Pinnacle via pinnapi (jarvis-data)",
      "status": "verified"
     }
@@ -3849,16 +3472,16 @@
     "Total_goals_Under_4_5": "Pinnacle via pinnapi (jarvis-data)"
    },
    "oddsAt": {
-    "Match_result_Al_Diriyah": "2026-12-02T11:47:17Z",
-    "Match_result_Al_Hilal": "2026-12-02T11:47:17Z",
-    "Match_result_Draw": "2026-12-02T11:47:17Z",
-    "Team_goals_Al_Diriyah_over_0_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Over_2_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Over_3_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Over_4_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Under_2_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Under_3_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Under_4_5": "2026-12-02T11:47:17Z"
+    "Match_result_Al_Diriyah": "2026-12-02T12:47:34Z",
+    "Match_result_Al_Hilal": "2026-12-02T12:47:34Z",
+    "Match_result_Draw": "2026-12-02T12:47:34Z",
+    "Team_goals_Al_Diriyah_over_0_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Over_2_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Over_3_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Over_4_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Under_2_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Under_3_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Under_4_5": "2026-12-02T12:47:34Z"
    },
    "pinnacleEventId": 1641196298,
    "priceSets": [
@@ -3882,10 +3505,10 @@
    ],
    "provenance": {
     "F1": {
-     "at": "2026-12-02T11:47:17Z",
+     "at": "2026-12-02T12:47:34Z",
      "note": "market-implied goal rates (Pinnacle 1X2 + 2.5): no team statistics for Al-Hilal, Al Diriyah",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
-     "repoFetchedAt": "2026-12-02T11:47:17Z",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
+     "repoFetchedAt": "2026-12-02T12:47:34Z",
      "source": "jarvis-data/data/pinnacle/odds.json",
      "status": "verified",
      "values": {
@@ -3918,7 +3541,7 @@
      "status": "not_available"
     },
     "F6": {
-     "at": "2026-12-02T11:47:17Z",
+     "at": "2026-12-02T12:47:34Z",
      "source": "Pinnacle via pinnapi (jarvis-data)",
      "status": "verified"
     }
@@ -4085,21 +3708,21 @@
     "Total_goals_Under_4_5": "Pinnacle via pinnapi (jarvis-data)"
    },
    "oddsAt": {
-    "Match_result_Draw": "2026-12-02T11:47:17Z",
-    "Match_result_Orgryte": "2026-12-02T11:47:17Z",
-    "Match_result_Varbergs_BoIS": "2026-12-02T11:47:17Z",
-    "Team_goals_Orgryte_over_0_5": "2026-12-02T11:47:17Z",
-    "Team_goals_Orgryte_over_1_5": "2026-12-02T11:47:17Z",
-    "Team_goals_Varbergs_BoIS_over_0_5": "2026-12-02T11:47:17Z",
-    "Team_goals_Varbergs_BoIS_over_1_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Over_1_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Over_2_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Over_3_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Over_4_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Under_1_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Under_2_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Under_3_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Under_4_5": "2026-12-02T11:47:17Z"
+    "Match_result_Draw": "2026-12-02T12:47:34Z",
+    "Match_result_Orgryte": "2026-12-02T12:47:34Z",
+    "Match_result_Varbergs_BoIS": "2026-12-02T12:47:34Z",
+    "Team_goals_Orgryte_over_0_5": "2026-12-02T12:47:34Z",
+    "Team_goals_Orgryte_over_1_5": "2026-12-02T12:47:34Z",
+    "Team_goals_Varbergs_BoIS_over_0_5": "2026-12-02T12:47:34Z",
+    "Team_goals_Varbergs_BoIS_over_1_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Over_1_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Over_2_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Over_3_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Over_4_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Under_1_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Under_2_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Under_3_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Under_4_5": "2026-12-02T12:47:34Z"
    },
    "pinnacleEventId": 1641408467,
    "priceSets": [
@@ -4127,10 +3750,10 @@
    ],
    "provenance": {
     "F1": {
-     "at": "2026-12-02T11:47:17Z",
+     "at": "2026-12-02T12:47:34Z",
      "note": "market-implied goal rates (Pinnacle 1X2 + 2.5): no team statistics for Varbergs BoIS",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
-     "repoFetchedAt": "2026-12-02T11:47:17Z",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
+     "repoFetchedAt": "2026-12-02T12:47:34Z",
      "source": "jarvis-data/data/pinnacle/odds.json",
      "status": "verified",
      "values": {
@@ -4161,7 +3784,7 @@
     "F5": {
      "at": "2026-12-01T07:03:31Z",
      "note": "FotMob rates; line-ups and injuries NOT checked by the robot (squad check before posting)",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-01T07:03:31Z",
      "source": "jarvis-data/data/players_fm/allsvenskan.json",
      "status": "verified",
@@ -4196,7 +3819,7 @@
      }
     },
     "F6": {
-     "at": "2026-12-02T11:47:17Z",
+     "at": "2026-12-02T12:47:34Z",
      "source": "Pinnacle via pinnapi (jarvis-data)",
      "status": "verified"
     }
@@ -4456,24 +4079,24 @@
     "Total_goals_Under_3_5": "Pinnacle via pinnapi (jarvis-data)"
    },
    "oddsAt": {
-    "Corners_Over_10_5": "2026-12-02T11:47:17Z",
-    "Corners_Over_11_5": "2026-12-02T11:47:17Z",
-    "Corners_Over_9_5": "2026-12-02T11:47:17Z",
-    "Corners_Under_10_5": "2026-12-02T11:47:17Z",
-    "Corners_Under_11_5": "2026-12-02T11:47:17Z",
-    "Corners_Under_9_5": "2026-12-02T11:47:17Z",
-    "Match_result_Draw": "2026-12-02T11:47:17Z",
-    "Match_result_Fulham": "2026-12-02T11:47:17Z",
-    "Match_result_Tottenham_Hotspur": "2026-12-02T11:47:17Z",
-    "Team_goals_Fulham_over_0_5": "2026-12-02T11:47:17Z",
-    "Team_goals_Fulham_over_1_5": "2026-12-02T11:47:17Z",
-    "Team_goals_Tottenham_Hotspur_over_1_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Over_1_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Over_2_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Over_3_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Under_1_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Under_2_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Under_3_5": "2026-12-02T11:47:17Z"
+    "Corners_Over_10_5": "2026-12-02T12:47:34Z",
+    "Corners_Over_11_5": "2026-12-02T12:47:34Z",
+    "Corners_Over_9_5": "2026-12-02T12:47:34Z",
+    "Corners_Under_10_5": "2026-12-02T12:47:34Z",
+    "Corners_Under_11_5": "2026-12-02T12:47:34Z",
+    "Corners_Under_9_5": "2026-12-02T12:47:34Z",
+    "Match_result_Draw": "2026-12-02T12:47:34Z",
+    "Match_result_Fulham": "2026-12-02T12:47:34Z",
+    "Match_result_Tottenham_Hotspur": "2026-12-02T12:47:34Z",
+    "Team_goals_Fulham_over_0_5": "2026-12-02T12:47:34Z",
+    "Team_goals_Fulham_over_1_5": "2026-12-02T12:47:34Z",
+    "Team_goals_Tottenham_Hotspur_over_1_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Over_1_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Over_2_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Over_3_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Under_1_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Under_2_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Under_3_5": "2026-12-02T12:47:34Z"
    },
    "otherBooks": {
     "Match_result_Draw": [
@@ -4525,7 +4148,7 @@
     "F1": {
      "at": "2026-12-02T10:32:55Z",
      "note": null,
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-02T10:32:55Z",
      "source": "jarvis-data/data/xg/premier-league.json",
      "status": "verified",
@@ -4553,7 +4176,7 @@
     "F1b": {
      "at": "2026-12-02T10:32:55Z",
      "note": "venue split in F1 values",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-02T10:32:55Z",
      "source": "jarvis-data/data/xg/premier-league.json",
      "status": "verified",
@@ -4581,7 +4204,7 @@
     "F1c": {
      "at": "2026-12-02T10:32:55Z",
      "note": "last five (xG) / last six (goals) in F1 values",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-02T10:32:55Z",
      "source": "jarvis-data/data/xg/premier-league.json",
      "status": "verified",
@@ -4608,7 +4231,7 @@
     },
     "F2": {
      "at": "2026-12-02T10:32:28Z",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-02T10:32:28Z",
      "source": "jarvis-data/data/football/teams_E0.json",
      "status": "verified",
@@ -4638,7 +4261,7 @@
     },
     "F3": {
      "at": "2026-12-02T10:32:28Z",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-02T10:32:28Z",
      "source": "jarvis-data/data/football/teams_E0.json",
      "status": "verified",
@@ -4664,7 +4287,7 @@
     "F5": {
      "at": "2026-12-01T07:03:25Z",
      "note": "FotMob rates; line-ups and injuries NOT checked by the robot (squad check before posting)",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-01T07:03:25Z",
      "source": "jarvis-data/data/players_fm/premier-league.json",
      "status": "verified",
@@ -4726,543 +4349,13 @@
      }
     },
     "F6": {
-     "at": "2026-12-02T11:47:17Z",
+     "at": "2026-12-02T12:47:34Z",
      "source": "Pinnacle via pinnapi (jarvis-data)",
      "status": "verified"
     }
    },
    "sport": "Football",
    "start": "2026-12-03T20:00:00Z"
-  },
-  {
-   "auto": {
-    "goalModel": "stats",
-    "names": {
-     "away": {
-      "fd": "Ath Madrid",
-      "fm": "Atlético Madrid",
-      "xg": "Atlético Madrid"
-     },
-     "home": {
-      "fd": "Barcelona",
-      "fm": "Barcelona",
-      "xg": "FC Barcelona"
-     }
-    },
-    "xgStale": []
-   },
-   "bookOdds": {
-    "Match_result_Atletico_Madrid": {
-     "betmgm_se": 6.5,
-     "svenskaspel_se": 7.5
-    },
-    "Match_result_Barcelona": {
-     "betmgm_se": 1.36,
-     "svenskaspel_se": 1.41
-    },
-    "Match_result_Draw": {
-     "betmgm_se": 5.0,
-     "svenskaspel_se": 5.6
-    }
-   },
-   "bookOddsAt": "2026-12-02T11:47:18Z",
-   "drift": {
-    "Corners_Over_10_5": {
-     "first": 0.4004,
-     "move": 0.0,
-     "since": "2026-11-30T20:46:49Z"
-    },
-    "Corners_Over_8_5": {
-     "first": 0.61084,
-     "move": 0.00138,
-     "since": "2026-11-30T20:46:49Z"
-    },
-    "Corners_Over_9_5": {
-     "first": 0.50894,
-     "move": 0.0,
-     "since": "2026-11-30T20:46:49Z"
-    },
-    "Corners_Under_10_5": {
-     "first": 0.5996,
-     "move": 0.0,
-     "since": "2026-11-30T20:46:49Z"
-    },
-    "Corners_Under_8_5": {
-     "first": 0.38916,
-     "move": -0.00138,
-     "since": "2026-11-30T20:46:49Z"
-    },
-    "Corners_Under_9_5": {
-     "first": 0.49106,
-     "move": 0.0,
-     "since": "2026-11-30T20:46:49Z"
-    },
-    "Match_result_Atletico_Madrid": {
-     "first": 0.14444,
-     "move": -0.00602,
-     "since": "2026-11-30T20:46:49Z"
-    },
-    "Match_result_Barcelona": {
-     "first": 0.6878,
-     "move": 0.0035,
-     "since": "2026-11-30T20:46:49Z"
-    },
-    "Match_result_Draw": {
-     "first": 0.16776,
-     "move": 0.00253,
-     "since": "2026-11-30T20:46:49Z"
-    },
-    "Total_goals_Over_2_5": {
-     "first": 0.71233,
-     "move": -0.00729,
-     "since": "2026-12-02T10:46:45Z"
-    },
-    "Total_goals_Over_3_5": {
-     "first": 0.54986,
-     "move": -0.04986,
-     "since": "2026-11-30T20:46:49Z"
-    },
-    "Total_goals_Over_4_5": {
-     "first": 0.3587,
-     "move": -0.05041,
-     "since": "2026-11-30T20:46:49Z"
-    },
-    "Total_goals_Under_2_5": {
-     "first": 0.28767,
-     "move": 0.00729,
-     "since": "2026-12-02T10:46:45Z"
-    },
-    "Total_goals_Under_3_5": {
-     "first": 0.45014,
-     "move": 0.04986,
-     "since": "2026-11-30T20:46:49Z"
-    },
-    "Total_goals_Under_4_5": {
-     "first": 0.6413,
-     "move": 0.05041,
-     "since": "2026-11-30T20:46:49Z"
-    }
-   },
-   "event": "Barcelona – Atletico Madrid",
-   "flags": {
-    "defaulted": 0,
-    "lineup": "unknown",
-    "priceSources": 1,
-    "primarySource": true,
-    "refereeKnown": false,
-    "stale": 0
-   },
-   "id": "2026-12-02-barcelona-atletico-madrid",
-   "inputs": {
-    "away": {
-     "cards": 2.357,
-     "cards_n": 14,
-     "corners_against": 4.0,
-     "corners_for": 5.75,
-     "corners_n": 8,
-     "name": "Atletico Madrid",
-     "xga": 1.151,
-     "xgf": 1.833
-    },
-    "home": {
-     "cards": 1.571,
-     "cards_n": 14,
-     "corners_against": 3.0,
-     "corners_for": 9.571,
-     "corners_n": 7,
-     "name": "Barcelona",
-     "xga": 0.891,
-     "xgf": 2.88
-    },
-    "league": {
-     "corners_away_pg": 4.302,
-     "corners_home_pg": 5.489,
-     "matches": 139,
-     "yellow_matches": 139,
-     "yellow_pg": 4.54
-    },
-    "players": [
-     {
-      "exp_minutes": 83.9,
-      "minutes": 1175,
-      "name": "Lamine Yamal",
-      "opp_factor": 0.8,
-      "shots_p90": 5.974,
-      "sot_p90": 1.838,
-      "status": "probable",
-      "team": "home"
-     },
-     {
-      "exp_minutes": 81.1,
-      "minutes": 993,
-      "name": "Raphinha",
-      "opp_factor": 0.8,
-      "shots_p90": 4.169,
-      "sot_p90": 2.085,
-      "status": "probable",
-      "team": "home"
-     },
-     {
-      "exp_minutes": 75.0,
-      "minutes": 496,
-      "name": "Karim Adeyemi",
-      "opp_factor": 0.8,
-      "shots_p90": 3.629,
-      "sot_p90": 1.452,
-      "status": "probable",
-      "team": "home"
-     },
-     {
-      "exp_minutes": 82.4,
-      "minutes": 585,
-      "name": "Julián Álvarez",
-      "opp_factor": 0.8,
-      "shots_p90": 4.462,
-      "sot_p90": 1.846,
-      "status": "probable",
-      "team": "away"
-     },
-     {
-      "exp_minutes": 69.3,
-      "minutes": 873,
-      "name": "Kang-In Lee",
-      "opp_factor": 0.8,
-      "shots_p90": 3.299,
-      "sot_p90": 0.928,
-      "status": "probable",
-      "team": "away"
-     },
-     {
-      "exp_minutes": 73.8,
-      "minutes": 889,
-      "name": "Álex Baena",
-      "opp_factor": 0.8,
-      "shots_p90": 3.037,
-      "sot_p90": 1.316,
-      "status": "probable",
-      "team": "away"
-     }
-    ]
-   },
-   "league": "Spain - La Liga",
-   "marketOdds": {
-    "Corners_Over_10_5": 2.25,
-    "Corners_Over_8_5": 1.4695,
-    "Corners_Over_9_5": 1.8264,
-    "Corners_Under_10_5": 1.5025,
-    "Corners_Under_8_5": 2.32,
-    "Corners_Under_9_5": 1.8929,
-    "Match_result_Atletico_Madrid": 7,
-    "Match_result_Barcelona": 1.4016,
-    "Match_result_Draw": 5.69,
-    "Team_goals_Atletico_Madrid_over_0_5": 1.4525,
-    "Team_goals_Atletico_Madrid_over_1_5": 3.16,
-    "Team_goals_Barcelona_over_1_5": 1.2959,
-    "Total_goals_Over_2_5": 1.3597,
-    "Total_goals_Over_3_5": 1.9524,
-    "Total_goals_Over_4_5": 3.11,
-    "Total_goals_Under_2_5": 3.25,
-    "Total_goals_Under_3_5": 1.9524,
-    "Total_goals_Under_4_5": 1.3861
-   },
-   "marketSources": {
-    "Corners_Over_10_5": "Pinnacle via pinnapi (jarvis-data)",
-    "Corners_Over_8_5": "Pinnacle via pinnapi (jarvis-data)",
-    "Corners_Over_9_5": "Pinnacle via pinnapi (jarvis-data)",
-    "Corners_Under_10_5": "Pinnacle via pinnapi (jarvis-data)",
-    "Corners_Under_8_5": "Pinnacle via pinnapi (jarvis-data)",
-    "Corners_Under_9_5": "Pinnacle via pinnapi (jarvis-data)",
-    "Match_result_Atletico_Madrid": "Pinnacle via pinnapi (jarvis-data)",
-    "Match_result_Barcelona": "Pinnacle via pinnapi (jarvis-data)",
-    "Match_result_Draw": "Pinnacle via pinnapi (jarvis-data)",
-    "Team_goals_Atletico_Madrid_over_0_5": "Pinnacle via pinnapi (jarvis-data)",
-    "Team_goals_Atletico_Madrid_over_1_5": "Pinnacle via pinnapi (jarvis-data)",
-    "Team_goals_Barcelona_over_1_5": "Pinnacle via pinnapi (jarvis-data)",
-    "Total_goals_Over_2_5": "Pinnacle via pinnapi (jarvis-data)",
-    "Total_goals_Over_3_5": "Pinnacle via pinnapi (jarvis-data)",
-    "Total_goals_Over_4_5": "Pinnacle via pinnapi (jarvis-data)",
-    "Total_goals_Under_2_5": "Pinnacle via pinnapi (jarvis-data)",
-    "Total_goals_Under_3_5": "Pinnacle via pinnapi (jarvis-data)",
-    "Total_goals_Under_4_5": "Pinnacle via pinnapi (jarvis-data)"
-   },
-   "oddsAt": {
-    "Corners_Over_10_5": "2026-12-02T11:47:17Z",
-    "Corners_Over_8_5": "2026-12-02T11:47:17Z",
-    "Corners_Over_9_5": "2026-12-02T11:47:17Z",
-    "Corners_Under_10_5": "2026-12-02T11:47:17Z",
-    "Corners_Under_8_5": "2026-12-02T11:47:17Z",
-    "Corners_Under_9_5": "2026-12-02T11:47:17Z",
-    "Match_result_Atletico_Madrid": "2026-12-02T11:47:17Z",
-    "Match_result_Barcelona": "2026-12-02T11:47:17Z",
-    "Match_result_Draw": "2026-12-02T11:47:17Z",
-    "Team_goals_Atletico_Madrid_over_0_5": "2026-12-02T11:47:17Z",
-    "Team_goals_Atletico_Madrid_over_1_5": "2026-12-02T11:47:17Z",
-    "Team_goals_Barcelona_over_1_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Over_2_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Over_3_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Over_4_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Under_2_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Under_3_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Under_4_5": "2026-12-02T11:47:17Z"
-   },
-   "otherBooks": {
-    "Match_result_Atletico_Madrid": [
-     "atg_se",
-     7.5
-    ],
-    "Match_result_Barcelona": [
-     "betinia_se",
-     1.42
-    ],
-    "Match_result_Draw": [
-     "atg_se",
-     5.6
-    ]
-   },
-   "pinnacleEventId": 1640691704,
-   "priceSets": [
-    [
-     "Match_result_Barcelona",
-     "Match_result_Draw",
-     "Match_result_Atletico_Madrid"
-    ],
-    [
-     "Total_goals_Over_2_5",
-     "Total_goals_Under_2_5"
-    ],
-    [
-     "Total_goals_Over_3_5",
-     "Total_goals_Under_3_5"
-    ],
-    [
-     "Total_goals_Over_4_5",
-     "Total_goals_Under_4_5"
-    ],
-    [
-     "Corners_Over_10_5",
-     "Corners_Under_10_5"
-    ],
-    [
-     "Corners_Over_8_5",
-     "Corners_Under_8_5"
-    ],
-    [
-     "Corners_Over_9_5",
-     "Corners_Under_9_5"
-    ]
-   ],
-   "provenance": {
-    "F1": {
-     "at": "2026-12-02T10:33:00Z",
-     "note": null,
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
-     "repoFetchedAt": "2026-12-02T10:33:00Z",
-     "source": "jarvis-data/data/xg/la-liga.json",
-     "status": "verified",
-     "values": {
-      "away": {
-       "last5_xg_pg": 1.92,
-       "last5_xga_pg": 1.34,
-       "source": "jarvis-data/data/xg/la-liga.json",
-       "split": "away",
-       "team": "Atlético Madrid",
-       "xg_pg": 1.775,
-       "xga_pg": 1.025
-      },
-      "home": {
-       "last5_xg_pg": 2.38,
-       "last5_xga_pg": 0.92,
-       "source": "jarvis-data/data/xg/la-liga.json",
-       "split": "home",
-       "team": "FC Barcelona",
-       "xg_pg": 3.214,
-       "xga_pg": 0.871
-      }
-     }
-    },
-    "F1b": {
-     "at": "2026-12-02T10:33:00Z",
-     "note": "venue split in F1 values",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
-     "repoFetchedAt": "2026-12-02T10:33:00Z",
-     "source": "jarvis-data/data/xg/la-liga.json",
-     "status": "verified",
-     "values": {
-      "away": {
-       "last5_xg_pg": 1.92,
-       "last5_xga_pg": 1.34,
-       "source": "jarvis-data/data/xg/la-liga.json",
-       "split": "away",
-       "team": "Atlético Madrid",
-       "xg_pg": 1.775,
-       "xga_pg": 1.025
-      },
-      "home": {
-       "last5_xg_pg": 2.38,
-       "last5_xga_pg": 0.92,
-       "source": "jarvis-data/data/xg/la-liga.json",
-       "split": "home",
-       "team": "FC Barcelona",
-       "xg_pg": 3.214,
-       "xga_pg": 0.871
-      }
-     }
-    },
-    "F1c": {
-     "at": "2026-12-02T10:33:00Z",
-     "note": "last five (xG) / last six (goals) in F1 values",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
-     "repoFetchedAt": "2026-12-02T10:33:00Z",
-     "source": "jarvis-data/data/xg/la-liga.json",
-     "status": "verified",
-     "values": {
-      "away": {
-       "last5_xg_pg": 1.92,
-       "last5_xga_pg": 1.34,
-       "source": "jarvis-data/data/xg/la-liga.json",
-       "split": "away",
-       "team": "Atlético Madrid",
-       "xg_pg": 1.775,
-       "xga_pg": 1.025
-      },
-      "home": {
-       "last5_xg_pg": 2.38,
-       "last5_xga_pg": 0.92,
-       "source": "jarvis-data/data/xg/la-liga.json",
-       "split": "home",
-       "team": "FC Barcelona",
-       "xg_pg": 3.214,
-       "xga_pg": 0.871
-      }
-     }
-    },
-    "F2": {
-     "at": "2026-12-02T10:32:30Z",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
-     "repoFetchedAt": "2026-12-02T10:32:30Z",
-     "source": "jarvis-data/data/football/teams_SP1.json",
-     "status": "verified",
-     "values": {
-      "away": {
-       "corners_against_pg": 4.0,
-       "corners_for_pg": 5.75,
-       "source": "jarvis-data/data/football/teams_SP1.json",
-       "split": "away",
-       "team": "Ath Madrid"
-      },
-      "home": {
-       "corners_against_pg": 3.0,
-       "corners_for_pg": 9.571,
-       "source": "jarvis-data/data/football/teams_SP1.json",
-       "split": "home",
-       "team": "Barcelona"
-      },
-      "league": {
-       "corners_away_pg": 4.302,
-       "corners_home_pg": 5.489,
-       "matches": 139,
-       "yellow_matches": 139,
-       "yellow_pg": 4.54
-      }
-     }
-    },
-    "F3": {
-     "at": "2026-12-02T10:32:30Z",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
-     "repoFetchedAt": "2026-12-02T10:32:30Z",
-     "source": "jarvis-data/data/football/teams_SP1.json",
-     "status": "verified",
-     "values": {
-      "away": {
-       "source": "jarvis-data/data/football/teams_SP1.json",
-       "split": "all",
-       "team": "Ath Madrid",
-       "yellow_for_pg": 2.357
-      },
-      "home": {
-       "source": "jarvis-data/data/football/teams_SP1.json",
-       "split": "all",
-       "team": "Barcelona",
-       "yellow_for_pg": 1.571
-      }
-     }
-    },
-    "F4": {
-     "note": "referee not known to the robot",
-     "status": "not_published"
-    },
-    "F5": {
-     "at": "2026-12-01T07:03:27Z",
-     "note": "FotMob rates; line-ups and injuries NOT checked by the robot (squad check before posting)",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
-     "repoFetchedAt": "2026-12-01T07:03:27Z",
-     "source": "jarvis-data/data/players_fm/la-liga.json",
-     "status": "verified",
-     "values": {
-      "Julián Álvarez": {
-       "avg_start_minutes": 82.4,
-       "lastDate": "2026-11-28",
-       "minutes": 585,
-       "shots_p90": 4.462,
-       "sot_p90": 1.846,
-       "starts": 5,
-       "team": "Atlético Madrid"
-      },
-      "Kang-In Lee": {
-       "avg_start_minutes": 69.3,
-       "lastDate": "2026-11-28",
-       "minutes": 873,
-       "shots_p90": 3.299,
-       "sot_p90": 0.928,
-       "starts": 11,
-       "team": "Atlético Madrid"
-      },
-      "Karim Adeyemi": {
-       "avg_start_minutes": 75.0,
-       "lastDate": "2026-11-29",
-       "minutes": 496,
-       "shots_p90": 3.629,
-       "sot_p90": 1.452,
-       "starts": 5,
-       "team": "Barcelona"
-      },
-      "Lamine Yamal": {
-       "avg_start_minutes": 83.9,
-       "lastDate": "2026-11-29",
-       "minutes": 1175,
-       "shots_p90": 5.974,
-       "sot_p90": 1.838,
-       "starts": 14,
-       "team": "Barcelona"
-      },
-      "Raphinha": {
-       "avg_start_minutes": 81.1,
-       "lastDate": "2026-11-29",
-       "minutes": 993,
-       "shots_p90": 4.169,
-       "sot_p90": 2.085,
-       "starts": 12,
-       "team": "Barcelona"
-      },
-      "Álex Baena": {
-       "avg_start_minutes": 73.8,
-       "lastDate": "2026-11-28",
-       "minutes": 889,
-       "shots_p90": 3.037,
-       "sot_p90": 1.316,
-       "starts": 10,
-       "team": "Atlético Madrid"
-      }
-     }
-    },
-    "F6": {
-     "at": "2026-12-02T11:47:17Z",
-     "source": "Pinnacle via pinnapi (jarvis-data)",
-     "status": "verified"
-    }
-   },
-   "sport": "Football",
-   "start": "2026-12-02T20:30:00Z"
   },
   {
    "auto": {
@@ -5319,37 +4412,37 @@
     },
     "Match_result_Chelsea": {
      "first": 0.60069,
-     "move": -0.01548,
+     "move": -0.01283,
      "since": "2026-11-30T19:46:29Z"
     },
     "Match_result_Crystal_Palace": {
      "first": 0.18489,
-     "move": 0.00685,
+     "move": 0.00486,
      "since": "2026-11-30T19:46:29Z"
     },
     "Match_result_Draw": {
      "first": 0.21441,
-     "move": 0.00863,
+     "move": 0.00798,
      "since": "2026-11-30T19:46:29Z"
     },
     "Total_goals_Over_2_5": {
      "first": 0.62824,
-     "move": -0.01039,
+     "move": -0.01229,
      "since": "2026-11-30T19:46:29Z"
     },
     "Total_goals_Over_3_5": {
      "first": 0.41101,
-     "move": -0.0057,
+     "move": -0.00799,
      "since": "2026-11-30T19:46:29Z"
     },
     "Total_goals_Under_2_5": {
      "first": 0.37176,
-     "move": 0.01039,
+     "move": 0.01229,
      "since": "2026-11-30T19:46:29Z"
     },
     "Total_goals_Under_3_5": {
      "first": 0.58899,
-     "move": 0.0057,
+     "move": 0.00799,
      "since": "2026-11-30T19:46:29Z"
     }
    },
@@ -5460,16 +4553,16 @@
     "Corners_Over_9_5": 1.7634,
     "Corners_Under_10_5": 1.6667,
     "Corners_Under_9_5": 2.07,
-    "Match_result_Chelsea": 1.6579,
-    "Match_result_Crystal_Palace": 5.06,
-    "Match_result_Draw": 4.35,
+    "Match_result_Chelsea": 1.6494,
+    "Match_result_Crystal_Palace": 5.11,
+    "Match_result_Draw": 4.36,
     "Team_goals_Chelsea_over_1_5": 1.5405,
-    "Team_goals_Crystal_Palace_over_0_5": 1.4115,
-    "Team_goals_Crystal_Palace_over_1_5": 3.01,
-    "Total_goals_Over_2_5": 1.5525,
+    "Team_goals_Crystal_Palace_over_0_5": 1.4184,
+    "Team_goals_Crystal_Palace_over_1_5": 3.05,
+    "Total_goals_Over_2_5": 1.565,
     "Total_goals_Over_3_5": 2.39,
     "Total_goals_Under_2_5": 2.51,
-    "Total_goals_Under_3_5": 1.6289
+    "Total_goals_Under_3_5": 1.6135
    },
    "marketSources": {
     "Corners_Over_10_5": "Pinnacle via pinnapi (jarvis-data)",
@@ -5488,20 +4581,20 @@
     "Total_goals_Under_3_5": "Pinnacle via pinnapi (jarvis-data)"
    },
    "oddsAt": {
-    "Corners_Over_10_5": "2026-12-02T11:47:17Z",
-    "Corners_Over_9_5": "2026-12-02T11:47:17Z",
-    "Corners_Under_10_5": "2026-12-02T11:47:17Z",
-    "Corners_Under_9_5": "2026-12-02T11:47:17Z",
-    "Match_result_Chelsea": "2026-12-02T11:47:17Z",
-    "Match_result_Crystal_Palace": "2026-12-02T11:47:17Z",
-    "Match_result_Draw": "2026-12-02T11:47:17Z",
-    "Team_goals_Chelsea_over_1_5": "2026-12-02T11:47:17Z",
-    "Team_goals_Crystal_Palace_over_0_5": "2026-12-02T11:47:17Z",
-    "Team_goals_Crystal_Palace_over_1_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Over_2_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Over_3_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Under_2_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Under_3_5": "2026-12-02T11:47:17Z"
+    "Corners_Over_10_5": "2026-12-02T12:47:34Z",
+    "Corners_Over_9_5": "2026-12-02T12:47:34Z",
+    "Corners_Under_10_5": "2026-12-02T12:47:34Z",
+    "Corners_Under_9_5": "2026-12-02T12:47:34Z",
+    "Match_result_Chelsea": "2026-12-02T12:47:34Z",
+    "Match_result_Crystal_Palace": "2026-12-02T12:47:34Z",
+    "Match_result_Draw": "2026-12-02T12:47:34Z",
+    "Team_goals_Chelsea_over_1_5": "2026-12-02T12:47:34Z",
+    "Team_goals_Crystal_Palace_over_0_5": "2026-12-02T12:47:34Z",
+    "Team_goals_Crystal_Palace_over_1_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Over_2_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Over_3_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Under_2_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Under_3_5": "2026-12-02T12:47:34Z"
    },
    "otherBooks": {
     "Match_result_Chelsea": [
@@ -5545,7 +4638,7 @@
     "F1": {
      "at": "2026-12-02T10:32:55Z",
      "note": null,
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-02T10:32:55Z",
      "source": "jarvis-data/data/xg/premier-league.json",
      "status": "verified",
@@ -5573,7 +4666,7 @@
     "F1b": {
      "at": "2026-12-02T10:32:55Z",
      "note": "venue split in F1 values",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-02T10:32:55Z",
      "source": "jarvis-data/data/xg/premier-league.json",
      "status": "verified",
@@ -5601,7 +4694,7 @@
     "F1c": {
      "at": "2026-12-02T10:32:55Z",
      "note": "last five (xG) / last six (goals) in F1 values",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-02T10:32:55Z",
      "source": "jarvis-data/data/xg/premier-league.json",
      "status": "verified",
@@ -5628,7 +4721,7 @@
     },
     "F2": {
      "at": "2026-12-02T10:32:28Z",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-02T10:32:28Z",
      "source": "jarvis-data/data/football/teams_E0.json",
      "status": "verified",
@@ -5658,7 +4751,7 @@
     },
     "F3": {
      "at": "2026-12-02T10:32:28Z",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-02T10:32:28Z",
      "source": "jarvis-data/data/football/teams_E0.json",
      "status": "verified",
@@ -5684,7 +4777,7 @@
     "F5": {
      "at": "2026-12-01T07:03:25Z",
      "note": "FotMob rates; line-ups and injuries NOT checked by the robot (squad check before posting)",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-01T07:03:25Z",
      "source": "jarvis-data/data/players_fm/premier-league.json",
      "status": "verified",
@@ -5746,7 +4839,7 @@
      }
     },
     "F6": {
-     "at": "2026-12-02T11:47:17Z",
+     "at": "2026-12-02T12:47:34Z",
      "source": "Pinnacle via pinnapi (jarvis-data)",
      "status": "verified"
     }
@@ -5789,57 +4882,57 @@
    "drift": {
     "Corners_Over_10_5": {
      "first": 0.4556,
-     "move": 0.00239,
+     "move": -0.00158,
      "since": "2026-11-30T19:46:29Z"
     },
     "Corners_Over_9_5": {
      "first": 0.56961,
-     "move": 0.00222,
+     "move": -0.00197,
      "since": "2026-11-30T19:46:29Z"
     },
     "Corners_Under_10_5": {
      "first": 0.5444,
-     "move": -0.00239,
+     "move": 0.00158,
      "since": "2026-11-30T19:46:29Z"
     },
     "Corners_Under_9_5": {
      "first": 0.43039,
-     "move": -0.00222,
+     "move": 0.00197,
      "since": "2026-11-30T19:46:29Z"
     },
     "Match_result_Draw": {
      "first": 0.16431,
-     "move": 0.00336,
+     "move": 0.00308,
      "since": "2026-11-30T19:46:29Z"
     },
     "Match_result_Liverpool": {
      "first": 0.74041,
-     "move": -0.00145,
+     "move": -0.0009,
      "since": "2026-11-30T19:46:29Z"
     },
     "Match_result_Sunderland": {
      "first": 0.09528,
-     "move": -0.00191,
+     "move": -0.00218,
      "since": "2026-11-30T19:46:29Z"
     },
     "Total_goals_Over_2_5": {
      "first": 0.61114,
-     "move": -0.01645,
+     "move": -0.01544,
      "since": "2026-11-30T19:46:29Z"
     },
     "Total_goals_Over_3_5": {
      "first": 0.39382,
-     "move": -0.01814,
+     "move": -0.01767,
      "since": "2026-11-30T19:46:29Z"
     },
     "Total_goals_Under_2_5": {
      "first": 0.38886,
-     "move": 0.01645,
+     "move": 0.01544,
      "since": "2026-11-30T19:46:29Z"
     },
     "Total_goals_Under_3_5": {
      "first": 0.60618,
-     "move": 0.01814,
+     "move": 0.01767,
      "since": "2026-11-30T19:46:29Z"
     }
    },
@@ -5946,19 +5039,19 @@
    },
    "league": "England - Premier League",
    "marketOdds": {
-    "Corners_Over_10_5": 2.08,
-    "Corners_Over_9_5": 1.6623,
-    "Corners_Under_10_5": 1.7576,
-    "Corners_Under_9_5": 2.22,
-    "Match_result_Draw": 5.78,
-    "Match_result_Liverpool": 1.3115,
-    "Match_result_Sunderland": 10.38,
-    "Team_goals_Liverpool_over_1_5": 1.3731,
+    "Corners_Over_10_5": 2.1,
+    "Corners_Over_9_5": 1.6757,
+    "Corners_Under_10_5": 1.7463,
+    "Corners_Under_9_5": 2.2,
+    "Match_result_Draw": 5.79,
+    "Match_result_Liverpool": 1.3106,
+    "Match_result_Sunderland": 10.41,
+    "Team_goals_Liverpool_over_1_5": 1.3717,
     "Team_goals_Sunderland_over_0_5": 1.8929,
     "Total_goals_Over_2_5": 1.6289,
     "Total_goals_Over_3_5": 2.58,
-    "Total_goals_Under_2_5": 2.39,
-    "Total_goals_Under_3_5": 1.5525
+    "Total_goals_Under_2_5": 2.4,
+    "Total_goals_Under_3_5": 1.5556
    },
    "marketSources": {
     "Corners_Over_10_5": "Pinnacle via pinnapi (jarvis-data)",
@@ -5976,19 +5069,19 @@
     "Total_goals_Under_3_5": "Pinnacle via pinnapi (jarvis-data)"
    },
    "oddsAt": {
-    "Corners_Over_10_5": "2026-12-02T11:47:17Z",
-    "Corners_Over_9_5": "2026-12-02T11:47:17Z",
-    "Corners_Under_10_5": "2026-12-02T11:47:17Z",
-    "Corners_Under_9_5": "2026-12-02T11:47:17Z",
-    "Match_result_Draw": "2026-12-02T11:47:17Z",
-    "Match_result_Liverpool": "2026-12-02T11:47:17Z",
-    "Match_result_Sunderland": "2026-12-02T11:47:17Z",
-    "Team_goals_Liverpool_over_1_5": "2026-12-02T11:47:17Z",
-    "Team_goals_Sunderland_over_0_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Over_2_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Over_3_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Under_2_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Under_3_5": "2026-12-02T11:47:17Z"
+    "Corners_Over_10_5": "2026-12-02T12:47:34Z",
+    "Corners_Over_9_5": "2026-12-02T12:47:34Z",
+    "Corners_Under_10_5": "2026-12-02T12:47:34Z",
+    "Corners_Under_9_5": "2026-12-02T12:47:34Z",
+    "Match_result_Draw": "2026-12-02T12:47:34Z",
+    "Match_result_Liverpool": "2026-12-02T12:47:34Z",
+    "Match_result_Sunderland": "2026-12-02T12:47:34Z",
+    "Team_goals_Liverpool_over_1_5": "2026-12-02T12:47:34Z",
+    "Team_goals_Sunderland_over_0_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Over_2_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Over_3_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Under_2_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Under_3_5": "2026-12-02T12:47:34Z"
    },
    "otherBooks": {
     "Match_result_Draw": [
@@ -6032,7 +5125,7 @@
     "F1": {
      "at": "2026-12-02T10:32:55Z",
      "note": null,
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-02T10:32:55Z",
      "source": "jarvis-data/data/xg/premier-league.json",
      "status": "verified",
@@ -6060,7 +5153,7 @@
     "F1b": {
      "at": "2026-12-02T10:32:55Z",
      "note": "venue split in F1 values",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-02T10:32:55Z",
      "source": "jarvis-data/data/xg/premier-league.json",
      "status": "verified",
@@ -6088,7 +5181,7 @@
     "F1c": {
      "at": "2026-12-02T10:32:55Z",
      "note": "last five (xG) / last six (goals) in F1 values",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-02T10:32:55Z",
      "source": "jarvis-data/data/xg/premier-league.json",
      "status": "verified",
@@ -6115,7 +5208,7 @@
     },
     "F2": {
      "at": "2026-12-02T10:32:28Z",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-02T10:32:28Z",
      "source": "jarvis-data/data/football/teams_E0.json",
      "status": "verified",
@@ -6145,7 +5238,7 @@
     },
     "F3": {
      "at": "2026-12-02T10:32:28Z",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-02T10:32:28Z",
      "source": "jarvis-data/data/football/teams_E0.json",
      "status": "verified",
@@ -6171,7 +5264,7 @@
     "F5": {
      "at": "2026-12-01T07:03:25Z",
      "note": "FotMob rates; line-ups and injuries NOT checked by the robot (squad check before posting)",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-01T07:03:25Z",
      "source": "jarvis-data/data/players_fm/premier-league.json",
      "status": "verified",
@@ -6233,7 +5326,7 @@
      }
     },
     "F6": {
-     "at": "2026-12-02T11:47:17Z",
+     "at": "2026-12-02T12:47:34Z",
      "source": "Pinnacle via pinnapi (jarvis-data)",
      "status": "verified"
     }
@@ -6495,25 +5588,25 @@
     "Total_goals_Under_3_5": "Pinnacle via pinnapi (jarvis-data)"
    },
    "oddsAt": {
-    "Corners_Over_10_5": "2026-12-02T11:47:17Z",
-    "Corners_Over_8_5": "2026-12-02T11:47:17Z",
-    "Corners_Over_9_5": "2026-12-02T11:47:17Z",
-    "Corners_Under_10_5": "2026-12-02T11:47:17Z",
-    "Corners_Under_8_5": "2026-12-02T11:47:17Z",
-    "Corners_Under_9_5": "2026-12-02T11:47:17Z",
-    "Match_result_Draw": "2026-12-02T11:47:17Z",
-    "Match_result_Hull_City": "2026-12-02T11:47:17Z",
-    "Match_result_Nottingham_Forest": "2026-12-02T11:47:17Z",
-    "Team_goals_Hull_City_over_0_5": "2026-12-02T11:47:17Z",
-    "Team_goals_Hull_City_over_1_5": "2026-12-02T11:47:17Z",
-    "Team_goals_Nottingham_Forest_over_0_5": "2026-12-02T11:47:17Z",
-    "Team_goals_Nottingham_Forest_over_1_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Over_1_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Over_2_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Over_3_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Under_1_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Under_2_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Under_3_5": "2026-12-02T11:47:17Z"
+    "Corners_Over_10_5": "2026-12-02T12:47:34Z",
+    "Corners_Over_8_5": "2026-12-02T12:47:34Z",
+    "Corners_Over_9_5": "2026-12-02T12:47:34Z",
+    "Corners_Under_10_5": "2026-12-02T12:47:34Z",
+    "Corners_Under_8_5": "2026-12-02T12:47:34Z",
+    "Corners_Under_9_5": "2026-12-02T12:47:34Z",
+    "Match_result_Draw": "2026-12-02T12:47:34Z",
+    "Match_result_Hull_City": "2026-12-02T12:47:34Z",
+    "Match_result_Nottingham_Forest": "2026-12-02T12:47:34Z",
+    "Team_goals_Hull_City_over_0_5": "2026-12-02T12:47:34Z",
+    "Team_goals_Hull_City_over_1_5": "2026-12-02T12:47:34Z",
+    "Team_goals_Nottingham_Forest_over_0_5": "2026-12-02T12:47:34Z",
+    "Team_goals_Nottingham_Forest_over_1_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Over_1_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Over_2_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Over_3_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Under_1_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Under_2_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Under_3_5": "2026-12-02T12:47:34Z"
    },
    "otherBooks": {
     "Match_result_Draw": [
@@ -6565,7 +5658,7 @@
     "F1": {
      "at": "2026-12-02T10:32:55Z",
      "note": null,
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-02T10:32:55Z",
      "source": "jarvis-data/data/xg/premier-league.json",
      "status": "verified",
@@ -6593,7 +5686,7 @@
     "F1b": {
      "at": "2026-12-02T10:32:55Z",
      "note": "venue split in F1 values",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-02T10:32:55Z",
      "source": "jarvis-data/data/xg/premier-league.json",
      "status": "verified",
@@ -6621,7 +5714,7 @@
     "F1c": {
      "at": "2026-12-02T10:32:55Z",
      "note": "last five (xG) / last six (goals) in F1 values",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-02T10:32:55Z",
      "source": "jarvis-data/data/xg/premier-league.json",
      "status": "verified",
@@ -6648,7 +5741,7 @@
     },
     "F2": {
      "at": "2026-12-02T10:32:28Z",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-02T10:32:28Z",
      "source": "jarvis-data/data/football/teams_E0.json",
      "status": "verified",
@@ -6678,7 +5771,7 @@
     },
     "F3": {
      "at": "2026-12-02T10:32:28Z",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-02T10:32:28Z",
      "source": "jarvis-data/data/football/teams_E0.json",
      "status": "verified",
@@ -6704,7 +5797,7 @@
     "F5": {
      "at": "2026-12-01T07:03:25Z",
      "note": "FotMob rates; line-ups and injuries NOT checked by the robot (squad check before posting)",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-01T07:03:25Z",
      "source": "jarvis-data/data/players_fm/premier-league.json",
      "status": "verified",
@@ -6766,7 +5859,7 @@
      }
     },
     "F6": {
-     "at": "2026-12-02T11:47:17Z",
+     "at": "2026-12-02T12:47:34Z",
      "source": "Pinnacle via pinnapi (jarvis-data)",
      "status": "verified"
     }
@@ -6839,17 +5932,17 @@
     },
     "Match_result_Draw": {
      "first": 0.21982,
-     "move": 0.01286,
+     "move": 0.01214,
      "since": "2026-11-30T19:46:29Z"
     },
     "Match_result_Leeds_United": {
      "first": 0.19077,
-     "move": 0.00887,
+     "move": 0.00833,
      "since": "2026-11-30T19:46:29Z"
     },
     "Match_result_Manchester_City": {
      "first": 0.58941,
-     "move": -0.02173,
+     "move": -0.02047,
      "since": "2026-11-30T19:46:29Z"
     },
     "Total_goals_Over_2_5": {
@@ -6982,12 +6075,12 @@
     "Corners_Under_10_5": 1.6289,
     "Corners_Under_8_5": 2.66,
     "Corners_Under_9_5": 2.03,
-    "Match_result_Draw": 4.17,
-    "Match_result_Leeds_United": 4.86,
-    "Match_result_Manchester_City": 1.7092,
+    "Match_result_Draw": 4.18,
+    "Match_result_Leeds_United": 4.87,
+    "Match_result_Manchester_City": 1.7042,
     "Team_goals_Leeds_United_over_0_5": 1.4525,
-    "Team_goals_Leeds_United_over_1_5": 3.23,
-    "Team_goals_Manchester_City_over_1_5": 1.6536,
+    "Team_goals_Leeds_United_over_1_5": 3.24,
+    "Team_goals_Manchester_City_over_1_5": 1.6494,
     "Total_goals_Over_2_5": 1.6849,
     "Total_goals_Over_3_5": 2.7,
     "Total_goals_Under_2_5": 2.28,
@@ -7012,22 +6105,22 @@
     "Total_goals_Under_3_5": "Pinnacle via pinnapi (jarvis-data)"
    },
    "oddsAt": {
-    "Corners_Over_10_5": "2026-12-02T11:47:17Z",
-    "Corners_Over_8_5": "2026-12-02T11:47:17Z",
-    "Corners_Over_9_5": "2026-12-02T11:47:17Z",
-    "Corners_Under_10_5": "2026-12-02T11:47:17Z",
-    "Corners_Under_8_5": "2026-12-02T11:47:17Z",
-    "Corners_Under_9_5": "2026-12-02T11:47:17Z",
-    "Match_result_Draw": "2026-12-02T11:47:17Z",
-    "Match_result_Leeds_United": "2026-12-02T11:47:17Z",
-    "Match_result_Manchester_City": "2026-12-02T11:47:17Z",
-    "Team_goals_Leeds_United_over_0_5": "2026-12-02T11:47:17Z",
-    "Team_goals_Leeds_United_over_1_5": "2026-12-02T11:47:17Z",
-    "Team_goals_Manchester_City_over_1_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Over_2_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Over_3_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Under_2_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Under_3_5": "2026-12-02T11:47:17Z"
+    "Corners_Over_10_5": "2026-12-02T12:47:34Z",
+    "Corners_Over_8_5": "2026-12-02T12:47:34Z",
+    "Corners_Over_9_5": "2026-12-02T12:47:34Z",
+    "Corners_Under_10_5": "2026-12-02T12:47:34Z",
+    "Corners_Under_8_5": "2026-12-02T12:47:34Z",
+    "Corners_Under_9_5": "2026-12-02T12:47:34Z",
+    "Match_result_Draw": "2026-12-02T12:47:34Z",
+    "Match_result_Leeds_United": "2026-12-02T12:47:34Z",
+    "Match_result_Manchester_City": "2026-12-02T12:47:34Z",
+    "Team_goals_Leeds_United_over_0_5": "2026-12-02T12:47:34Z",
+    "Team_goals_Leeds_United_over_1_5": "2026-12-02T12:47:34Z",
+    "Team_goals_Manchester_City_over_1_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Over_2_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Over_3_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Under_2_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Under_3_5": "2026-12-02T12:47:34Z"
    },
    "otherBooks": {
     "Match_result_Draw": [
@@ -7075,7 +6168,7 @@
     "F1": {
      "at": "2026-12-02T10:32:55Z",
      "note": null,
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-02T10:32:55Z",
      "source": "jarvis-data/data/xg/premier-league.json",
      "status": "verified",
@@ -7103,7 +6196,7 @@
     "F1b": {
      "at": "2026-12-02T10:32:55Z",
      "note": "venue split in F1 values",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-02T10:32:55Z",
      "source": "jarvis-data/data/xg/premier-league.json",
      "status": "verified",
@@ -7131,7 +6224,7 @@
     "F1c": {
      "at": "2026-12-02T10:32:55Z",
      "note": "last five (xG) / last six (goals) in F1 values",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-02T10:32:55Z",
      "source": "jarvis-data/data/xg/premier-league.json",
      "status": "verified",
@@ -7158,7 +6251,7 @@
     },
     "F2": {
      "at": "2026-12-02T10:32:28Z",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-02T10:32:28Z",
      "source": "jarvis-data/data/football/teams_E0.json",
      "status": "verified",
@@ -7188,7 +6281,7 @@
     },
     "F3": {
      "at": "2026-12-02T10:32:28Z",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-02T10:32:28Z",
      "source": "jarvis-data/data/football/teams_E0.json",
      "status": "verified",
@@ -7214,7 +6307,7 @@
     "F5": {
      "at": "2026-12-01T07:03:25Z",
      "note": "FotMob rates; line-ups and injuries NOT checked by the robot (squad check before posting)",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-01T07:03:25Z",
      "source": "jarvis-data/data/players_fm/premier-league.json",
      "status": "verified",
@@ -7276,7 +6369,7 @@
      }
     },
     "F6": {
-     "at": "2026-12-02T11:47:17Z",
+     "at": "2026-12-02T12:47:34Z",
      "source": "Pinnacle via pinnapi (jarvis-data)",
      "status": "verified"
     }
@@ -7319,47 +6412,47 @@
    "drift": {
     "Corners_Over_10_5": {
      "first": 0.39526,
-     "move": 0.0,
+     "move": -5e-05,
      "since": "2026-11-30T20:46:49Z"
     },
     "Corners_Over_8_5": {
      "first": 0.61615,
-     "move": 0.0,
+     "move": 0.0001,
      "since": "2026-11-30T20:46:49Z"
     },
     "Corners_Over_9_5": {
      "first": 0.50108,
-     "move": 0.0,
+     "move": 3e-05,
      "since": "2026-11-30T20:46:49Z"
     },
     "Corners_Under_10_5": {
      "first": 0.60474,
-     "move": 0.0,
+     "move": 5e-05,
      "since": "2026-11-30T20:46:49Z"
     },
     "Corners_Under_8_5": {
      "first": 0.38385,
-     "move": 0.0,
+     "move": -0.0001,
      "since": "2026-11-30T20:46:49Z"
     },
     "Corners_Under_9_5": {
      "first": 0.49892,
-     "move": 0.0,
+     "move": -3e-05,
      "since": "2026-11-30T20:46:49Z"
     },
     "Match_result_Arsenal": {
      "first": 0.49875,
-     "move": -0.01191,
+     "move": -0.01125,
      "since": "2026-11-30T20:46:49Z"
     },
     "Match_result_Brentford": {
      "first": 0.24415,
-     "move": 0.00298,
+     "move": 0.00268,
      "since": "2026-11-30T20:46:49Z"
     },
     "Match_result_Draw": {
      "first": 0.2571,
-     "move": 0.00893,
+     "move": 0.00857,
      "since": "2026-11-30T20:46:49Z"
     },
     "Total_goals_Over_2_5": {
@@ -7486,16 +6579,16 @@
    },
    "league": "England - Premier League",
    "marketOdds": {
-    "Corners_Over_10_5": 2.38,
-    "Corners_Over_8_5": 1.5263,
-    "Corners_Over_9_5": 1.9091,
-    "Corners_Under_10_5": 1.5556,
-    "Corners_Under_8_5": 2.45,
-    "Corners_Under_9_5": 1.9174,
+    "Corners_Over_10_5": 2.39,
+    "Corners_Over_8_5": 1.5319,
+    "Corners_Over_9_5": 1.9174,
+    "Corners_Under_10_5": 1.5618,
+    "Corners_Under_8_5": 2.46,
+    "Corners_Under_9_5": 1.9259,
     "Match_result_Arsenal": 2,
-    "Match_result_Brentford": 3.94,
-    "Match_result_Draw": 3.66,
-    "Team_goals_Arsenal_over_1_5": 1.9615,
+    "Match_result_Brentford": 3.95,
+    "Match_result_Draw": 3.67,
+    "Team_goals_Arsenal_over_1_5": 1.9524,
     "Team_goals_Brentford_over_0_5": 1.4237,
     "Team_goals_Brentford_over_1_5": 3.09,
     "Total_goals_Over_2_5": 1.8547,
@@ -7522,22 +6615,22 @@
     "Total_goals_Under_3_5": "Pinnacle via pinnapi (jarvis-data)"
    },
    "oddsAt": {
-    "Corners_Over_10_5": "2026-12-02T11:47:17Z",
-    "Corners_Over_8_5": "2026-12-02T11:47:17Z",
-    "Corners_Over_9_5": "2026-12-02T11:47:17Z",
-    "Corners_Under_10_5": "2026-12-02T11:47:17Z",
-    "Corners_Under_8_5": "2026-12-02T11:47:17Z",
-    "Corners_Under_9_5": "2026-12-02T11:47:17Z",
-    "Match_result_Arsenal": "2026-12-02T11:47:17Z",
-    "Match_result_Brentford": "2026-12-02T11:47:17Z",
-    "Match_result_Draw": "2026-12-02T11:47:17Z",
-    "Team_goals_Arsenal_over_1_5": "2026-12-02T11:47:17Z",
-    "Team_goals_Brentford_over_0_5": "2026-12-02T11:47:17Z",
-    "Team_goals_Brentford_over_1_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Over_2_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Over_3_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Under_2_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Under_3_5": "2026-12-02T11:47:17Z"
+    "Corners_Over_10_5": "2026-12-02T12:47:34Z",
+    "Corners_Over_8_5": "2026-12-02T12:47:34Z",
+    "Corners_Over_9_5": "2026-12-02T12:47:34Z",
+    "Corners_Under_10_5": "2026-12-02T12:47:34Z",
+    "Corners_Under_8_5": "2026-12-02T12:47:34Z",
+    "Corners_Under_9_5": "2026-12-02T12:47:34Z",
+    "Match_result_Arsenal": "2026-12-02T12:47:34Z",
+    "Match_result_Brentford": "2026-12-02T12:47:34Z",
+    "Match_result_Draw": "2026-12-02T12:47:34Z",
+    "Team_goals_Arsenal_over_1_5": "2026-12-02T12:47:34Z",
+    "Team_goals_Brentford_over_0_5": "2026-12-02T12:47:34Z",
+    "Team_goals_Brentford_over_1_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Over_2_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Over_3_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Under_2_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Under_3_5": "2026-12-02T12:47:34Z"
    },
    "otherBooks": {
     "Match_result_Arsenal": [
@@ -7585,7 +6678,7 @@
     "F1": {
      "at": "2026-12-02T10:32:55Z",
      "note": null,
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-02T10:32:55Z",
      "source": "jarvis-data/data/xg/premier-league.json",
      "status": "verified",
@@ -7613,7 +6706,7 @@
     "F1b": {
      "at": "2026-12-02T10:32:55Z",
      "note": "venue split in F1 values",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-02T10:32:55Z",
      "source": "jarvis-data/data/xg/premier-league.json",
      "status": "verified",
@@ -7641,7 +6734,7 @@
     "F1c": {
      "at": "2026-12-02T10:32:55Z",
      "note": "last five (xG) / last six (goals) in F1 values",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-02T10:32:55Z",
      "source": "jarvis-data/data/xg/premier-league.json",
      "status": "verified",
@@ -7668,7 +6761,7 @@
     },
     "F2": {
      "at": "2026-12-02T10:32:28Z",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-02T10:32:28Z",
      "source": "jarvis-data/data/football/teams_E0.json",
      "status": "verified",
@@ -7698,7 +6791,7 @@
     },
     "F3": {
      "at": "2026-12-02T10:32:28Z",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-02T10:32:28Z",
      "source": "jarvis-data/data/football/teams_E0.json",
      "status": "verified",
@@ -7724,7 +6817,7 @@
     "F5": {
      "at": "2026-12-01T07:03:25Z",
      "note": "FotMob rates; line-ups and injuries NOT checked by the robot (squad check before posting)",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-01T07:03:25Z",
      "source": "jarvis-data/data/players_fm/premier-league.json",
      "status": "verified",
@@ -7786,7 +6879,7 @@
      }
     },
     "F6": {
-     "at": "2026-12-02T11:47:17Z",
+     "at": "2026-12-02T12:47:34Z",
      "source": "Pinnacle via pinnapi (jarvis-data)",
      "status": "verified"
     }
@@ -7834,7 +6927,7 @@
     },
     "Corners_Over_8_5": {
      "first": 0.64013,
-     "move": -0.01726,
+     "move": -0.0166,
      "since": "2026-11-30T20:46:49Z"
     },
     "Corners_Over_9_5": {
@@ -7849,7 +6942,7 @@
     },
     "Corners_Under_8_5": {
      "first": 0.35987,
-     "move": 0.01726,
+     "move": 0.0166,
      "since": "2026-11-30T20:46:49Z"
     },
     "Corners_Under_9_5": {
@@ -7859,17 +6952,17 @@
     },
     "Match_result_Bournemouth": {
      "first": 0.4294,
-     "move": 0.01205,
+     "move": 0.01391,
      "since": "2026-11-30T20:46:49Z"
     },
     "Match_result_Brighton": {
      "first": 0.30326,
-     "move": -0.01799,
+     "move": -0.01975,
      "since": "2026-11-30T20:46:49Z"
     },
     "Match_result_Draw": {
      "first": 0.26734,
-     "move": 0.00594,
+     "move": 0.00585,
      "since": "2026-11-30T20:46:49Z"
     },
     "Total_goals_Over_2_5": {
@@ -7996,18 +7089,18 @@
    },
    "league": "England - Premier League",
    "marketOdds": {
-    "Corners_Over_10_5": 2.34,
-    "Corners_Over_8_5": 1.5076,
-    "Corners_Over_9_5": 1.9174,
-    "Corners_Under_10_5": 1.5747,
-    "Corners_Under_8_5": 2.49,
-    "Corners_Under_9_5": 1.9174,
-    "Match_result_Bournemouth": 2.21,
-    "Match_result_Brighton": 3.42,
+    "Corners_Over_10_5": 2.35,
+    "Corners_Over_8_5": 1.5155,
+    "Corners_Over_9_5": 1.9259,
+    "Corners_Under_10_5": 1.5814,
+    "Corners_Under_8_5": 2.51,
+    "Corners_Under_9_5": 1.9259,
+    "Match_result_Bournemouth": 2.2,
+    "Match_result_Brighton": 3.44,
     "Match_result_Draw": 3.57,
-    "Team_goals_Bournemouth_over_1_5": 1.9804,
-    "Team_goals_Brighton_over_0_5": 1.3289,
-    "Team_goals_Brighton_over_1_5": 2.69,
+    "Team_goals_Bournemouth_over_1_5": 1.9709,
+    "Team_goals_Brighton_over_0_5": 1.3311,
+    "Team_goals_Brighton_over_1_5": 2.7,
     "Total_goals_Over_2_5": 1.7874,
     "Total_goals_Over_3_5": 2.89,
     "Total_goals_Under_2_5": 2.13,
@@ -8032,22 +7125,22 @@
     "Total_goals_Under_3_5": "Pinnacle via pinnapi (jarvis-data)"
    },
    "oddsAt": {
-    "Corners_Over_10_5": "2026-12-02T11:47:17Z",
-    "Corners_Over_8_5": "2026-12-02T11:47:17Z",
-    "Corners_Over_9_5": "2026-12-02T11:47:17Z",
-    "Corners_Under_10_5": "2026-12-02T11:47:17Z",
-    "Corners_Under_8_5": "2026-12-02T11:47:17Z",
-    "Corners_Under_9_5": "2026-12-02T11:47:17Z",
-    "Match_result_Bournemouth": "2026-12-02T11:47:17Z",
-    "Match_result_Brighton": "2026-12-02T11:47:17Z",
-    "Match_result_Draw": "2026-12-02T11:47:17Z",
-    "Team_goals_Bournemouth_over_1_5": "2026-12-02T11:47:17Z",
-    "Team_goals_Brighton_over_0_5": "2026-12-02T11:47:17Z",
-    "Team_goals_Brighton_over_1_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Over_2_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Over_3_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Under_2_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Under_3_5": "2026-12-02T11:47:17Z"
+    "Corners_Over_10_5": "2026-12-02T12:47:34Z",
+    "Corners_Over_8_5": "2026-12-02T12:47:34Z",
+    "Corners_Over_9_5": "2026-12-02T12:47:34Z",
+    "Corners_Under_10_5": "2026-12-02T12:47:34Z",
+    "Corners_Under_8_5": "2026-12-02T12:47:34Z",
+    "Corners_Under_9_5": "2026-12-02T12:47:34Z",
+    "Match_result_Bournemouth": "2026-12-02T12:47:34Z",
+    "Match_result_Brighton": "2026-12-02T12:47:34Z",
+    "Match_result_Draw": "2026-12-02T12:47:34Z",
+    "Team_goals_Bournemouth_over_1_5": "2026-12-02T12:47:34Z",
+    "Team_goals_Brighton_over_0_5": "2026-12-02T12:47:34Z",
+    "Team_goals_Brighton_over_1_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Over_2_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Over_3_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Under_2_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Under_3_5": "2026-12-02T12:47:34Z"
    },
    "otherBooks": {
     "Match_result_Bournemouth": [
@@ -8095,7 +7188,7 @@
     "F1": {
      "at": "2026-12-02T10:32:55Z",
      "note": null,
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-02T10:32:55Z",
      "source": "jarvis-data/data/xg/premier-league.json",
      "status": "verified",
@@ -8123,7 +7216,7 @@
     "F1b": {
      "at": "2026-12-02T10:32:55Z",
      "note": "venue split in F1 values",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-02T10:32:55Z",
      "source": "jarvis-data/data/xg/premier-league.json",
      "status": "verified",
@@ -8151,7 +7244,7 @@
     "F1c": {
      "at": "2026-12-02T10:32:55Z",
      "note": "last five (xG) / last six (goals) in F1 values",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-02T10:32:55Z",
      "source": "jarvis-data/data/xg/premier-league.json",
      "status": "verified",
@@ -8178,7 +7271,7 @@
     },
     "F2": {
      "at": "2026-12-02T10:32:28Z",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-02T10:32:28Z",
      "source": "jarvis-data/data/football/teams_E0.json",
      "status": "verified",
@@ -8208,7 +7301,7 @@
     },
     "F3": {
      "at": "2026-12-02T10:32:28Z",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-02T10:32:28Z",
      "source": "jarvis-data/data/football/teams_E0.json",
      "status": "verified",
@@ -8234,7 +7327,7 @@
     "F5": {
      "at": "2026-12-01T07:03:25Z",
      "note": "FotMob rates; line-ups and injuries NOT checked by the robot (squad check before posting)",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-01T07:03:25Z",
      "source": "jarvis-data/data/players_fm/premier-league.json",
      "status": "verified",
@@ -8296,7 +7389,7 @@
      }
     },
     "F6": {
-     "at": "2026-12-02T11:47:17Z",
+     "at": "2026-12-02T12:47:34Z",
      "source": "Pinnacle via pinnapi (jarvis-data)",
      "status": "verified"
     }
@@ -8339,22 +7432,22 @@
    "drift": {
     "Corners_Over_10_5": {
      "first": 0.45364,
-     "move": 0.0,
+     "move": 0.00038,
      "since": "2026-11-30T20:46:49Z"
     },
     "Corners_Over_9_5": {
      "first": 0.56359,
-     "move": 0.00068,
+     "move": 0.00046,
      "since": "2026-11-30T20:46:49Z"
     },
     "Corners_Under_10_5": {
      "first": 0.54636,
-     "move": 0.0,
+     "move": -0.00038,
      "since": "2026-11-30T20:46:49Z"
     },
     "Corners_Under_9_5": {
      "first": 0.43641,
-     "move": -0.00068,
+     "move": -0.00046,
      "since": "2026-11-30T20:46:49Z"
     },
     "Match_result_Aston_Villa": {
@@ -8496,10 +7589,10 @@
    },
    "league": "England - Premier League",
    "marketOdds": {
-    "Corners_Over_10_5": 2.09,
-    "Corners_Over_9_5": 1.6757,
-    "Corners_Under_10_5": 1.7353,
-    "Corners_Under_9_5": 2.17,
+    "Corners_Over_10_5": 2.1,
+    "Corners_Over_9_5": 1.6849,
+    "Corners_Under_10_5": 1.7463,
+    "Corners_Under_9_5": 2.18,
     "Match_result_Aston_Villa": 1.9804,
     "Match_result_Draw": 3.71,
     "Match_result_Everton": 3.98,
@@ -8528,20 +7621,20 @@
     "Total_goals_Under_3_5": "Pinnacle via pinnapi (jarvis-data)"
    },
    "oddsAt": {
-    "Corners_Over_10_5": "2026-12-02T11:47:17Z",
-    "Corners_Over_9_5": "2026-12-02T11:47:17Z",
-    "Corners_Under_10_5": "2026-12-02T11:47:17Z",
-    "Corners_Under_9_5": "2026-12-02T11:47:17Z",
-    "Match_result_Aston_Villa": "2026-12-02T11:47:17Z",
-    "Match_result_Draw": "2026-12-02T11:47:17Z",
-    "Match_result_Everton": "2026-12-02T11:47:17Z",
-    "Team_goals_Aston_Villa_over_1_5": "2026-12-02T11:47:17Z",
-    "Team_goals_Everton_over_0_5": "2026-12-02T11:47:17Z",
-    "Team_goals_Everton_over_1_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Over_2_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Over_3_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Under_2_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Under_3_5": "2026-12-02T11:47:17Z"
+    "Corners_Over_10_5": "2026-12-02T12:47:34Z",
+    "Corners_Over_9_5": "2026-12-02T12:47:34Z",
+    "Corners_Under_10_5": "2026-12-02T12:47:34Z",
+    "Corners_Under_9_5": "2026-12-02T12:47:34Z",
+    "Match_result_Aston_Villa": "2026-12-02T12:47:34Z",
+    "Match_result_Draw": "2026-12-02T12:47:34Z",
+    "Match_result_Everton": "2026-12-02T12:47:34Z",
+    "Team_goals_Aston_Villa_over_1_5": "2026-12-02T12:47:34Z",
+    "Team_goals_Everton_over_0_5": "2026-12-02T12:47:34Z",
+    "Team_goals_Everton_over_1_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Over_2_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Over_3_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Under_2_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Under_3_5": "2026-12-02T12:47:34Z"
    },
    "otherBooks": {
     "Match_result_Aston_Villa": [
@@ -8585,7 +7678,7 @@
     "F1": {
      "at": "2026-12-02T10:32:55Z",
      "note": null,
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-02T10:32:55Z",
      "source": "jarvis-data/data/xg/premier-league.json",
      "status": "verified",
@@ -8613,7 +7706,7 @@
     "F1b": {
      "at": "2026-12-02T10:32:55Z",
      "note": "venue split in F1 values",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-02T10:32:55Z",
      "source": "jarvis-data/data/xg/premier-league.json",
      "status": "verified",
@@ -8641,7 +7734,7 @@
     "F1c": {
      "at": "2026-12-02T10:32:55Z",
      "note": "last five (xG) / last six (goals) in F1 values",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-02T10:32:55Z",
      "source": "jarvis-data/data/xg/premier-league.json",
      "status": "verified",
@@ -8668,7 +7761,7 @@
     },
     "F2": {
      "at": "2026-12-02T10:32:28Z",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-02T10:32:28Z",
      "source": "jarvis-data/data/football/teams_E0.json",
      "status": "verified",
@@ -8698,7 +7791,7 @@
     },
     "F3": {
      "at": "2026-12-02T10:32:28Z",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-02T10:32:28Z",
      "source": "jarvis-data/data/football/teams_E0.json",
      "status": "verified",
@@ -8724,7 +7817,7 @@
     "F5": {
      "at": "2026-12-01T07:03:25Z",
      "note": "FotMob rates; line-ups and injuries NOT checked by the robot (squad check before posting)",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-01T07:03:25Z",
      "source": "jarvis-data/data/players_fm/premier-league.json",
      "status": "verified",
@@ -8786,7 +7879,7 @@
      }
     },
     "F6": {
-     "at": "2026-12-02T11:47:17Z",
+     "at": "2026-12-02T12:47:34Z",
      "source": "Pinnacle via pinnapi (jarvis-data)",
      "status": "verified"
     }
@@ -8829,67 +7922,57 @@
    "drift": {
     "Corners_Over_10_5": {
      "first": 0.47515,
-     "move": 0.0,
-     "since": "2026-11-30T20:46:49Z"
-    },
-    "Corners_Over_11_5": {
-     "first": 0.37445,
-     "move": 0.0,
+     "move": -0.01022,
      "since": "2026-11-30T20:46:49Z"
     },
     "Corners_Over_9_5": {
      "first": 0.58508,
-     "move": 0.0,
+     "move": -0.01151,
      "since": "2026-11-30T20:46:49Z"
     },
     "Corners_Under_10_5": {
      "first": 0.52485,
-     "move": 0.0,
-     "since": "2026-11-30T20:46:49Z"
-    },
-    "Corners_Under_11_5": {
-     "first": 0.62555,
-     "move": 0.0,
+     "move": 0.01022,
      "since": "2026-11-30T20:46:49Z"
     },
     "Corners_Under_9_5": {
      "first": 0.41492,
-     "move": 0.0,
+     "move": 0.01151,
      "since": "2026-11-30T20:46:49Z"
     },
     "Match_result_Draw": {
      "first": 0.24792,
-     "move": 0.01222,
+     "move": 0.0091,
      "since": "2026-11-30T20:46:49Z"
     },
     "Match_result_Manchester_United": {
      "first": 0.33426,
-     "move": 0.01539,
+     "move": 0.00844,
      "since": "2026-11-30T20:46:49Z"
     },
     "Match_result_Newcastle_United": {
      "first": 0.41782,
-     "move": -0.02761,
+     "move": -0.01754,
      "since": "2026-11-30T20:46:49Z"
     },
     "Total_goals_Over_2_5": {
      "first": 0.64217,
-     "move": -0.03199,
+     "move": -0.03053,
      "since": "2026-11-30T20:46:49Z"
     },
     "Total_goals_Over_3_5": {
      "first": 0.43796,
-     "move": -0.03494,
+     "move": -0.03336,
      "since": "2026-11-30T20:46:49Z"
     },
     "Total_goals_Under_2_5": {
      "first": 0.35783,
-     "move": 0.03199,
+     "move": 0.03053,
      "since": "2026-11-30T20:46:49Z"
     },
     "Total_goals_Under_3_5": {
      "first": 0.56204,
-     "move": 0.03494,
+     "move": 0.03336,
      "since": "2026-11-30T20:46:49Z"
     }
    },
@@ -8996,29 +8079,25 @@
    },
    "league": "England - Premier League",
    "marketOdds": {
-    "Corners_Over_10_5": 2.01,
-    "Corners_Over_11_5": 2.51,
-    "Corners_Over_9_5": 1.6098,
-    "Corners_Under_10_5": 1.8197,
-    "Corners_Under_11_5": 1.5025,
-    "Corners_Under_9_5": 2.27,
-    "Match_result_Draw": 3.75,
-    "Match_result_Manchester_United": 2.79,
-    "Match_result_Newcastle_United": 2.5,
-    "Team_goals_Manchester_United_over_0_5": 1.2193,
-    "Team_goals_Manchester_United_over_1_5": 2.11,
-    "Team_goals_Newcastle_United_over_1_5": 1.9804,
-    "Total_goals_Over_2_5": 1.578,
-    "Total_goals_Over_3_5": 2.39,
-    "Total_goals_Under_2_5": 2.47,
-    "Total_goals_Under_3_5": 1.6135
+    "Corners_Over_10_5": 2.05,
+    "Corners_Over_9_5": 1.6579,
+    "Corners_Under_10_5": 1.7813,
+    "Corners_Under_9_5": 2.23,
+    "Match_result_Draw": 3.8,
+    "Match_result_Manchester_United": 2.85,
+    "Match_result_Newcastle_United": 2.44,
+    "Team_goals_Manchester_United_over_0_5": 1.2257,
+    "Team_goals_Manchester_United_over_1_5": 2.14,
+    "Team_goals_Newcastle_United_over_1_5": 1.9524,
+    "Total_goals_Over_2_5": 1.5747,
+    "Total_goals_Over_3_5": 2.38,
+    "Total_goals_Under_2_5": 2.48,
+    "Total_goals_Under_3_5": 1.6173
    },
    "marketSources": {
     "Corners_Over_10_5": "Pinnacle via pinnapi (jarvis-data)",
-    "Corners_Over_11_5": "Pinnacle via pinnapi (jarvis-data)",
     "Corners_Over_9_5": "Pinnacle via pinnapi (jarvis-data)",
     "Corners_Under_10_5": "Pinnacle via pinnapi (jarvis-data)",
-    "Corners_Under_11_5": "Pinnacle via pinnapi (jarvis-data)",
     "Corners_Under_9_5": "Pinnacle via pinnapi (jarvis-data)",
     "Match_result_Draw": "Pinnacle via pinnapi (jarvis-data)",
     "Match_result_Manchester_United": "Pinnacle via pinnapi (jarvis-data)",
@@ -9032,22 +8111,20 @@
     "Total_goals_Under_3_5": "Pinnacle via pinnapi (jarvis-data)"
    },
    "oddsAt": {
-    "Corners_Over_10_5": "2026-12-02T11:47:17Z",
-    "Corners_Over_11_5": "2026-12-02T11:47:17Z",
-    "Corners_Over_9_5": "2026-12-02T11:47:17Z",
-    "Corners_Under_10_5": "2026-12-02T11:47:17Z",
-    "Corners_Under_11_5": "2026-12-02T11:47:17Z",
-    "Corners_Under_9_5": "2026-12-02T11:47:17Z",
-    "Match_result_Draw": "2026-12-02T11:47:17Z",
-    "Match_result_Manchester_United": "2026-12-02T11:47:17Z",
-    "Match_result_Newcastle_United": "2026-12-02T11:47:17Z",
-    "Team_goals_Manchester_United_over_0_5": "2026-12-02T11:47:17Z",
-    "Team_goals_Manchester_United_over_1_5": "2026-12-02T11:47:17Z",
-    "Team_goals_Newcastle_United_over_1_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Over_2_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Over_3_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Under_2_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Under_3_5": "2026-12-02T11:47:17Z"
+    "Corners_Over_10_5": "2026-12-02T12:47:34Z",
+    "Corners_Over_9_5": "2026-12-02T12:47:34Z",
+    "Corners_Under_10_5": "2026-12-02T12:47:34Z",
+    "Corners_Under_9_5": "2026-12-02T12:47:34Z",
+    "Match_result_Draw": "2026-12-02T12:47:34Z",
+    "Match_result_Manchester_United": "2026-12-02T12:47:34Z",
+    "Match_result_Newcastle_United": "2026-12-02T12:47:34Z",
+    "Team_goals_Manchester_United_over_0_5": "2026-12-02T12:47:34Z",
+    "Team_goals_Manchester_United_over_1_5": "2026-12-02T12:47:34Z",
+    "Team_goals_Newcastle_United_over_1_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Over_2_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Over_3_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Under_2_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Under_3_5": "2026-12-02T12:47:34Z"
    },
    "otherBooks": {
     "Match_result_Draw": [
@@ -9083,10 +8160,6 @@
      "Corners_Under_10_5"
     ],
     [
-     "Corners_Over_11_5",
-     "Corners_Under_11_5"
-    ],
-    [
      "Corners_Over_9_5",
      "Corners_Under_9_5"
     ]
@@ -9095,7 +8168,7 @@
     "F1": {
      "at": "2026-12-02T10:32:55Z",
      "note": null,
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-02T10:32:55Z",
      "source": "jarvis-data/data/xg/premier-league.json",
      "status": "verified",
@@ -9123,7 +8196,7 @@
     "F1b": {
      "at": "2026-12-02T10:32:55Z",
      "note": "venue split in F1 values",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-02T10:32:55Z",
      "source": "jarvis-data/data/xg/premier-league.json",
      "status": "verified",
@@ -9151,7 +8224,7 @@
     "F1c": {
      "at": "2026-12-02T10:32:55Z",
      "note": "last five (xG) / last six (goals) in F1 values",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-02T10:32:55Z",
      "source": "jarvis-data/data/xg/premier-league.json",
      "status": "verified",
@@ -9178,7 +8251,7 @@
     },
     "F2": {
      "at": "2026-12-02T10:32:28Z",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-02T10:32:28Z",
      "source": "jarvis-data/data/football/teams_E0.json",
      "status": "verified",
@@ -9208,7 +8281,7 @@
     },
     "F3": {
      "at": "2026-12-02T10:32:28Z",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-02T10:32:28Z",
      "source": "jarvis-data/data/football/teams_E0.json",
      "status": "verified",
@@ -9234,7 +8307,7 @@
     "F5": {
      "at": "2026-12-01T07:03:25Z",
      "note": "FotMob rates; line-ups and injuries NOT checked by the robot (squad check before posting)",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-01T07:03:25Z",
      "source": "jarvis-data/data/players_fm/premier-league.json",
      "status": "verified",
@@ -9296,7 +8369,7 @@
      }
     },
     "F6": {
-     "at": "2026-12-02T11:47:17Z",
+     "at": "2026-12-02T12:47:34Z",
      "source": "Pinnacle via pinnapi (jarvis-data)",
      "status": "verified"
     }
@@ -9369,37 +8442,37 @@
     },
     "Match_result_Draw": {
      "first": 0.18481,
-     "move": -0.01055,
+     "move": -0.01063,
      "since": "2026-11-30T18:47:57Z"
     },
     "Match_result_Real_Madrid": {
      "first": 0.65274,
-     "move": 0.02255,
+     "move": 0.02223,
      "since": "2026-11-30T18:47:57Z"
     },
     "Match_result_Real_Sociedad": {
      "first": 0.16245,
-     "move": -0.012,
+     "move": -0.0116,
      "since": "2026-11-30T18:47:57Z"
     },
     "Total_goals_Over_3_5": {
      "first": 0.52976,
-     "move": 0.00957,
+     "move": 0.01365,
      "since": "2026-11-30T18:47:57Z"
     },
     "Total_goals_Over_4_5": {
      "first": 0.34206,
-     "move": 0.00654,
+     "move": 0.01009,
      "since": "2026-11-30T18:47:57Z"
     },
     "Total_goals_Under_3_5": {
      "first": 0.47024,
-     "move": -0.00957,
+     "move": -0.01365,
      "since": "2026-11-30T18:47:57Z"
     },
     "Total_goals_Under_4_5": {
      "first": 0.65794,
-     "move": -0.00654,
+     "move": -0.01009,
      "since": "2026-11-30T18:47:57Z"
     }
    },
@@ -9514,14 +8587,14 @@
     "Corners_Under_9_5": 2.4,
     "Match_result_Draw": 5.56,
     "Match_result_Real_Madrid": 1.4348,
-    "Match_result_Real_Sociedad": 6.44,
-    "Team_goals_Real_Madrid_over_1_5": 1.2717,
-    "Team_goals_Real_Sociedad_over_0_5": 1.3356,
-    "Team_goals_Real_Sociedad_over_1_5": 2.69,
-    "Total_goals_Over_3_5": 1.7937,
-    "Total_goals_Over_4_5": 2.75,
-    "Total_goals_Under_3_5": 2.1,
-    "Total_goals_Under_4_5": 1.4717
+    "Match_result_Real_Sociedad": 6.42,
+    "Team_goals_Real_Madrid_over_1_5": 1.2688,
+    "Team_goals_Real_Sociedad_over_0_5": 1.3311,
+    "Team_goals_Real_Sociedad_over_1_5": 2.66,
+    "Total_goals_Over_3_5": 1.7813,
+    "Total_goals_Over_4_5": 2.72,
+    "Total_goals_Under_3_5": 2.12,
+    "Total_goals_Under_4_5": 1.4785
    },
    "marketSources": {
     "Corners_Over_10_5": "Pinnacle via pinnapi (jarvis-data)",
@@ -9542,22 +8615,22 @@
     "Total_goals_Under_4_5": "Pinnacle via pinnapi (jarvis-data)"
    },
    "oddsAt": {
-    "Corners_Over_10_5": "2026-12-02T11:47:17Z",
-    "Corners_Over_11_5": "2026-12-02T11:47:17Z",
-    "Corners_Over_9_5": "2026-12-02T11:47:17Z",
-    "Corners_Under_10_5": "2026-12-02T11:47:17Z",
-    "Corners_Under_11_5": "2026-12-02T11:47:17Z",
-    "Corners_Under_9_5": "2026-12-02T11:47:17Z",
-    "Match_result_Draw": "2026-12-02T11:47:17Z",
-    "Match_result_Real_Madrid": "2026-12-02T11:47:17Z",
-    "Match_result_Real_Sociedad": "2026-12-02T11:47:17Z",
-    "Team_goals_Real_Madrid_over_1_5": "2026-12-02T11:47:17Z",
-    "Team_goals_Real_Sociedad_over_0_5": "2026-12-02T11:47:17Z",
-    "Team_goals_Real_Sociedad_over_1_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Over_3_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Over_4_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Under_3_5": "2026-12-02T11:47:17Z",
-    "Total_goals_Under_4_5": "2026-12-02T11:47:17Z"
+    "Corners_Over_10_5": "2026-12-02T12:47:34Z",
+    "Corners_Over_11_5": "2026-12-02T12:47:34Z",
+    "Corners_Over_9_5": "2026-12-02T12:47:34Z",
+    "Corners_Under_10_5": "2026-12-02T12:47:34Z",
+    "Corners_Under_11_5": "2026-12-02T12:47:34Z",
+    "Corners_Under_9_5": "2026-12-02T12:47:34Z",
+    "Match_result_Draw": "2026-12-02T12:47:34Z",
+    "Match_result_Real_Madrid": "2026-12-02T12:47:34Z",
+    "Match_result_Real_Sociedad": "2026-12-02T12:47:34Z",
+    "Team_goals_Real_Madrid_over_1_5": "2026-12-02T12:47:34Z",
+    "Team_goals_Real_Sociedad_over_0_5": "2026-12-02T12:47:34Z",
+    "Team_goals_Real_Sociedad_over_1_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Over_3_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Over_4_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Under_3_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Under_4_5": "2026-12-02T12:47:34Z"
    },
    "otherBooks": {
     "Match_result_Draw": [
@@ -9605,7 +8678,7 @@
     "F1": {
      "at": "2026-12-02T10:33:00Z",
      "note": null,
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-02T10:33:00Z",
      "source": "jarvis-data/data/xg/la-liga.json",
      "status": "verified",
@@ -9633,7 +8706,7 @@
     "F1b": {
      "at": "2026-12-02T10:33:00Z",
      "note": "venue split in F1 values",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-02T10:33:00Z",
      "source": "jarvis-data/data/xg/la-liga.json",
      "status": "verified",
@@ -9661,7 +8734,7 @@
     "F1c": {
      "at": "2026-12-02T10:33:00Z",
      "note": "last five (xG) / last six (goals) in F1 values",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-02T10:33:00Z",
      "source": "jarvis-data/data/xg/la-liga.json",
      "status": "verified",
@@ -9688,7 +8761,7 @@
     },
     "F2": {
      "at": "2026-12-02T10:32:30Z",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-02T10:32:30Z",
      "source": "jarvis-data/data/football/teams_SP1.json",
      "status": "verified",
@@ -9718,7 +8791,7 @@
     },
     "F3": {
      "at": "2026-12-02T10:32:30Z",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-02T10:32:30Z",
      "source": "jarvis-data/data/football/teams_SP1.json",
      "status": "verified",
@@ -9744,7 +8817,7 @@
     "F5": {
      "at": "2026-12-01T07:03:27Z",
      "note": "FotMob rates; line-ups and injuries NOT checked by the robot (squad check before posting)",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-01T07:03:27Z",
      "source": "jarvis-data/data/players_fm/la-liga.json",
      "status": "verified",
@@ -9806,13 +8879,1073 @@
      }
     },
     "F6": {
-     "at": "2026-12-02T11:47:17Z",
+     "at": "2026-12-02T12:47:34Z",
      "source": "Pinnacle via pinnapi (jarvis-data)",
      "status": "verified"
     }
    },
    "sport": "Football",
    "start": "2026-12-02T18:00:00Z"
+  },
+  {
+   "auto": {
+    "goalModel": "stats",
+    "names": {
+     "away": {
+      "fd": "Ath Madrid",
+      "fm": "Atlético Madrid",
+      "xg": "Atlético Madrid"
+     },
+     "home": {
+      "fd": "Barcelona",
+      "fm": "Barcelona",
+      "xg": "FC Barcelona"
+     }
+    },
+    "xgStale": []
+   },
+   "bookOdds": {
+    "Match_result_Atletico_Madrid": {
+     "betmgm_se": 6.5,
+     "svenskaspel_se": 7.5
+    },
+    "Match_result_Barcelona": {
+     "betmgm_se": 1.36,
+     "svenskaspel_se": 1.41
+    },
+    "Match_result_Draw": {
+     "betmgm_se": 5.0,
+     "svenskaspel_se": 5.6
+    }
+   },
+   "bookOddsAt": "2026-12-02T11:47:18Z",
+   "drift": {
+    "Corners_Over_10_5": {
+     "first": 0.4004,
+     "move": 0.00016,
+     "since": "2026-11-30T20:46:49Z"
+    },
+    "Corners_Over_8_5": {
+     "first": 0.61084,
+     "move": 0.00169,
+     "since": "2026-11-30T20:46:49Z"
+    },
+    "Corners_Over_9_5": {
+     "first": 0.50894,
+     "move": 0.00011,
+     "since": "2026-11-30T20:46:49Z"
+    },
+    "Corners_Under_10_5": {
+     "first": 0.5996,
+     "move": -0.00016,
+     "since": "2026-11-30T20:46:49Z"
+    },
+    "Corners_Under_8_5": {
+     "first": 0.38916,
+     "move": -0.00169,
+     "since": "2026-11-30T20:46:49Z"
+    },
+    "Corners_Under_9_5": {
+     "first": 0.49106,
+     "move": -0.00011,
+     "since": "2026-11-30T20:46:49Z"
+    },
+    "Match_result_Atletico_Madrid": {
+     "first": 0.14444,
+     "move": -0.00023,
+     "since": "2026-11-30T20:46:49Z"
+    },
+    "Match_result_Barcelona": {
+     "first": 0.6878,
+     "move": 0.0012,
+     "since": "2026-11-30T20:46:49Z"
+    },
+    "Match_result_Draw": {
+     "first": 0.16776,
+     "move": -0.00097,
+     "since": "2026-11-30T20:46:49Z"
+    },
+    "Total_goals_Over_2_5": {
+     "first": 0.71233,
+     "move": -0.00626,
+     "since": "2026-12-02T10:46:45Z"
+    },
+    "Total_goals_Over_3_5": {
+     "first": 0.54986,
+     "move": -0.04754,
+     "since": "2026-11-30T20:46:49Z"
+    },
+    "Total_goals_Over_4_5": {
+     "first": 0.3587,
+     "move": -0.04949,
+     "since": "2026-11-30T20:46:49Z"
+    },
+    "Total_goals_Under_2_5": {
+     "first": 0.28767,
+     "move": 0.00626,
+     "since": "2026-12-02T10:46:45Z"
+    },
+    "Total_goals_Under_3_5": {
+     "first": 0.45014,
+     "move": 0.04754,
+     "since": "2026-11-30T20:46:49Z"
+    },
+    "Total_goals_Under_4_5": {
+     "first": 0.6413,
+     "move": 0.04949,
+     "since": "2026-11-30T20:46:49Z"
+    }
+   },
+   "event": "Barcelona – Atletico Madrid",
+   "flags": {
+    "defaulted": 0,
+    "lineup": "unknown",
+    "priceSources": 1,
+    "primarySource": true,
+    "refereeKnown": false,
+    "stale": 0
+   },
+   "id": "2026-12-02-barcelona-atletico-madrid",
+   "inputs": {
+    "away": {
+     "cards": 2.357,
+     "cards_n": 14,
+     "corners_against": 4.0,
+     "corners_for": 5.75,
+     "corners_n": 8,
+     "name": "Atletico Madrid",
+     "xga": 1.151,
+     "xgf": 1.833
+    },
+    "home": {
+     "cards": 1.571,
+     "cards_n": 14,
+     "corners_against": 3.0,
+     "corners_for": 9.571,
+     "corners_n": 7,
+     "name": "Barcelona",
+     "xga": 0.891,
+     "xgf": 2.88
+    },
+    "league": {
+     "corners_away_pg": 4.302,
+     "corners_home_pg": 5.489,
+     "matches": 139,
+     "yellow_matches": 139,
+     "yellow_pg": 4.54
+    },
+    "players": [
+     {
+      "exp_minutes": 83.9,
+      "minutes": 1175,
+      "name": "Lamine Yamal",
+      "opp_factor": 0.8,
+      "shots_p90": 5.974,
+      "sot_p90": 1.838,
+      "status": "probable",
+      "team": "home"
+     },
+     {
+      "exp_minutes": 81.1,
+      "minutes": 993,
+      "name": "Raphinha",
+      "opp_factor": 0.8,
+      "shots_p90": 4.169,
+      "sot_p90": 2.085,
+      "status": "probable",
+      "team": "home"
+     },
+     {
+      "exp_minutes": 75.0,
+      "minutes": 496,
+      "name": "Karim Adeyemi",
+      "opp_factor": 0.8,
+      "shots_p90": 3.629,
+      "sot_p90": 1.452,
+      "status": "probable",
+      "team": "home"
+     },
+     {
+      "exp_minutes": 82.4,
+      "minutes": 585,
+      "name": "Julián Álvarez",
+      "opp_factor": 0.8,
+      "shots_p90": 4.462,
+      "sot_p90": 1.846,
+      "status": "probable",
+      "team": "away"
+     },
+     {
+      "exp_minutes": 69.3,
+      "minutes": 873,
+      "name": "Kang-In Lee",
+      "opp_factor": 0.8,
+      "shots_p90": 3.299,
+      "sot_p90": 0.928,
+      "status": "probable",
+      "team": "away"
+     },
+     {
+      "exp_minutes": 73.8,
+      "minutes": 889,
+      "name": "Álex Baena",
+      "opp_factor": 0.8,
+      "shots_p90": 3.037,
+      "sot_p90": 1.316,
+      "status": "probable",
+      "team": "away"
+     }
+    ]
+   },
+   "league": "Spain - La Liga",
+   "marketOdds": {
+    "Corners_Over_10_5": 2.26,
+    "Corners_Over_8_5": 1.4739,
+    "Corners_Over_9_5": 1.8333,
+    "Corners_Under_10_5": 1.5102,
+    "Corners_Under_8_5": 2.33,
+    "Corners_Under_9_5": 1.9009,
+    "Match_result_Atletico_Madrid": 6.72,
+    "Match_result_Barcelona": 1.4065,
+    "Match_result_Draw": 5.81,
+    "Team_goals_Atletico_Madrid_over_0_5": 1.4651,
+    "Team_goals_Atletico_Madrid_over_1_5": 3.19,
+    "Team_goals_Barcelona_over_1_5": 1.2985,
+    "Total_goals_Over_2_5": 1.3571,
+    "Total_goals_Over_3_5": 1.9434,
+    "Total_goals_Over_4_5": 3.1,
+    "Total_goals_Under_2_5": 3.26,
+    "Total_goals_Under_3_5": 1.9615,
+    "Total_goals_Under_4_5": 1.3876
+   },
+   "marketSources": {
+    "Corners_Over_10_5": "Pinnacle via pinnapi (jarvis-data)",
+    "Corners_Over_8_5": "Pinnacle via pinnapi (jarvis-data)",
+    "Corners_Over_9_5": "Pinnacle via pinnapi (jarvis-data)",
+    "Corners_Under_10_5": "Pinnacle via pinnapi (jarvis-data)",
+    "Corners_Under_8_5": "Pinnacle via pinnapi (jarvis-data)",
+    "Corners_Under_9_5": "Pinnacle via pinnapi (jarvis-data)",
+    "Match_result_Atletico_Madrid": "Pinnacle via pinnapi (jarvis-data)",
+    "Match_result_Barcelona": "Pinnacle via pinnapi (jarvis-data)",
+    "Match_result_Draw": "Pinnacle via pinnapi (jarvis-data)",
+    "Team_goals_Atletico_Madrid_over_0_5": "Pinnacle via pinnapi (jarvis-data)",
+    "Team_goals_Atletico_Madrid_over_1_5": "Pinnacle via pinnapi (jarvis-data)",
+    "Team_goals_Barcelona_over_1_5": "Pinnacle via pinnapi (jarvis-data)",
+    "Total_goals_Over_2_5": "Pinnacle via pinnapi (jarvis-data)",
+    "Total_goals_Over_3_5": "Pinnacle via pinnapi (jarvis-data)",
+    "Total_goals_Over_4_5": "Pinnacle via pinnapi (jarvis-data)",
+    "Total_goals_Under_2_5": "Pinnacle via pinnapi (jarvis-data)",
+    "Total_goals_Under_3_5": "Pinnacle via pinnapi (jarvis-data)",
+    "Total_goals_Under_4_5": "Pinnacle via pinnapi (jarvis-data)"
+   },
+   "oddsAt": {
+    "Corners_Over_10_5": "2026-12-02T12:47:34Z",
+    "Corners_Over_8_5": "2026-12-02T12:47:34Z",
+    "Corners_Over_9_5": "2026-12-02T12:47:34Z",
+    "Corners_Under_10_5": "2026-12-02T12:47:34Z",
+    "Corners_Under_8_5": "2026-12-02T12:47:34Z",
+    "Corners_Under_9_5": "2026-12-02T12:47:34Z",
+    "Match_result_Atletico_Madrid": "2026-12-02T12:47:34Z",
+    "Match_result_Barcelona": "2026-12-02T12:47:34Z",
+    "Match_result_Draw": "2026-12-02T12:47:34Z",
+    "Team_goals_Atletico_Madrid_over_0_5": "2026-12-02T12:47:34Z",
+    "Team_goals_Atletico_Madrid_over_1_5": "2026-12-02T12:47:34Z",
+    "Team_goals_Barcelona_over_1_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Over_2_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Over_3_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Over_4_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Under_2_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Under_3_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Under_4_5": "2026-12-02T12:47:34Z"
+   },
+   "otherBooks": {
+    "Match_result_Atletico_Madrid": [
+     "atg_se",
+     7.5
+    ],
+    "Match_result_Barcelona": [
+     "betinia_se",
+     1.42
+    ],
+    "Match_result_Draw": [
+     "atg_se",
+     5.6
+    ]
+   },
+   "pinnacleEventId": 1640691704,
+   "priceSets": [
+    [
+     "Match_result_Barcelona",
+     "Match_result_Draw",
+     "Match_result_Atletico_Madrid"
+    ],
+    [
+     "Total_goals_Over_2_5",
+     "Total_goals_Under_2_5"
+    ],
+    [
+     "Total_goals_Over_3_5",
+     "Total_goals_Under_3_5"
+    ],
+    [
+     "Total_goals_Over_4_5",
+     "Total_goals_Under_4_5"
+    ],
+    [
+     "Corners_Over_10_5",
+     "Corners_Under_10_5"
+    ],
+    [
+     "Corners_Over_8_5",
+     "Corners_Under_8_5"
+    ],
+    [
+     "Corners_Over_9_5",
+     "Corners_Under_9_5"
+    ]
+   ],
+   "provenance": {
+    "F1": {
+     "at": "2026-12-02T10:33:00Z",
+     "note": null,
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
+     "repoFetchedAt": "2026-12-02T10:33:00Z",
+     "source": "jarvis-data/data/xg/la-liga.json",
+     "status": "verified",
+     "values": {
+      "away": {
+       "last5_xg_pg": 1.92,
+       "last5_xga_pg": 1.34,
+       "source": "jarvis-data/data/xg/la-liga.json",
+       "split": "away",
+       "team": "Atlético Madrid",
+       "xg_pg": 1.775,
+       "xga_pg": 1.025
+      },
+      "home": {
+       "last5_xg_pg": 2.38,
+       "last5_xga_pg": 0.92,
+       "source": "jarvis-data/data/xg/la-liga.json",
+       "split": "home",
+       "team": "FC Barcelona",
+       "xg_pg": 3.214,
+       "xga_pg": 0.871
+      }
+     }
+    },
+    "F1b": {
+     "at": "2026-12-02T10:33:00Z",
+     "note": "venue split in F1 values",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
+     "repoFetchedAt": "2026-12-02T10:33:00Z",
+     "source": "jarvis-data/data/xg/la-liga.json",
+     "status": "verified",
+     "values": {
+      "away": {
+       "last5_xg_pg": 1.92,
+       "last5_xga_pg": 1.34,
+       "source": "jarvis-data/data/xg/la-liga.json",
+       "split": "away",
+       "team": "Atlético Madrid",
+       "xg_pg": 1.775,
+       "xga_pg": 1.025
+      },
+      "home": {
+       "last5_xg_pg": 2.38,
+       "last5_xga_pg": 0.92,
+       "source": "jarvis-data/data/xg/la-liga.json",
+       "split": "home",
+       "team": "FC Barcelona",
+       "xg_pg": 3.214,
+       "xga_pg": 0.871
+      }
+     }
+    },
+    "F1c": {
+     "at": "2026-12-02T10:33:00Z",
+     "note": "last five (xG) / last six (goals) in F1 values",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
+     "repoFetchedAt": "2026-12-02T10:33:00Z",
+     "source": "jarvis-data/data/xg/la-liga.json",
+     "status": "verified",
+     "values": {
+      "away": {
+       "last5_xg_pg": 1.92,
+       "last5_xga_pg": 1.34,
+       "source": "jarvis-data/data/xg/la-liga.json",
+       "split": "away",
+       "team": "Atlético Madrid",
+       "xg_pg": 1.775,
+       "xga_pg": 1.025
+      },
+      "home": {
+       "last5_xg_pg": 2.38,
+       "last5_xga_pg": 0.92,
+       "source": "jarvis-data/data/xg/la-liga.json",
+       "split": "home",
+       "team": "FC Barcelona",
+       "xg_pg": 3.214,
+       "xga_pg": 0.871
+      }
+     }
+    },
+    "F2": {
+     "at": "2026-12-02T10:32:30Z",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
+     "repoFetchedAt": "2026-12-02T10:32:30Z",
+     "source": "jarvis-data/data/football/teams_SP1.json",
+     "status": "verified",
+     "values": {
+      "away": {
+       "corners_against_pg": 4.0,
+       "corners_for_pg": 5.75,
+       "source": "jarvis-data/data/football/teams_SP1.json",
+       "split": "away",
+       "team": "Ath Madrid"
+      },
+      "home": {
+       "corners_against_pg": 3.0,
+       "corners_for_pg": 9.571,
+       "source": "jarvis-data/data/football/teams_SP1.json",
+       "split": "home",
+       "team": "Barcelona"
+      },
+      "league": {
+       "corners_away_pg": 4.302,
+       "corners_home_pg": 5.489,
+       "matches": 139,
+       "yellow_matches": 139,
+       "yellow_pg": 4.54
+      }
+     }
+    },
+    "F3": {
+     "at": "2026-12-02T10:32:30Z",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
+     "repoFetchedAt": "2026-12-02T10:32:30Z",
+     "source": "jarvis-data/data/football/teams_SP1.json",
+     "status": "verified",
+     "values": {
+      "away": {
+       "source": "jarvis-data/data/football/teams_SP1.json",
+       "split": "all",
+       "team": "Ath Madrid",
+       "yellow_for_pg": 2.357
+      },
+      "home": {
+       "source": "jarvis-data/data/football/teams_SP1.json",
+       "split": "all",
+       "team": "Barcelona",
+       "yellow_for_pg": 1.571
+      }
+     }
+    },
+    "F4": {
+     "note": "referee not known to the robot",
+     "status": "not_published"
+    },
+    "F5": {
+     "at": "2026-12-01T07:03:27Z",
+     "note": "FotMob rates; line-ups and injuries NOT checked by the robot (squad check before posting)",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
+     "repoFetchedAt": "2026-12-01T07:03:27Z",
+     "source": "jarvis-data/data/players_fm/la-liga.json",
+     "status": "verified",
+     "values": {
+      "Julián Álvarez": {
+       "avg_start_minutes": 82.4,
+       "lastDate": "2026-11-28",
+       "minutes": 585,
+       "shots_p90": 4.462,
+       "sot_p90": 1.846,
+       "starts": 5,
+       "team": "Atlético Madrid"
+      },
+      "Kang-In Lee": {
+       "avg_start_minutes": 69.3,
+       "lastDate": "2026-11-28",
+       "minutes": 873,
+       "shots_p90": 3.299,
+       "sot_p90": 0.928,
+       "starts": 11,
+       "team": "Atlético Madrid"
+      },
+      "Karim Adeyemi": {
+       "avg_start_minutes": 75.0,
+       "lastDate": "2026-11-29",
+       "minutes": 496,
+       "shots_p90": 3.629,
+       "sot_p90": 1.452,
+       "starts": 5,
+       "team": "Barcelona"
+      },
+      "Lamine Yamal": {
+       "avg_start_minutes": 83.9,
+       "lastDate": "2026-11-29",
+       "minutes": 1175,
+       "shots_p90": 5.974,
+       "sot_p90": 1.838,
+       "starts": 14,
+       "team": "Barcelona"
+      },
+      "Raphinha": {
+       "avg_start_minutes": 81.1,
+       "lastDate": "2026-11-29",
+       "minutes": 993,
+       "shots_p90": 4.169,
+       "sot_p90": 2.085,
+       "starts": 12,
+       "team": "Barcelona"
+      },
+      "Álex Baena": {
+       "avg_start_minutes": 73.8,
+       "lastDate": "2026-11-28",
+       "minutes": 889,
+       "shots_p90": 3.037,
+       "sot_p90": 1.316,
+       "starts": 10,
+       "team": "Atlético Madrid"
+      }
+     }
+    },
+    "F6": {
+     "at": "2026-12-02T12:47:34Z",
+     "source": "Pinnacle via pinnapi (jarvis-data)",
+     "status": "verified"
+    }
+   },
+   "sport": "Football",
+   "start": "2026-12-02T20:30:00Z"
+  },
+  {
+   "auto": {
+    "goalModel": "stats",
+    "names": {
+     "away": {
+      "fd": "Dundee United",
+      "fm": "Dundee United",
+      "xg": "Dundee United"
+     },
+     "home": {
+      "fd": "Rangers",
+      "fm": "Rangers",
+      "xg": "Rangers"
+     }
+    },
+    "xgStale": []
+   },
+   "bookOdds": {
+    "Match_result_Draw": {
+     "betmgm_se": 6.4,
+     "svenskaspel_se": 7.0
+    },
+    "Match_result_Dundee_United": {
+     "betmgm_se": 10.5,
+     "svenskaspel_se": 12.0
+    },
+    "Match_result_Rangers": {
+     "betmgm_se": 1.21,
+     "svenskaspel_se": 1.24
+    }
+   },
+   "bookOddsAt": "2026-12-02T11:47:18Z",
+   "drift": {
+    "Corners_Over_10_5": {
+     "first": 0.60621,
+     "move": 0.00527,
+     "since": "2026-12-01T20:46:48Z"
+    },
+    "Corners_Over_11_5": {
+     "first": 0.48832,
+     "move": 0.00528,
+     "since": "2026-12-01T20:46:48Z"
+    },
+    "Corners_Over_12_5": {
+     "first": 0.3914,
+     "move": 0.00386,
+     "since": "2026-12-01T20:46:48Z"
+    },
+    "Corners_Under_10_5": {
+     "first": 0.39379,
+     "move": -0.00527,
+     "since": "2026-12-01T20:46:48Z"
+    },
+    "Corners_Under_11_5": {
+     "first": 0.51168,
+     "move": -0.00528,
+     "since": "2026-12-01T20:46:48Z"
+    },
+    "Corners_Under_12_5": {
+     "first": 0.6086,
+     "move": -0.00386,
+     "since": "2026-12-01T20:46:48Z"
+    },
+    "Match_result_Draw": {
+     "first": 0.14133,
+     "move": 0.00376,
+     "since": "2026-11-30T19:46:29Z"
+    },
+    "Match_result_Dundee_United": {
+     "first": 0.09899,
+     "move": 0.00225,
+     "since": "2026-11-30T19:46:29Z"
+    },
+    "Match_result_Rangers": {
+     "first": 0.75968,
+     "move": -0.00601,
+     "since": "2026-11-30T19:46:29Z"
+    },
+    "Total_goals_Over_2_5": {
+     "first": 0.74384,
+     "move": -0.00911,
+     "since": "2026-11-30T19:46:29Z"
+    },
+    "Total_goals_Over_3_5": {
+     "first": 0.55949,
+     "move": -0.02649,
+     "since": "2026-11-30T19:46:29Z"
+    },
+    "Total_goals_Over_4_5": {
+     "first": 0.35952,
+     "move": -0.01666,
+     "since": "2026-11-30T19:46:29Z"
+    },
+    "Total_goals_Under_2_5": {
+     "first": 0.25616,
+     "move": 0.00911,
+     "since": "2026-11-30T19:46:29Z"
+    },
+    "Total_goals_Under_3_5": {
+     "first": 0.44051,
+     "move": 0.02649,
+     "since": "2026-11-30T19:46:29Z"
+    },
+    "Total_goals_Under_4_5": {
+     "first": 0.64048,
+     "move": 0.01666,
+     "since": "2026-11-30T19:46:29Z"
+    }
+   },
+   "event": "Rangers – Dundee United",
+   "flags": {
+    "defaulted": 0,
+    "lineup": "unknown",
+    "priceSources": 1,
+    "primarySource": true,
+    "refereeKnown": false,
+    "stale": 0
+   },
+   "id": "2026-12-02-rangers-dundee-united",
+   "inputs": {
+    "away": {
+     "cards": 2.0,
+     "cards_n": 14,
+     "corners_against": 6.286,
+     "corners_for": 4.857,
+     "corners_n": 7,
+     "name": "Dundee United",
+     "xga": 1.984,
+     "xgf": 1.553
+    },
+    "home": {
+     "cards": 1.733,
+     "cards_n": 15,
+     "corners_against": 2.571,
+     "corners_for": 8.571,
+     "corners_n": 7,
+     "name": "Rangers",
+     "xga": 1.058,
+     "xgf": 3.093
+    },
+    "league": {
+     "corners_away_pg": 5.225,
+     "corners_home_pg": 6.112,
+     "matches": 89,
+     "yellow_matches": 89,
+     "yellow_pg": 3.82
+    },
+    "players": [
+     {
+      "exp_minutes": 76.1,
+      "minutes": 972,
+      "name": "Djeidi Gassama",
+      "opp_factor": 1.062,
+      "shots_p90": 4.352,
+      "sot_p90": 1.019,
+      "status": "probable",
+      "team": "home"
+     },
+     {
+      "exp_minutes": 72.5,
+      "minutes": 515,
+      "name": "Badredine Bouanani",
+      "opp_factor": 1.062,
+      "shots_p90": 3.845,
+      "sot_p90": 1.223,
+      "status": "probable",
+      "team": "home"
+     },
+     {
+      "exp_minutes": 76.9,
+      "minutes": 921,
+      "name": "Min-Su Kim",
+      "opp_factor": 1.062,
+      "shots_p90": 3.811,
+      "sot_p90": 1.368,
+      "status": "probable",
+      "team": "home"
+     },
+     {
+      "exp_minutes": 62.9,
+      "minutes": 794,
+      "name": "Daniel Bennie",
+      "opp_factor": 0.8,
+      "shots_p90": 3.401,
+      "sot_p90": 0.907,
+      "status": "probable",
+      "team": "away"
+     },
+     {
+      "exp_minutes": 78.9,
+      "minutes": 1011,
+      "name": "Jesse Randall",
+      "opp_factor": 0.8,
+      "shots_p90": 2.76,
+      "sot_p90": 1.246,
+      "status": "probable",
+      "team": "away"
+     },
+     {
+      "exp_minutes": 80.4,
+      "minutes": 724,
+      "name": "Lyall Cameron",
+      "opp_factor": 0.8,
+      "shots_p90": 2.735,
+      "sot_p90": 1.367,
+      "status": "probable",
+      "team": "away"
+     }
+    ]
+   },
+   "league": "Scotland - Premiership",
+   "marketOdds": {
+    "Corners_Over_10_5": 1.5376,
+    "Corners_Over_11_5": 1.9259,
+    "Corners_Over_12_5": 2.38,
+    "Corners_Under_10_5": 2.42,
+    "Corners_Under_11_5": 1.8772,
+    "Corners_Under_12_5": 1.5556,
+    "Match_result_Draw": 6.58,
+    "Match_result_Dundee_United": 9.43,
+    "Match_result_Rangers": 1.2667,
+    "Team_goals_Dundee_United_over_0_5": 1.578,
+    "Team_goals_Dundee_United_over_1_5": 3.75,
+    "Team_goals_Rangers_over_1_5": 1.2037,
+    "Total_goals_Over_2_5": 1.2817,
+    "Total_goals_Over_3_5": 1.7874,
+    "Total_goals_Over_4_5": 2.75,
+    "Total_goals_Under_2_5": 3.55,
+    "Total_goals_Under_3_5": 2.04,
+    "Total_goals_Under_4_5": 1.4348
+   },
+   "marketSources": {
+    "Corners_Over_10_5": "Pinnacle via pinnapi (jarvis-data)",
+    "Corners_Over_11_5": "Pinnacle via pinnapi (jarvis-data)",
+    "Corners_Over_12_5": "Pinnacle via pinnapi (jarvis-data)",
+    "Corners_Under_10_5": "Pinnacle via pinnapi (jarvis-data)",
+    "Corners_Under_11_5": "Pinnacle via pinnapi (jarvis-data)",
+    "Corners_Under_12_5": "Pinnacle via pinnapi (jarvis-data)",
+    "Match_result_Draw": "Pinnacle via pinnapi (jarvis-data)",
+    "Match_result_Dundee_United": "Pinnacle via pinnapi (jarvis-data)",
+    "Match_result_Rangers": "Pinnacle via pinnapi (jarvis-data)",
+    "Team_goals_Dundee_United_over_0_5": "Pinnacle via pinnapi (jarvis-data)",
+    "Team_goals_Dundee_United_over_1_5": "Pinnacle via pinnapi (jarvis-data)",
+    "Team_goals_Rangers_over_1_5": "Pinnacle via pinnapi (jarvis-data)",
+    "Total_goals_Over_2_5": "Pinnacle via pinnapi (jarvis-data)",
+    "Total_goals_Over_3_5": "Pinnacle via pinnapi (jarvis-data)",
+    "Total_goals_Over_4_5": "Pinnacle via pinnapi (jarvis-data)",
+    "Total_goals_Under_2_5": "Pinnacle via pinnapi (jarvis-data)",
+    "Total_goals_Under_3_5": "Pinnacle via pinnapi (jarvis-data)",
+    "Total_goals_Under_4_5": "Pinnacle via pinnapi (jarvis-data)"
+   },
+   "oddsAt": {
+    "Corners_Over_10_5": "2026-12-02T12:47:34Z",
+    "Corners_Over_11_5": "2026-12-02T12:47:34Z",
+    "Corners_Over_12_5": "2026-12-02T12:47:34Z",
+    "Corners_Under_10_5": "2026-12-02T12:47:34Z",
+    "Corners_Under_11_5": "2026-12-02T12:47:34Z",
+    "Corners_Under_12_5": "2026-12-02T12:47:34Z",
+    "Match_result_Draw": "2026-12-02T12:47:34Z",
+    "Match_result_Dundee_United": "2026-12-02T12:47:34Z",
+    "Match_result_Rangers": "2026-12-02T12:47:34Z",
+    "Team_goals_Dundee_United_over_0_5": "2026-12-02T12:47:34Z",
+    "Team_goals_Dundee_United_over_1_5": "2026-12-02T12:47:34Z",
+    "Team_goals_Rangers_over_1_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Over_2_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Over_3_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Over_4_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Under_2_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Under_3_5": "2026-12-02T12:47:34Z",
+    "Total_goals_Under_4_5": "2026-12-02T12:47:34Z"
+   },
+   "otherBooks": {
+    "Match_result_Draw": [
+     "atg_se",
+     7.0
+    ],
+    "Match_result_Dundee_United": [
+     "atg_se",
+     12.0
+    ],
+    "Match_result_Rangers": [
+     "betinia_se",
+     1.25
+    ]
+   },
+   "pinnacleEventId": 1640912271,
+   "priceSets": [
+    [
+     "Match_result_Rangers",
+     "Match_result_Draw",
+     "Match_result_Dundee_United"
+    ],
+    [
+     "Total_goals_Over_2_5",
+     "Total_goals_Under_2_5"
+    ],
+    [
+     "Total_goals_Over_3_5",
+     "Total_goals_Under_3_5"
+    ],
+    [
+     "Total_goals_Over_4_5",
+     "Total_goals_Under_4_5"
+    ],
+    [
+     "Corners_Over_10_5",
+     "Corners_Under_10_5"
+    ],
+    [
+     "Corners_Over_11_5",
+     "Corners_Under_11_5"
+    ],
+    [
+     "Corners_Over_12_5",
+     "Corners_Under_12_5"
+    ]
+   ],
+   "provenance": {
+    "F1": {
+     "at": "2026-12-02T10:33:23Z",
+     "note": null,
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
+     "repoFetchedAt": "2026-12-02T10:33:23Z",
+     "source": "jarvis-data/data/xg/scottish-premiership.json",
+     "status": "verified",
+     "values": {
+      "away": {
+       "last5_xg_pg": 1.74,
+       "last5_xga_pg": 2.24,
+       "source": "jarvis-data/data/xg/scottish-premiership.json",
+       "split": "away",
+       "team": "Dundee United",
+       "xg_pg": 1.429,
+       "xga_pg": 1.814
+      },
+      "home": {
+       "last5_xg_pg": 3.04,
+       "last5_xga_pg": 1.06,
+       "source": "jarvis-data/data/xg/scottish-premiership.json",
+       "split": "home",
+       "team": "Rangers",
+       "xg_pg": 3.129,
+       "xga_pg": 1.057
+      }
+     }
+    },
+    "F1b": {
+     "at": "2026-12-02T10:33:23Z",
+     "note": "venue split in F1 values",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
+     "repoFetchedAt": "2026-12-02T10:33:23Z",
+     "source": "jarvis-data/data/xg/scottish-premiership.json",
+     "status": "verified",
+     "values": {
+      "away": {
+       "last5_xg_pg": 1.74,
+       "last5_xga_pg": 2.24,
+       "source": "jarvis-data/data/xg/scottish-premiership.json",
+       "split": "away",
+       "team": "Dundee United",
+       "xg_pg": 1.429,
+       "xga_pg": 1.814
+      },
+      "home": {
+       "last5_xg_pg": 3.04,
+       "last5_xga_pg": 1.06,
+       "source": "jarvis-data/data/xg/scottish-premiership.json",
+       "split": "home",
+       "team": "Rangers",
+       "xg_pg": 3.129,
+       "xga_pg": 1.057
+      }
+     }
+    },
+    "F1c": {
+     "at": "2026-12-02T10:33:23Z",
+     "note": "last five (xG) / last six (goals) in F1 values",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
+     "repoFetchedAt": "2026-12-02T10:33:23Z",
+     "source": "jarvis-data/data/xg/scottish-premiership.json",
+     "status": "verified",
+     "values": {
+      "away": {
+       "last5_xg_pg": 1.74,
+       "last5_xga_pg": 2.24,
+       "source": "jarvis-data/data/xg/scottish-premiership.json",
+       "split": "away",
+       "team": "Dundee United",
+       "xg_pg": 1.429,
+       "xga_pg": 1.814
+      },
+      "home": {
+       "last5_xg_pg": 3.04,
+       "last5_xga_pg": 1.06,
+       "source": "jarvis-data/data/xg/scottish-premiership.json",
+       "split": "home",
+       "team": "Rangers",
+       "xg_pg": 3.129,
+       "xga_pg": 1.057
+      }
+     }
+    },
+    "F2": {
+     "at": "2026-12-02T10:32:39Z",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
+     "repoFetchedAt": "2026-12-02T10:32:39Z",
+     "source": "jarvis-data/data/football/teams_SC0.json",
+     "status": "verified",
+     "values": {
+      "away": {
+       "corners_against_pg": 6.286,
+       "corners_for_pg": 4.857,
+       "source": "jarvis-data/data/football/teams_SC0.json",
+       "split": "away",
+       "team": "Dundee United"
+      },
+      "home": {
+       "corners_against_pg": 2.571,
+       "corners_for_pg": 8.571,
+       "source": "jarvis-data/data/football/teams_SC0.json",
+       "split": "home",
+       "team": "Rangers"
+      },
+      "league": {
+       "corners_away_pg": 5.225,
+       "corners_home_pg": 6.112,
+       "matches": 89,
+       "yellow_matches": 89,
+       "yellow_pg": 3.82
+      }
+     }
+    },
+    "F3": {
+     "at": "2026-12-02T10:32:39Z",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
+     "repoFetchedAt": "2026-12-02T10:32:39Z",
+     "source": "jarvis-data/data/football/teams_SC0.json",
+     "status": "verified",
+     "values": {
+      "away": {
+       "source": "jarvis-data/data/football/teams_SC0.json",
+       "split": "all",
+       "team": "Dundee United",
+       "yellow_for_pg": 2.0
+      },
+      "home": {
+       "source": "jarvis-data/data/football/teams_SC0.json",
+       "split": "all",
+       "team": "Rangers",
+       "yellow_for_pg": 1.733
+      }
+     }
+    },
+    "F4": {
+     "note": "referee not known to the robot",
+     "status": "not_published"
+    },
+    "F5": {
+     "at": "2026-12-01T07:03:31Z",
+     "note": "FotMob rates; line-ups and injuries NOT checked by the robot (squad check before posting)",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
+     "repoFetchedAt": "2026-12-01T07:03:31Z",
+     "source": "jarvis-data/data/players_fm/scottish-premiership.json",
+     "status": "verified",
+     "values": {
+      "Badredine Bouanani": {
+       "avg_start_minutes": 72.5,
+       "lastDate": "2026-11-28",
+       "minutes": 515,
+       "shots_p90": 3.845,
+       "sot_p90": 1.223,
+       "starts": 6,
+       "team": "Rangers"
+      },
+      "Daniel Bennie": {
+       "avg_start_minutes": 62.9,
+       "lastDate": "2026-11-28",
+       "minutes": 794,
+       "shots_p90": 3.401,
+       "sot_p90": 0.907,
+       "starts": 11,
+       "team": "Dundee United"
+      },
+      "Djeidi Gassama": {
+       "avg_start_minutes": 76.1,
+       "lastDate": "2026-11-28",
+       "minutes": 972,
+       "shots_p90": 4.352,
+       "sot_p90": 1.019,
+       "starts": 12,
+       "team": "Rangers"
+      },
+      "Jesse Randall": {
+       "avg_start_minutes": 78.9,
+       "lastDate": "2026-11-28",
+       "minutes": 1011,
+       "shots_p90": 2.76,
+       "sot_p90": 1.246,
+       "starts": 11,
+       "team": "Dundee United"
+      },
+      "Lyall Cameron": {
+       "avg_start_minutes": 80.4,
+       "lastDate": "2026-11-28",
+       "minutes": 724,
+       "shots_p90": 2.735,
+       "sot_p90": 1.367,
+       "starts": 9,
+       "team": "Dundee United"
+      },
+      "Min-Su Kim": {
+       "avg_start_minutes": 76.9,
+       "lastDate": "2026-11-28",
+       "minutes": 921,
+       "shots_p90": 3.811,
+       "sot_p90": 1.368,
+       "starts": 11,
+       "team": "Rangers"
+      }
+     }
+    },
+    "F6": {
+     "at": "2026-12-02T12:47:34Z",
+     "source": "Pinnacle via pinnapi (jarvis-data)",
+     "status": "verified"
+    }
+   },
+   "sport": "Football",
+   "start": "2026-12-02T19:45:00Z"
   },
   {
    "auto": {
@@ -9908,8 +10041,8 @@
     "Moneyline_incl_OT_Linkopings_HC": "Pinnacle via pinnapi (jarvis-data)"
    },
    "oddsAt": {
-    "Moneyline_incl_OT_Farjestads_BK": "2026-12-02T11:47:17Z",
-    "Moneyline_incl_OT_Linkopings_HC": "2026-12-02T11:47:17Z"
+    "Moneyline_incl_OT_Farjestads_BK": "2026-12-02T12:47:34Z",
+    "Moneyline_incl_OT_Linkopings_HC": "2026-12-02T12:47:34Z"
    },
    "pinnacleEventId": 1641177772,
    "priceSets": [
@@ -9920,9 +10053,9 @@
    ],
    "provenance": {
     "H1": {
-     "at": "2026-12-02T11:17:01Z",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
-     "repoFetchedAt": "2026-12-02T11:17:01Z",
+     "at": "2026-12-02T12:17:23Z",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
+     "repoFetchedAt": "2026-12-02T12:17:23Z",
      "source": "jarvis-data/data/shl/teams.json",
      "status": "verified",
      "values": {
@@ -9943,10 +10076,10 @@
      }
     },
     "H1b": {
-     "at": "2026-12-02T11:17:01Z",
+     "at": "2026-12-02T12:17:23Z",
      "note": "last-10 in H1 values",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
-     "repoFetchedAt": "2026-12-02T11:17:01Z",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
+     "repoFetchedAt": "2026-12-02T12:17:23Z",
      "source": "jarvis-data/data/shl/teams.json",
      "status": "verified",
      "values": {
@@ -9973,7 +10106,7 @@
     "H3": {
      "at": "2026-12-02T10:32:53Z",
      "note": "back-to-back from the h12 state",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-02T10:32:53Z",
      "source": "jarvis-data/data/shl/h12_state.json",
      "status": "verified",
@@ -10004,14 +10137,14 @@
      }
     },
     "H5": {
-     "at": "2026-12-02T11:47:17Z",
+     "at": "2026-12-02T12:47:34Z",
      "source": "Pinnacle via pinnapi (jarvis-data)",
      "status": "verified"
     },
     "H6": {
      "at": "2026-12-02T10:32:53Z",
      "note": "built by fetch/autoprice.py; starters unknown",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-02T10:32:53Z",
      "source": "jarvis-data/data/shl/h12_state.json",
      "status": "verified",
@@ -10139,8 +10272,8 @@
     "Moneyline_incl_OT_Timra_IK": "Pinnacle via pinnapi (jarvis-data)"
    },
    "oddsAt": {
-    "Moneyline_incl_OT_Frolunda_HC": "2026-12-02T11:47:17Z",
-    "Moneyline_incl_OT_Timra_IK": "2026-12-02T11:47:17Z"
+    "Moneyline_incl_OT_Frolunda_HC": "2026-12-02T12:47:34Z",
+    "Moneyline_incl_OT_Timra_IK": "2026-12-02T12:47:34Z"
    },
    "pinnacleEventId": 1641177773,
    "priceSets": [
@@ -10151,9 +10284,9 @@
    ],
    "provenance": {
     "H1": {
-     "at": "2026-12-02T11:17:01Z",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
-     "repoFetchedAt": "2026-12-02T11:17:01Z",
+     "at": "2026-12-02T12:17:23Z",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
+     "repoFetchedAt": "2026-12-02T12:17:23Z",
      "source": "jarvis-data/data/shl/teams.json",
      "status": "verified",
      "values": {
@@ -10174,10 +10307,10 @@
      }
     },
     "H1b": {
-     "at": "2026-12-02T11:17:01Z",
+     "at": "2026-12-02T12:17:23Z",
      "note": "last-10 in H1 values",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
-     "repoFetchedAt": "2026-12-02T11:17:01Z",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
+     "repoFetchedAt": "2026-12-02T12:17:23Z",
      "source": "jarvis-data/data/shl/teams.json",
      "status": "verified",
      "values": {
@@ -10204,7 +10337,7 @@
     "H3": {
      "at": "2026-12-02T10:32:53Z",
      "note": "back-to-back from the h12 state",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-02T10:32:53Z",
      "source": "jarvis-data/data/shl/h12_state.json",
      "status": "verified",
@@ -10235,14 +10368,14 @@
      }
     },
     "H5": {
-     "at": "2026-12-02T11:47:17Z",
+     "at": "2026-12-02T12:47:34Z",
      "source": "Pinnacle via pinnapi (jarvis-data)",
      "status": "verified"
     },
     "H6": {
      "at": "2026-12-02T10:32:53Z",
      "note": "built by fetch/autoprice.py; starters unknown",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-02T10:32:53Z",
      "source": "jarvis-data/data/shl/h12_state.json",
      "status": "verified",
@@ -10370,8 +10503,8 @@
     "Moneyline_incl_OT_IF_Bjorkloven": "Pinnacle via pinnapi (jarvis-data)"
    },
    "oddsAt": {
-    "Moneyline_incl_OT_Djurgardens_IF": "2026-12-02T11:47:17Z",
-    "Moneyline_incl_OT_IF_Bjorkloven": "2026-12-02T11:47:17Z"
+    "Moneyline_incl_OT_Djurgardens_IF": "2026-12-02T12:47:34Z",
+    "Moneyline_incl_OT_IF_Bjorkloven": "2026-12-02T12:47:34Z"
    },
    "pinnacleEventId": 1641189791,
    "priceSets": [
@@ -10382,9 +10515,9 @@
    ],
    "provenance": {
     "H1": {
-     "at": "2026-12-02T11:17:01Z",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
-     "repoFetchedAt": "2026-12-02T11:17:01Z",
+     "at": "2026-12-02T12:17:23Z",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
+     "repoFetchedAt": "2026-12-02T12:17:23Z",
      "source": "jarvis-data/data/shl/teams.json",
      "status": "verified",
      "values": {
@@ -10405,10 +10538,10 @@
      }
     },
     "H1b": {
-     "at": "2026-12-02T11:17:01Z",
+     "at": "2026-12-02T12:17:23Z",
      "note": "last-10 in H1 values",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
-     "repoFetchedAt": "2026-12-02T11:17:01Z",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
+     "repoFetchedAt": "2026-12-02T12:17:23Z",
      "source": "jarvis-data/data/shl/teams.json",
      "status": "verified",
      "values": {
@@ -10435,7 +10568,7 @@
     "H3": {
      "at": "2026-12-02T10:32:53Z",
      "note": "back-to-back from the h12 state",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-02T10:32:53Z",
      "source": "jarvis-data/data/shl/h12_state.json",
      "status": "verified",
@@ -10466,14 +10599,14 @@
      }
     },
     "H5": {
-     "at": "2026-12-02T11:47:17Z",
+     "at": "2026-12-02T12:47:34Z",
      "source": "Pinnacle via pinnapi (jarvis-data)",
      "status": "verified"
     },
     "H6": {
      "at": "2026-12-02T10:32:53Z",
      "note": "built by fetch/autoprice.py; starters unknown",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-02T10:32:53Z",
      "source": "jarvis-data/data/shl/h12_state.json",
      "status": "verified",
@@ -10601,8 +10734,8 @@
     "Moneyline_incl_OT_Skelleftea_AIK": "Pinnacle via pinnapi (jarvis-data)"
    },
    "oddsAt": {
-    "Moneyline_incl_OT_HV_71": "2026-12-02T11:47:17Z",
-    "Moneyline_incl_OT_Skelleftea_AIK": "2026-12-02T11:47:17Z"
+    "Moneyline_incl_OT_HV_71": "2026-12-02T12:47:34Z",
+    "Moneyline_incl_OT_Skelleftea_AIK": "2026-12-02T12:47:34Z"
    },
    "pinnacleEventId": 1641189793,
    "priceSets": [
@@ -10613,9 +10746,9 @@
    ],
    "provenance": {
     "H1": {
-     "at": "2026-12-02T11:17:01Z",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
-     "repoFetchedAt": "2026-12-02T11:17:01Z",
+     "at": "2026-12-02T12:17:23Z",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
+     "repoFetchedAt": "2026-12-02T12:17:23Z",
      "source": "jarvis-data/data/shl/teams.json",
      "status": "verified",
      "values": {
@@ -10636,10 +10769,10 @@
      }
     },
     "H1b": {
-     "at": "2026-12-02T11:17:01Z",
+     "at": "2026-12-02T12:17:23Z",
      "note": "last-10 in H1 values",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
-     "repoFetchedAt": "2026-12-02T11:17:01Z",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
+     "repoFetchedAt": "2026-12-02T12:17:23Z",
      "source": "jarvis-data/data/shl/teams.json",
      "status": "verified",
      "values": {
@@ -10666,7 +10799,7 @@
     "H3": {
      "at": "2026-12-02T10:32:53Z",
      "note": "back-to-back from the h12 state",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-02T10:32:53Z",
      "source": "jarvis-data/data/shl/h12_state.json",
      "status": "verified",
@@ -10697,14 +10830,14 @@
      }
     },
     "H5": {
-     "at": "2026-12-02T11:47:17Z",
+     "at": "2026-12-02T12:47:34Z",
      "source": "Pinnacle via pinnapi (jarvis-data)",
      "status": "verified"
     },
     "H6": {
      "at": "2026-12-02T10:32:53Z",
      "note": "built by fetch/autoprice.py; starters unknown",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-02T10:32:53Z",
      "source": "jarvis-data/data/shl/h12_state.json",
      "status": "verified",
@@ -10832,8 +10965,8 @@
     "Moneyline_incl_OT_Vaxjo_Lakers": "Pinnacle via pinnapi (jarvis-data)"
    },
    "oddsAt": {
-    "Moneyline_incl_OT_Rogle_BK": "2026-12-02T11:47:17Z",
-    "Moneyline_incl_OT_Vaxjo_Lakers": "2026-12-02T11:47:17Z"
+    "Moneyline_incl_OT_Rogle_BK": "2026-12-02T12:47:34Z",
+    "Moneyline_incl_OT_Vaxjo_Lakers": "2026-12-02T12:47:34Z"
    },
    "pinnacleEventId": 1641196302,
    "priceSets": [
@@ -10844,9 +10977,9 @@
    ],
    "provenance": {
     "H1": {
-     "at": "2026-12-02T11:17:01Z",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
-     "repoFetchedAt": "2026-12-02T11:17:01Z",
+     "at": "2026-12-02T12:17:23Z",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
+     "repoFetchedAt": "2026-12-02T12:17:23Z",
      "source": "jarvis-data/data/shl/teams.json",
      "status": "verified",
      "values": {
@@ -10867,10 +11000,10 @@
      }
     },
     "H1b": {
-     "at": "2026-12-02T11:17:01Z",
+     "at": "2026-12-02T12:17:23Z",
      "note": "last-10 in H1 values",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
-     "repoFetchedAt": "2026-12-02T11:17:01Z",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
+     "repoFetchedAt": "2026-12-02T12:17:23Z",
      "source": "jarvis-data/data/shl/teams.json",
      "status": "verified",
      "values": {
@@ -10897,7 +11030,7 @@
     "H3": {
      "at": "2026-12-02T10:32:53Z",
      "note": "back-to-back from the h12 state",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-02T10:32:53Z",
      "source": "jarvis-data/data/shl/h12_state.json",
      "status": "verified",
@@ -10928,14 +11061,14 @@
      }
     },
     "H5": {
-     "at": "2026-12-02T11:47:17Z",
+     "at": "2026-12-02T12:47:34Z",
      "source": "Pinnacle via pinnapi (jarvis-data)",
      "status": "verified"
     },
     "H6": {
      "at": "2026-12-02T10:32:53Z",
      "note": "built by fetch/autoprice.py; starters unknown",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-02T10:32:53Z",
      "source": "jarvis-data/data/shl/h12_state.json",
      "status": "verified",
@@ -11063,8 +11196,8 @@
     "Moneyline_incl_OT_Lulea": "Pinnacle via pinnapi (jarvis-data)"
    },
    "oddsAt": {
-    "Moneyline_incl_OT_HC_Orebro": "2026-12-02T11:47:17Z",
-    "Moneyline_incl_OT_Lulea": "2026-12-02T11:47:17Z"
+    "Moneyline_incl_OT_HC_Orebro": "2026-12-02T12:47:34Z",
+    "Moneyline_incl_OT_Lulea": "2026-12-02T12:47:34Z"
    },
    "pinnacleEventId": 1641196303,
    "priceSets": [
@@ -11075,9 +11208,9 @@
    ],
    "provenance": {
     "H1": {
-     "at": "2026-12-02T11:17:01Z",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
-     "repoFetchedAt": "2026-12-02T11:17:01Z",
+     "at": "2026-12-02T12:17:23Z",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
+     "repoFetchedAt": "2026-12-02T12:17:23Z",
      "source": "jarvis-data/data/shl/teams.json",
      "status": "verified",
      "values": {
@@ -11098,10 +11231,10 @@
      }
     },
     "H1b": {
-     "at": "2026-12-02T11:17:01Z",
+     "at": "2026-12-02T12:17:23Z",
      "note": "last-10 in H1 values",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
-     "repoFetchedAt": "2026-12-02T11:17:01Z",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
+     "repoFetchedAt": "2026-12-02T12:17:23Z",
      "source": "jarvis-data/data/shl/teams.json",
      "status": "verified",
      "values": {
@@ -11128,7 +11261,7 @@
     "H3": {
      "at": "2026-12-02T10:32:53Z",
      "note": "back-to-back from the h12 state",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-02T10:32:53Z",
      "source": "jarvis-data/data/shl/h12_state.json",
      "status": "verified",
@@ -11159,14 +11292,14 @@
      }
     },
     "H5": {
-     "at": "2026-12-02T11:47:17Z",
+     "at": "2026-12-02T12:47:34Z",
      "source": "Pinnacle via pinnapi (jarvis-data)",
      "status": "verified"
     },
     "H6": {
      "at": "2026-12-02T10:32:53Z",
      "note": "built by fetch/autoprice.py; starters unknown",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-02T10:32:53Z",
      "source": "jarvis-data/data/shl/h12_state.json",
      "status": "verified",
@@ -11211,12 +11344,12 @@
    "drift": {
     "Moneyline_incl_OT_Montreal_Canadiens": {
      "first": 0.54198,
-     "move": 0.01003,
+     "move": 0.00889,
      "since": "2026-12-01T19:48:10Z"
     },
     "Moneyline_incl_OT_Tampa_Bay_Lightning": {
      "first": 0.45802,
-     "move": -0.01003,
+     "move": -0.00889,
      "since": "2026-12-01T19:48:10Z"
     }
    },
@@ -11287,15 +11420,15 @@
    "league": "NHL",
    "marketOdds": {
     "Moneyline_incl_OT_Montreal_Canadiens": 1.7692,
-    "Moneyline_incl_OT_Tampa_Bay_Lightning": 2.18
+    "Moneyline_incl_OT_Tampa_Bay_Lightning": 2.17
    },
    "marketSources": {
     "Moneyline_incl_OT_Montreal_Canadiens": "Pinnacle via pinnapi (jarvis-data)",
     "Moneyline_incl_OT_Tampa_Bay_Lightning": "Pinnacle via pinnapi (jarvis-data)"
    },
    "oddsAt": {
-    "Moneyline_incl_OT_Montreal_Canadiens": "2026-12-02T11:47:17Z",
-    "Moneyline_incl_OT_Tampa_Bay_Lightning": "2026-12-02T11:47:17Z"
+    "Moneyline_incl_OT_Montreal_Canadiens": "2026-12-02T12:47:34Z",
+    "Moneyline_incl_OT_Tampa_Bay_Lightning": "2026-12-02T12:47:34Z"
    },
    "pinnacleEventId": 1641139857,
    "priceSets": [
@@ -11307,7 +11440,7 @@
    "provenance": {
     "H1": {
      "at": "2026-12-02T10:32:43Z",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-02T10:32:43Z",
      "source": "jarvis-data/data/nhl/teams.json",
      "status": "verified",
@@ -11331,7 +11464,7 @@
     "H1b": {
      "at": "2026-12-02T10:32:43Z",
      "note": "last-10 in H1 values",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-02T10:32:43Z",
      "source": "jarvis-data/data/nhl/teams.json",
      "status": "verified",
@@ -11359,7 +11492,7 @@
     "H3": {
      "at": "2026-12-02T10:32:50Z",
      "note": "back-to-back from the h12 state",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-02T10:32:50Z",
      "source": "jarvis-data/data/nhl/h12_state.json",
      "status": "verified",
@@ -11390,14 +11523,14 @@
      }
     },
     "H5": {
-     "at": "2026-12-02T11:47:17Z",
+     "at": "2026-12-02T12:47:34Z",
      "source": "Pinnacle via pinnapi (jarvis-data)",
      "status": "verified"
     },
     "H6": {
      "at": "2026-12-02T10:32:50Z",
      "note": "built by fetch/autoprice.py; starters unknown",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-02T10:32:50Z",
      "source": "jarvis-data/data/nhl/h12_state.json",
      "status": "verified",
@@ -11525,8 +11658,8 @@
     "Moneyline_incl_OT_St_Louis_Blues": "Pinnacle via pinnapi (jarvis-data)"
    },
    "oddsAt": {
-    "Moneyline_incl_OT_Pittsburgh_Penguins": "2026-12-02T11:47:17Z",
-    "Moneyline_incl_OT_St_Louis_Blues": "2026-12-02T11:47:17Z"
+    "Moneyline_incl_OT_Pittsburgh_Penguins": "2026-12-02T12:47:34Z",
+    "Moneyline_incl_OT_St_Louis_Blues": "2026-12-02T12:47:34Z"
    },
    "pinnacleEventId": 1641144161,
    "priceSets": [
@@ -11538,7 +11671,7 @@
    "provenance": {
     "H1": {
      "at": "2026-12-02T10:32:43Z",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-02T10:32:43Z",
      "source": "jarvis-data/data/nhl/teams.json",
      "status": "verified",
@@ -11562,7 +11695,7 @@
     "H1b": {
      "at": "2026-12-02T10:32:43Z",
      "note": "last-10 in H1 values",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-02T10:32:43Z",
      "source": "jarvis-data/data/nhl/teams.json",
      "status": "verified",
@@ -11590,7 +11723,7 @@
     "H3": {
      "at": "2026-12-02T10:32:50Z",
      "note": "back-to-back from the h12 state",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-02T10:32:50Z",
      "source": "jarvis-data/data/nhl/h12_state.json",
      "status": "verified",
@@ -11621,14 +11754,14 @@
      }
     },
     "H5": {
-     "at": "2026-12-02T11:47:17Z",
+     "at": "2026-12-02T12:47:34Z",
      "source": "Pinnacle via pinnapi (jarvis-data)",
      "status": "verified"
     },
     "H6": {
      "at": "2026-12-02T10:32:50Z",
      "note": "built by fetch/autoprice.py; starters unknown",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-02T10:32:50Z",
      "source": "jarvis-data/data/nhl/h12_state.json",
      "status": "verified",
@@ -11756,8 +11889,8 @@
     "Moneyline_incl_OT_Winnipeg_Jets": "Pinnacle via pinnapi (jarvis-data)"
    },
    "oddsAt": {
-    "Moneyline_incl_OT_Utah_Mammoth": "2026-12-02T11:47:17Z",
-    "Moneyline_incl_OT_Winnipeg_Jets": "2026-12-02T11:47:17Z"
+    "Moneyline_incl_OT_Utah_Mammoth": "2026-12-02T12:47:34Z",
+    "Moneyline_incl_OT_Winnipeg_Jets": "2026-12-02T12:47:34Z"
    },
    "pinnacleEventId": 1641139865,
    "priceSets": [
@@ -11769,7 +11902,7 @@
    "provenance": {
     "H1": {
      "at": "2026-12-02T10:32:43Z",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-02T10:32:43Z",
      "source": "jarvis-data/data/nhl/teams.json",
      "status": "verified",
@@ -11793,7 +11926,7 @@
     "H1b": {
      "at": "2026-12-02T10:32:43Z",
      "note": "last-10 in H1 values",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-02T10:32:43Z",
      "source": "jarvis-data/data/nhl/teams.json",
      "status": "verified",
@@ -11821,7 +11954,7 @@
     "H3": {
      "at": "2026-12-02T10:32:50Z",
      "note": "back-to-back from the h12 state",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-02T10:32:50Z",
      "source": "jarvis-data/data/nhl/h12_state.json",
      "status": "verified",
@@ -11852,14 +11985,14 @@
      }
     },
     "H5": {
-     "at": "2026-12-02T11:47:17Z",
+     "at": "2026-12-02T12:47:34Z",
      "source": "Pinnacle via pinnapi (jarvis-data)",
      "status": "verified"
     },
     "H6": {
      "at": "2026-12-02T10:32:50Z",
      "note": "built by fetch/autoprice.py; starters unknown",
-     "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+     "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
      "repoFetchedAt": "2026-12-02T10:32:50Z",
      "source": "jarvis-data/data/nhl/h12_state.json",
      "status": "verified",
@@ -11897,16 +12030,16 @@
  "meta": {
   "bookPriced": 17,
   "decisionVersion": "3.14",
-  "fetchedAt": "2026-12-02T11:47:18Z",
-  "matches": 30,
+  "fetchedAt": "2026-12-02T12:47:35Z",
+  "matches": 31,
   "note": "priced by code from repo data and Pinnacle; line-ups, injuries and referees are NOT known to the robot",
-  "oddsFetchedAt": "2026-12-02T11:47:17Z",
-  "products": 0,
+  "oddsFetchedAt": "2026-12-02T12:47:34Z",
+  "products": 1,
   "profile": "value",
-  "repoCommit": "5cf53e3e34a2af2f0ffc6661c722936dbb7e22a0",
+  "repoCommit": "8a487dfe1624b416edcef45c88d82a7f9b280661",
   "rules": "v1",
   "skipped": 1
  },
- "now": "2026-12-02T11:47:18Z",
+ "now": "2026-12-02T12:47:34Z",
  "openBets": []
 }
