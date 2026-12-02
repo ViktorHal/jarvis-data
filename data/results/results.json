@@ -34078,11 +34078,87 @@
    ],
    "sport": "nhl",
    "start": "2026-12-01T02:30:00Z"
+  },
+  {
+   "away": "Flames",
+   "awayAbbrev": "CGY",
+   "ended": "REG",
+   "home": "Red Wings",
+   "homeAbbrev": "DET",
+   "id": "2026020436",
+   "league": "NHL",
+   "reg": [
+    1,
+    3
+   ],
+   "score": [
+    1,
+    3
+   ],
+   "sport": "nhl",
+   "start": "2026-12-02T00:00:00Z"
+  },
+  {
+   "away": "Panthers",
+   "awayAbbrev": "FLA",
+   "ended": "REG",
+   "home": "Islanders",
+   "homeAbbrev": "NYI",
+   "id": "2026020438",
+   "league": "NHL",
+   "reg": [
+    3,
+    6
+   ],
+   "score": [
+    3,
+    6
+   ],
+   "sport": "nhl",
+   "start": "2026-12-02T00:00:00Z"
+  },
+  {
+   "away": "Canucks",
+   "awayAbbrev": "VAN",
+   "ended": "REG",
+   "home": "Capitals",
+   "homeAbbrev": "WSH",
+   "id": "2026020439",
+   "league": "NHL",
+   "reg": [
+    3,
+    0
+   ],
+   "score": [
+    3,
+    0
+   ],
+   "sport": "nhl",
+   "start": "2026-12-02T00:00:00Z"
+  },
+  {
+   "away": "Sharks",
+   "awayAbbrev": "SJS",
+   "ended": "REG",
+   "home": "Devils",
+   "homeAbbrev": "NJD",
+   "id": "2026020437",
+   "league": "NHL",
+   "reg": [
+    5,
+    2
+   ],
+   "score": [
+    5,
+    2
+   ],
+   "sport": "nhl",
+   "start": "2026-12-02T00:30:00Z"
   }
  ],
  "meta": {
-  "fetchedAt": "2026-12-02T02:16:59Z",
-  "matches": 164,
+  "fetchedAt": "2026-12-02T03:17:19Z",
+  "matches": 168,
   "note": "settle bets with jarvis/settle.py; football cards = yellow + red as FotMob counts them; goals markets settle on the score after 90 minutes (ended AET/Pen -> needs a manual check)",
   "sources": {
    "fotmob": {
@@ -34090,7 +34166,7 @@
     "ok": false
    },
    "nhl": {
-    "new": 0,
+    "new": 4,
     "ok": true
    },
    "shl": {
