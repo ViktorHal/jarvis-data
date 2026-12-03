@@ -17067,11 +17067,30 @@
    ],
    "sport": "nhl",
    "start": "2026-12-03T01:00:00Z"
+  },
+  {
+   "away": "Jets",
+   "awayAbbrev": "WPG",
+   "ended": "SO",
+   "home": "Mammoth",
+   "homeAbbrev": "UTA",
+   "id": "2026020447",
+   "league": "NHL",
+   "reg": [
+    5,
+    5
+   ],
+   "score": [
+    6,
+    5
+   ],
+   "sport": "nhl",
+   "start": "2026-12-03T02:30:00Z"
   }
  ],
  "meta": {
-  "fetchedAt": "2026-12-03T05:17:17Z",
-  "matches": 87,
+  "fetchedAt": "2026-12-03T06:17:45Z",
+  "matches": 88,
   "note": "settle bets with jarvis/settle.py; football cards = yellow + red as FotMob counts them; goals markets settle on the score after 90 minutes (ended AET/Pen -> needs a manual check)",
   "sources": {
    "fotmob": {
@@ -17079,7 +17098,7 @@
     "ok": false
    },
    "nhl": {
-    "new": 0,
+    "new": 1,
     "ok": true
    },
    "shl": {
