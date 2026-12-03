@@ -1,25 +1,6 @@
 {
  "matches": [
   {
-   "away": "Canucks",
-   "awayAbbrev": "VAN",
-   "ended": "OT",
-   "home": "Bruins",
-   "homeAbbrev": "BOS",
-   "id": "2026020429",
-   "league": "NHL",
-   "reg": [
-    3,
-    3
-   ],
-   "score": [
-    4,
-    3
-   ],
-   "sport": "nhl",
-   "start": "2026-11-29T22:00:00Z"
-  },
-  {
    "away": "Trabzonspor",
    "corners": [
     10,
@@ -2572,6 +2553,23 @@
    "start": "2026-12-03T18:00:00Z"
   },
   {
+   "away": "Djurgårdens IF",
+   "ended": "SO",
+   "home": "IF Björklöven",
+   "id": "2026-12-03-IF Björklöven-Djurgårdens IF",
+   "league": "SHL",
+   "reg": [
+    3,
+    3
+   ],
+   "score": [
+    4,
+    3
+   ],
+   "sport": "shl",
+   "start": "2026-12-03T18:00:00Z"
+  },
+  {
    "away": "Färjestad BK",
    "ended": "REG",
    "home": "Linköping HC",
@@ -2658,7 +2656,7 @@
   }
  ],
  "meta": {
-  "fetchedAt": "2026-12-03T21:17:37Z",
+  "fetchedAt": "2026-12-03T22:18:00Z",
   "matches": 34,
   "note": "settle bets with jarvis/settle.py; football cards = yellow + red as FotMob counts them; goals markets settle on the score after 90 minutes (ended AET/Pen -> needs a manual check)",
   "sources": {
@@ -2671,7 +2669,7 @@
     "ok": true
    },
    "shl": {
-    "games": 6,
+    "games": 7,
     "ok": true
    }
   }

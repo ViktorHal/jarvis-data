@@ -33,10 +33,38 @@
    "time": "19:00"
   },
   {
+   "ag": 3,
    "away": "Djurgårdens IF",
    "date": "2026-12-03",
+   "hg": 4,
    "home": "IF Björklöven",
-   "played": false,
+   "overtime": true,
+   "periods": [
+    [
+     0,
+     3
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "played": true,
+   "reg_ag": 3,
+   "reg_hg": 3,
+   "shootout": true,
    "startUTC": "2026-12-03T18:00:00Z",
    "time": "19:00"
   },
@@ -190,7 +218,7 @@
   }
  ],
  "meta": {
-  "fetchedAt": "2026-12-03T21:17:39Z",
+  "fetchedAt": "2026-12-03T22:18:02Z",
   "source": "https://stats.swehockey.se/ScheduleAndResults/Schedule/20961"
  }
 }
