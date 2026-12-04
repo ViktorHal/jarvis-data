@@ -140,12 +140,9 @@ class Aiming(unittest.TestCase):
         self.assertEqual(got[-1], "Mars - Division 2")      # an unlisted league sits below every measured one
 
 
-class DayAllowance(unittest.TestCase):
-    """A day's allowance, with what an empty hour does not spend rolling forward.
-
-    Not named Budget: a second class of that name would shadow the cap tests above and they would stop
-    running without a word, which is how a cap quietly stops being a cap.
-    """
+class UsageIsolated(unittest.TestCase):
+    """take_credits writes data/oddsapi/usage.json, the real monthly counter. Any test that spends credits
+    must put it back, or the suite edits the record it is meant to protect - conftest.py fails the run for it."""
 
     def setUp(self):
         self.path = os.path.join(common.DATA, "oddsapi", "usage.json")
@@ -157,6 +154,14 @@ class DayAllowance(unittest.TestCase):
                 os.remove(self.path)
         else:
             open(self.path, "w").write(self.saved)
+
+
+class DayAllowance(UsageIsolated):
+    """A day's allowance, with what an empty hour does not spend rolling forward.
+
+    Not named Budget: a second class of that name would shadow the cap tests above and they would stop
+    running without a word, which is how a cap quietly stops being a cap.
+    """
 
     def test_the_three_hours_share_fourteen_credits_a_day(self):
         u, spent = {}, 0
@@ -347,7 +352,7 @@ class BoardWindow(unittest.TestCase):
         self.assertNotIn("weak", [x["selection"] for x in self.A.board_lines([strong, weak, book, posted])])
 
 
-class Scheduling(unittest.TestCase):
+class Scheduling(UsageIsolated):
     """The budget is spent by the clock, not by matching an hour.
 
     The step used to run only in hours 05, 11 and 18 UTC. GitHub runs cron 30-90 minutes late, so on 4 Dec
