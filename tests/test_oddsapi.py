@@ -345,3 +345,43 @@ class BoardWindow(unittest.TestCase):
         keep = self.A.board_lines([strong, weak, book, posted], cap=2)
         self.assertEqual([x["selection"] for x in keep], ["book", "post"])   # by worth, then by probability
         self.assertNotIn("weak", [x["selection"] for x in self.A.board_lines([strong, weak, book, posted])])
+
+
+class Scheduling(unittest.TestCase):
+    """The budget is spent by the clock, not by matching an hour.
+
+    The step used to run only in hours 05, 11 and 18 UTC. GitHub runs cron 30-90 minutes late, so on 4 Dec
+    the 05:15 job started at 06:45, the hour was 06, and the fetch was skipped for the whole day. Over
+    1-4 Dec it spent 3, 8, 6 and 0 credits of the 14 allowed.
+    """
+
+    def test_an_hourly_call_spends_the_whole_day_and_no_more(self):
+        u, spent, hours = {}, 0, []
+        for h in range(5, 23):                      # the cron runs 05:15-22:15 UTC
+            now = datetime(2026, 12, 5, h, 15, tzinfo=timezone.utc)
+            a = min(O.allowance(u, now), O.MAX_LEAGUES)
+            if a:
+                hours.append(h)
+                for _ in range(a):
+                    O.take_credits(u, "2026-12", 1, "2026-12-05")
+                spent += a
+        self.assertEqual(spent, O.DAY)
+        self.assertEqual(u["2026-12-05"], O.DAY)
+        self.assertGreaterEqual(len(hours), 3, "a day needs several fetches: a price is stale after 6 hours")
+        self.assertLessEqual(O.DAY * 31, O.CAP)
+
+    def test_a_late_job_still_fetches(self):
+        # The exact failure of 4 Dec: the 05:15 job starts at 06:45. No hour is special any more.
+        u = {}
+        self.assertGreater(O.allowance(u, datetime(2026, 12, 4, 6, 45, tzinfo=timezone.utc)), 0)
+        self.assertGreater(O.allowance(u, datetime(2026, 12, 4, 7, 30, tzinfo=timezone.utc)), 0)
+
+    def test_the_gap_stops_it_fetching_every_hour(self):
+        self.assertGreaterEqual(O.MIN_GAP_H, 3.0)
+        self.assertLess(O.MIN_GAP_H, 6.0, "a bookmaker price older than BOOK_MAX_AGE_H is ignored anyway")
+
+    def test_hours_between_survives_a_missing_or_broken_timestamp(self):
+        now = datetime(2026, 12, 4, 12, 0, tzinfo=timezone.utc)
+        self.assertIsNone(O._hours_between(None, now))
+        self.assertIsNone(O._hours_between("not a time", now))
+        self.assertAlmostEqual(O._hours_between("2026-12-04T09:00:00Z", now), 3.0, places=3)

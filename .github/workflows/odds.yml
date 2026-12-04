@@ -47,26 +47,22 @@ jobs:
       # the robot's own cap of 450), split 5/4/5 across the three hours with what an hour does not use rolling
       # forward, so it asks for about five leagues a run instead of the two it managed before.
       #
-      # The five scans run at 07:44, 11:44, 13:44, 17:44 and 20:10 Stockholm = 06:44, 10:44, 12:44, 16:44 and
-      # 19:10 UTC, and a book price older than BOOK_MAX_AGE_H (6 h) is ignored. Three fetches cover all five:
-      #   05 UTC -> 06:44 (+1 h) and 10:44 (+5 h)
-      #   11 UTC -> 12:44 (+1 h) and 16:44 (+5 h)
-      #   18 UTC -> 19:10 (+1 h)
-      # The old hours were 10, 16 and 19; 19:15 lands AFTER the 19:10 scan, so the evening scan - the one that
-      # prices the late kick-offs - never saw a bookmaker price. Each fetch also keeps a 25-45 minute margin on
-      # the scan after it, because GitHub runs cron 10-15 minutes late.
+      # This runs EVERY hour and fetch/oddsapi.py decides whether to spend anything: a cumulative allowance by
+      # hour plus a three-hour minimum gap. It used to be gated here on the hour being 05, 11 or 18 UTC, and
+      # GitHub runs cron 30-90 minutes late, so on 4 Dec the 05:15 job started at 06:45 and the step was
+      # skipped for the whole day. Over 1-4 Dec it spent 3, 8, 6 and 0 credits of the 14 allowed - 17 of 450
+      # for the month - and he was offered two bets in five days. A late job now simply fetches when it runs.
       # Without the ODDSAPI_KEY secret the script writes nothing and says so, and everything else carries on.
       - name: bookmaker prices (BetMGM, Svenska Spel)
         continue-on-error: true
         env:
           ODDSAPI_KEY: ${{ secrets.ODDSAPI_KEY }}
         run: |
-          H=$(date -u +%H)
-          if [ "${{ inputs.books }}" = "true" ]; then H=force; fi
-          case "$H" in
-            05|11|18|force) python fetch/oddsapi.py --hours=10 ;;
-            *) echo "not a bookmaker-price hour ($H UTC)" ;;
-          esac
+          if [ "${{ inputs.books }}" = "true" ]; then
+            python fetch/oddsapi.py --hours=10 --max-keys=5     # a run by hand ignores the gap
+          else
+            python fetch/oddsapi.py --hours=10
+          fi
       - name: price every match (data/auto)
         continue-on-error: true
         run: python fetch/autoprice.py

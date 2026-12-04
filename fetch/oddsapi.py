@@ -45,8 +45,20 @@ CAP = 450                     # credits a month; the free plan gives 500
 # The budget is a day's allowance, not a fixed number of leagues per run: 14 credits a day is 420 a month,
 # inside the cap with room for a run by hand. DAY_BUDGET is cumulative by UTC hour, so what an empty hour
 # does not spend rolls forward to the next one instead of being lost.
+#
+# The budget is spent by the clock, NOT by matching an hour. The workflow used to run this step only in hours
+# 05, 11 and 18 UTC, and GitHub runs cron 30-90 minutes late: on 4 Dec the 05:15 job started at 06:45, the
+# hour was 06, and the step was skipped for the whole day. Across 1-4 Dec it spent 3, 8, 6 and 0 credits of
+# the 14 it is allowed - 17 of 450 for the month, four per cent of the budget - which is why he was offered
+# two bets in five days. So the step now runs EVERY hour and these two numbers decide: the cumulative
+# allowance by hour (what an earlier hour leaves unspent rolls forward) and a minimum gap between fetches.
+# Late, early or twice, it spends the day's budget and nothing more.
 DAY = 14
-DAY_BUDGET = {5: 5, 11: 9, 18: 14}      # by the hour the workflow fetches; see .github/workflows/odds.yml
+# Weighted toward the afternoon and evening, where the matches are. With the hourly cron starting at 05:15
+# UTC and a four-hour gap, this lands about four fetches of three to four leagues each: 05:15, 10:15, 15:15
+# and 20:15, every one of them inside BOOK_MAX_AGE_H of the scan that follows it.
+DAY_BUDGET = {6: 3, 11: 7, 16: 11, 21: 14}  # cumulative credits allowed by this hour (UTC)
+MIN_GAP_H = 4.0                         # never fetch again within this many hours of the last fetch
 MAX_LEAGUES = 10                        # a ceiling per run, so one run can never eat a whole day
 BASE = "https://api.the-odds-api.com/v4"
 REGION = "se"                 # the only region with BetMGM and Svenska Spel
@@ -92,6 +104,23 @@ def norm(s):
 
 def _usage_path():
     return os.path.join(common.DATA, "oddsapi", "usage.json")
+
+
+def _hours_between(a, b):
+    """Hours from ISO timestamp a to datetime b, or None if a is missing or unreadable."""
+    try:
+        t = datetime.fromisoformat(str(a).replace("Z", "+00:00"))
+        return (b - t).total_seconds() / 3600
+    except Exception:
+        return None
+
+
+def last_fetch_at():
+    try:
+        with open(os.path.join(common.DATA, "oddsapi", "odds.json"), encoding="utf-8") as f:
+            return (json.load(f).get("meta") or {}).get("fetchedAt")
+    except (OSError, ValueError, AttributeError):
+        return None
 
 
 def load_usage():
@@ -228,6 +257,10 @@ def run(log: Log, now=None, markets="h2h", hours=10, max_keys=None, all_leagues=
         log.fail("oddsapi", "data/auto/board.json", f"no board to aim at: {e}")
         return
     per = len(markets.split(","))
+    gap = _hours_between(last_fetch_at(), now)
+    if max_keys is None and gap is not None and 0 <= gap < MIN_GAP_H:
+        log.ok("oddsapi", BASE, 0, f"last fetch {gap:.1f} h ago, under the {MIN_GAP_H} h gap; nothing fetched")
+        return
     budget = allowance(usage, now)
     room = min(MAX_LEAGUES, budget // per) if max_keys is None else max_keys
     if room < 1:
