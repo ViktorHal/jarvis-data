@@ -52,6 +52,11 @@ jobs:
       # GitHub runs cron 30-90 minutes late, so on 4 Dec the 05:15 job started at 06:45 and the step was
       # skipped for the whole day. Over 1-4 Dec it spent 3, 8, 6 and 0 credits of the 14 allowed - 17 of 450
       # for the month - and he was offered two bets in five days. A late job now simply fetches when it runs.
+      # It reads prices as EARLY as Pinnacle prices the match (48 hours, the board's own horizon), not inside
+      # ten hours of kick-off as it used to: research/early_vs_late.json, on identical matches, puts 8,316
+      # playable lines at +5.82% on a soft bookmaker's opening price against 916 at +0.11% on its closing
+      # price. Nine times the chances and all of the return are in the early price. A league asked for in the
+      # last 20 hours goes to the back of the queue, so the four fetches sweep four sets of leagues.
       # Without the ODDSAPI_KEY secret the script writes nothing and says so, and everything else carries on.
       - name: bookmaker prices (BetMGM, Svenska Spel)
         continue-on-error: true
@@ -59,9 +64,9 @@ jobs:
           ODDSAPI_KEY: ${{ secrets.ODDSAPI_KEY }}
         run: |
           if [ "${{ inputs.books }}" = "true" ]; then
-            python fetch/oddsapi.py --hours=10 --max-keys=5     # a run by hand ignores the gap
+            python fetch/oddsapi.py --max-keys=5     # a run by hand ignores the four-hour gap
           else
-            python fetch/oddsapi.py --hours=10
+            python fetch/oddsapi.py
           fi
       - name: price every match (data/auto)
         continue-on-error: true

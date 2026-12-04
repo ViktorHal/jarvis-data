@@ -390,3 +390,48 @@ class Scheduling(UsageIsolated):
         self.assertIsNone(O._hours_between(None, now))
         self.assertIsNone(O._hours_between("not a time", now))
         self.assertAlmostEqual(O._hours_between("2026-12-04T09:00:00Z", now), 3.0, places=3)
+
+
+class EarlyPrices(UsageIsolated):
+    """The feed must read prices early, and sweep leagues rather than re-read one.
+
+    research/early_vs_late.json, identical matches and the same sharp reference: a soft bookmaker's OPENING
+    price beat the sharp fair price by 3% on 8,316 lines and returned +5.82%; its CLOSING price did so on 916
+    lines and returned +0.11%. The feed used to look only ten hours ahead, which is the closing case.
+    """
+
+    @staticmethod
+    def board(hours_ahead=(3, 30, 44)):
+        now = datetime.now(timezone.utc)
+        iso = lambda h: (now + timedelta(hours=h)).strftime("%Y-%m-%dT%H:%M:%SZ")
+        return {"products": [], "matches": [
+            {"id": "a", "league": "Greece - Super League", "start": iso(hours_ahead[0])},
+            {"id": "b", "league": "Netherlands - Eredivisie", "start": iso(hours_ahead[1])},
+            {"id": "c", "league": "Belgium - Pro League", "start": iso(hours_ahead[2])}]}
+
+    def test_the_default_horizon_reaches_two_days_not_ten_hours(self):
+        import inspect
+        self.assertEqual(inspect.signature(O.run).parameters["hours"].default, 48)
+        got = O.leagues_wanted(self.board(), datetime.now(timezone.utc), 48)
+        self.assertEqual(len(got), 3, "a match two days out must be reachable; its price is the generous one")
+        self.assertNotIn("Belgium - Pro League", O.leagues_wanted(self.board(), datetime.now(timezone.utc), 10))
+
+    def test_a_league_asked_for_recently_goes_to_the_back(self):
+        now = datetime.now(timezone.utc)
+        fresh = (now - timedelta(hours=1)).strftime("%Y-%m-%dT%H:%M:%SZ")
+        # Greece has the best measured edge and would lead; asked an hour ago, it waits its turn instead.
+        got = O.leagues_wanted(self.board(), now, 48, seen={"Greece - Super League": fresh})
+        self.assertEqual(got[-1], "Greece - Super League")
+        self.assertEqual(got[0], "Netherlands - Eredivisie")
+
+    def test_a_league_asked_for_long_ago_is_eligible_again(self):
+        now = datetime.now(timezone.utc)
+        old = (now - timedelta(hours=O.ROTATE_H + 2)).strftime("%Y-%m-%dT%H:%M:%SZ")
+        got = O.leagues_wanted(self.board(), now, 48, seen={"Greece - Super League": old})
+        self.assertEqual(got[0], "Greece - Super League")
+
+    def test_rotation_state_survives_a_missing_or_broken_file(self):
+        now = datetime.now(timezone.utc)
+        for bad in ({}, {"Greece - Super League": None}, {"Greece - Super League": "nonsense"}):
+            got = O.leagues_wanted(self.board(), now, 48, seen=bad)
+            self.assertEqual(len(got), 3)

@@ -175,8 +175,36 @@ def sport_keys(log):
         return []
 
 
-def leagues_wanted(board, now, hours, market_only=True):
-    """The leagues of the products the scan could actually post, soonest first."""
+ROTATE_H = 20           # a league asked for this recently goes to the back: sweep new matches, not the same
+
+
+def load_seen():
+    """{league: when it was last asked for}. Rotation state, so successive fetches cover DIFFERENT leagues."""
+    try:
+        with open(os.path.join(common.DATA, "oddsapi", "asked.json"), encoding="utf-8") as f:
+            return json.load(f)
+    except (OSError, ValueError):
+        return {}
+
+
+def leagues_wanted(board, now, hours, market_only=True, seen=None):
+    """The leagues worth asking for, best first.
+
+    `hours` is deliberately long (48 by default, the board's own horizon). It used to be 10, which meant the
+    feed only ever read prices inside ten hours of kick-off - and research/early_vs_late.json shows that is
+    the one moment with no edge in it: a soft bookmaker's opening price beat the sharp fair price on 8,316
+    lines at +5.82%, its closing price on 916 lines at +0.11%. Nine times the chances and all of the return
+    sit in the early price, so the feed now looks as far ahead as Pinnacle prices the match.
+
+    `seen` is the rotation state from load_seen(): a league asked for within ROTATE_H goes to the back, so
+    four fetches a day sweep four sets of leagues instead of re-reading the busiest one.
+    """
+    seen = seen or {}
+
+    def stale(league):
+        age = _hours_between(seen.get(league), now)
+        return 1 if (age is not None and 0 <= age < ROTATE_H) else 0
+
     out = []
     starts = {m.get("id"): m.get("start") for m in board.get("matches") or []}
     lg = {m.get("id"): m.get("league") for m in board.get("matches") or []}
@@ -189,6 +217,7 @@ def leagues_wanted(board, now, hours, market_only=True):
             s = starts.get(mid) or p.get("start")
             if mid and s and s <= horizon and lg.get(mid) and lg[mid] not in out:
                 out.append(lg[mid])
+    out.sort(key=stale)                 # a league already priced in the last ROTATE_H hours waits its turn
     # Then every other league with a match in the window, the busiest first, to fill the day's remaining
     # allowance: a league Jarvis has no price for is a league it cannot find a bet in at all, and the measured
     # edge is largest exactly in the leagues it would otherwise never ask about (where_is_the_edge.json).
@@ -197,7 +226,8 @@ def leagues_wanted(board, now, hours, market_only=True):
         s2, l2 = m.get("start"), m.get("league")
         if l2 and l2 not in out and s2 and s2 <= horizon:
             rest[l2] = rest.get(l2, 0) + 1
-    return out + [l for l, _ in sorted(rest.items(), key=lambda kv: (-LEAGUE_CLV.get(kv[0], 7.0), -kv[1]))]
+    return out + [l for l, _ in sorted(rest.items(),
+                                       key=lambda kv: (stale(kv[0]), -LEAGUE_CLV.get(kv[0], 7.0), -kv[1]))]
 
 
 def match_key(league, sports):
@@ -244,7 +274,7 @@ def parse_event(ev):
     return out if out["books"] else None
 
 
-def run(log: Log, now=None, markets="h2h", hours=10, max_keys=None, all_leagues=False):
+def run(log: Log, now=None, markets="h2h", hours=48, max_keys=None, all_leagues=False):
     if not os.environ.get("ODDSAPI_KEY"):
         log.fail("oddsapi", "the-odds-api.com", "no ODDSAPI_KEY secret; set it and this runs by itself")
         return
@@ -269,15 +299,23 @@ def run(log: Log, now=None, markets="h2h", hours=10, max_keys=None, all_leagues=
     sports = sport_keys(log)
     if not sports:
         return
-    want = leagues_wanted(board, now, hours) if not all_leagues else list(LEAGUE_HINT)
-    keys, seen = [], set()
+    seen = load_seen()
+    want = leagues_wanted(board, now, hours, seen=seen) if not all_leagues else list(LEAGUE_HINT)
+    keys, dedup = [], set()
     for lg in want:
         k = match_key(lg, sports)
-        if k and k not in seen:
-            seen.add(k)
+        if k and k not in dedup:
+            dedup.add(k)
             keys.append((lg, k))
         if len(keys) >= room:
             break
+    asked_at = now.strftime("%Y-%m-%dT%H:%M:%SZ")
+    if keys:                            # remember the rotation before the requests, so a crash still rotates
+        for lg, _ in keys:
+            seen[lg] = asked_at
+        for lg in [l for l, t in seen.items() if (_hours_between(t, now) or 0) > 24 * 14]:
+            seen.pop(lg, None)
+        write_json("oddsapi/asked.json", seen)
     if not keys:
         log.ok("oddsapi", BASE, 0, f"nothing to price in the next {hours} h")
         write_json("oddsapi/odds.json", {"meta": {"fetchedAt": now_iso(), "events": 0, "keys": [],
@@ -285,7 +323,7 @@ def run(log: Log, now=None, markets="h2h", hours=10, max_keys=None, all_leagues=
                                                   "note": "no market-priced product inside the window"},
                                          "events": []})
         return
-    events, calls, remaining, seen = [], [], None, set()
+    events, calls, remaining, books_seen = [], [], None, set()
     for lg, k in keys:
         if not take_credits(usage, month, per, now.strftime("%Y-%m-%d")):
             log.fail("oddsapi", f"{BASE}/sports/{k}/odds", f"monthly cap {CAP} reached; no request made")
@@ -305,7 +343,7 @@ def run(log: Log, now=None, markets="h2h", hours=10, max_keys=None, all_leagues=
         for e in js:                      # every key the region returned, kept or not: a wrong filter in
             for b in (e.get("bookmakers") or []):   # WANT_BOOKS silently drops a book, so it must be visible
                 if b.get("key"):
-                    seen.add(b["key"])
+                    books_seen.add(b["key"])
         got = [p for p in (parse_event(e) for e in js) if p]
         for g in got:
             g["league"] = lg
@@ -317,9 +355,9 @@ def run(log: Log, now=None, markets="h2h", hours=10, max_keys=None, all_leagues=
                  "keys": [k for _, k in keys], "calls": calls, "creditsThisMonth": usage.get(month, 0),
                  "creditsToday": usage.get(now.strftime("%Y-%m-%d"), 0), "allowanceThisRun": budget,
                  "leaguesAsked": len(keys), "leaguesWanted": len(want), "day": DAY,
-                 "cap": CAP, "books": list(WANT_BOOKS), "booksSeen": sorted(seen),
-                 "booksDropped": sorted(b for b in seen if b not in WANT_BOOKS),
-                 "hisBooks": [b for b in HIS_BOOKS if b in seen],
+                 "cap": CAP, "books": list(WANT_BOOKS), "booksSeen": sorted(books_seen),
+                 "booksDropped": sorted(b for b in books_seen if b not in WANT_BOOKS),
+                 "hisBooks": [b for b in HIS_BOOKS if b in books_seen],
                  "note": "prices exactly as the-odds-api.com returned them, in its own team names"},
         "events": events})
     log.ok("oddsapi", BASE, len(events), f"{usage.get(month, 0)}/{CAP} credits used this month")
