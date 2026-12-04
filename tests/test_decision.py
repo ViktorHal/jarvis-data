@@ -1285,12 +1285,29 @@ def test_314_a_price_below_fair_is_what_actually_ruins_a_short_bet():
     assert not [w for w in r["v1"]["why"] if "floor" in w]
 
 
-def test_314_long_odds_are_refused_because_no_edge_was_measured_there():
-    m = _314_match(book_price=6.0, pinnacle=(5.5, 4.0, 1.6))
+def test_314_past_fair_6_nothing_is_offered_at_any_overlay():
+    # Above fair 6 every cell of research/overlay_bands.json sits inside a standard error of 17-22 points:
+    # there is nothing to measure, so a generous price proves nothing. Willem II at 14.0 against a fair 12.2
+    # on 4 Dec is this case, a +14.8% overlay and still refused.
+    m = _314_match(book_price=14.0, pinnacle=(12.0, 6.0, 1.3))
     r = _314_row(m)
-    assert 1 / (r["prob"] / 100) > 3.5
+    assert 1 / (r["prob"] / 100) > 6
     assert not r["v1"]["post"]
-    assert [w for w in r["v1"]["why"] if "longer than 3.5" in w], r["v1"]["why"]
+    assert [w for w in r["v1"]["why"] if "longer than 6" in w], r["v1"]["why"]
+
+
+def test_314_between_fair_3_5_and_6_a_small_overlay_is_refused_and_a_big_one_is_taken():
+    # The ladder. fair 3.5-6 with a 3-7% overlay returned -11.2% over 1,145 bets, the worst cell measured;
+    # the same band with a 12%+ overlay returned +24.1% over 524. The Monza draw of 4 Dec - 5.1 against a
+    # fair 4.9, a 4% overlay - is the losing cell, and stays refused.
+    small = _314_row(_314_match(book_price=5.1, pinnacle=(4.75, 4.0, 1.75)))
+    fair = 1 / (small["prob"] / 100)
+    assert 3.5 < fair <= 6
+    assert not small["v1"]["post"]
+    assert [w for w in small["v1"]["why"] if "12% is required" in w], small["v1"]["why"]
+
+    big = _314_row(_314_match(book_price=round(fair * 1.16, 2), pinnacle=(4.75, 4.0, 1.75)))
+    assert big["v1"]["post"], big["v1"]["why"]
 
 
 def test_314_no_product_ever_asks_him_to_check_a_price():
@@ -1310,4 +1327,5 @@ def test_314_the_window_matches_the_measured_research():
     vo = CFG_314["verifiedOnly"]
     assert vo["on"] is True
     assert vo["minOdds"] == 1.20          # a no-evidence boundary: the history holds 3 bets below it
-    assert vo["maxFair"] == 3.50          # above fair 3.5 the measured return is flat
+    assert vo["maxFair"] == 6.0           # past fair 6 the sharp price is too thin to measure against
+    assert vo["bands"] == [[3.5, 0.03], [6.0, 0.12]]   # the required overlay grows with the price

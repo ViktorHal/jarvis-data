@@ -163,7 +163,24 @@ DEFAULT_CONFIG = {
     # 1.20 is kept as a no-evidence boundary, not a measured one: below it the history holds 3 bets, and one
     # loss there needs ten wins to repair. The ceiling of 3.50 stands, because above it the return is
     # indistinguishable from zero.
-    "verifiedOnly": {"on": True, "minOdds": 1.20, "maxFair": 3.50},
+    # THE CEILING IS A LADDER, NOT A WALL (30 Nov -> 4 Dec 2026). It began as a flat refusal above fair 3.50,
+    # from two coarse buckets where the return above 3.50 could not be told from zero. On 4 Dec the board had
+    # 57 lines priced by his own bookmakers, three cleared the 3% cushion, and the ceiling refused all three -
+    # the only bets of the day. research/overlay_bands.json splits the same history by fair price AND by how
+    # far the soft price sits above fair, which the coarse buckets could not:
+    #     fair 1.2-3.5   over 3-7%   3,188 bets   +6.2%  (t 2.67)
+    #     fair 1.2-3.5   over 7-12%  1,311 bets   +7.9%  (t 2.17)
+    #     fair 1.2-3.5   over 12%+     749 bets  +24.5%  (t 4.48)
+    #     fair 3.5-6     over 3-7%   1,145 bets  -11.2%  (t -2.14)   <- the worst cell there is
+    #     fair 3.5-6     over 7-12%    611 bets   +1.6%  (t 0.20)
+    #     fair 3.5-6     over 12%+     524 bets  +24.1%  (t 2.40)
+    #     fair 6+        every band              nothing measurable, standard errors of 17-22 points
+    # So the required overlay GROWS with the price: 3% up to fair 3.5, 12% from 3.5 to 6, and above fair 6
+    # nothing is offered, because there the sharp price itself is thin and "fair" cannot be trusted. A
+    # generous price on an outsider is a different bet from a generous price on a near coin-flip, and a flat
+    # ceiling could not tell them apart. All three lines of 4 Dec stay refused, correctly: the Monza draw at
+    # 5.1 against a fair 4.9 is a 4% overlay at fair 3.5-6, the losing cell.
+    "verifiedOnly": {"on": True, "minOdds": 1.20, "maxFair": 6.0, "bands": [[3.5, 0.03], [6.0, 0.12]]},
     # 3.11 THE MOVEMENT EXCEPTION (owner, 28 Nov 2026: "choose for yourself about the margin; think that he should
     # make money"). Jarvis' standing rule is a 3% cushion over fair - a price that is positive expected value by
     # the market's own reckoning. On lines the market is MOVING toward, that cushion costs more than it earns:
@@ -879,8 +896,15 @@ def process_match(m, statuses, now, cfg):
                 msg = "price: no price from his own bookmakers, so nothing to offer"
             elif odds is not None and odds < vo.get("minOdds", 1.2):
                 msg = f"price: {odds} is below the {vo.get('minOdds', 1.2)} floor (no evidence that far down)"
-            elif p > 0 and 1 / p > vo.get("maxFair", 3.5):
-                msg = f"price: fair {round(1 / p, 2)} is longer than {vo.get('maxFair', 3.5)} (no measured edge)"
+            elif p > 0 and 1 / p > vo.get("maxFair", 6.0):
+                msg = (f"price: fair {round(1 / p, 2)} is longer than {vo.get('maxFair', 6.0)} - the sharp "
+                       f"price is thin that far out, so there is nothing to measure an edge against")
+            elif p > 0 and odds is not None:
+                fair = 1 / p
+                need = next((o for cap, o in vo.get("bands") or [] if fair <= cap), None)
+                if need is not None and odds < fair * (1 + need):
+                    msg = (f"price: {odds} is only {round(100 * (odds / fair - 1), 1)}% over the fair {round(fair, 2)}; "
+                           f"at that price {round(100 * need)}% is required (research/overlay_bands.json)")
             if msg:
                 ok1, ok2, why1, why2 = False, False, why1 + [msg], why2 + [msg]
         age = odds_age_minutes(odds_at.get(k), now) if k in odds_at else None
