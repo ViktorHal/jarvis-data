@@ -8364,14 +8364,179 @@
     }
    ],
    "time": "15:15"
+  },
+  {
+   "away": "Luleå HF",
+   "codes": [
+    "IFB",
+    "LHF"
+   ],
+   "date": "2026-12-05",
+   "final": [
+    2,
+    1
+   ],
+   "goalies": [
+    [
+     "IFB",
+     "Tuohimaa, Frans",
+     38,
+     39
+    ],
+    [
+     "LHF",
+     "Lassinantti, Joel",
+     28,
+     30
+    ]
+   ],
+   "goals": [
+    2,
+    1
+   ],
+   "home": "IF Björklöven",
+   "id": "1110089",
+   "overtime": true,
+   "reg": [
+    1,
+    1
+   ],
+   "shootout": false,
+   "shots": [
+    30,
+    39
+   ],
+   "starters": [
+    {
+     "name": "Tuohimaa, Frans",
+     "saves": 38,
+     "shotsAgainst": 39
+    },
+    {
+     "name": "Lassinantti, Joel",
+     "saves": 28,
+     "shotsAgainst": 30
+    }
+   ],
+   "time": "15:15"
+  },
+  {
+   "away": "Frölunda HC",
+   "codes": [
+    "SKE",
+    "FRÖ"
+   ],
+   "date": "2026-12-05",
+   "final": [
+    3,
+    2
+   ],
+   "goalies": [
+    [
+     "SKE",
+     "Mann, Strauss",
+     15,
+     17
+    ],
+    [
+     "FRÖ",
+     "Normann, Tobias",
+     29,
+     32
+    ]
+   ],
+   "goals": [
+    3,
+    2
+   ],
+   "home": "Skellefteå AIK",
+   "id": "1110090",
+   "overtime": false,
+   "reg": [
+    3,
+    2
+   ],
+   "shootout": false,
+   "shots": [
+    32,
+    17
+   ],
+   "starters": [
+    {
+     "name": "Mann, Strauss",
+     "saves": 15,
+     "shotsAgainst": 17
+    },
+    {
+     "name": "Normann, Tobias",
+     "saves": 29,
+     "shotsAgainst": 32
+    }
+   ],
+   "time": "15:15"
+  },
+  {
+   "away": "IF Malmö Redhawks",
+   "codes": [
+    "ÖHK",
+    "MIF"
+   ],
+   "date": "2026-12-05",
+   "final": [
+    1,
+    2
+   ],
+   "goalies": [
+    [
+     "ÖHK",
+     "Larsson, Filip",
+     22,
+     24
+    ],
+    [
+     "MIF",
+     "Blomgren, Oskar",
+     25,
+     26
+    ]
+   ],
+   "goals": [
+    1,
+    1
+   ],
+   "home": "Örebro HK",
+   "id": "1110091",
+   "overtime": true,
+   "reg": [
+    1,
+    1
+   ],
+   "shootout": true,
+   "shots": [
+    26,
+    23
+   ],
+   "starters": [
+    {
+     "name": "Larsson, Filip",
+     "saves": 22,
+     "shotsAgainst": 23
+    },
+    {
+     "name": "Blomgren, Oskar",
+     "saves": 25,
+     "shotsAgainst": 26
+    }
+   ],
+   "time": "15:15"
   }
  ],
  "meta": {
-  "fetchedAt": "2026-12-05T16:32:09Z",
-  "fetchedThisRun": 1,
-  "games": 151,
+  "fetchedAt": "2026-12-05T18:51:13Z",
+  "fetchedThisRun": 3,
+  "games": 154,
   "note": "shots/goals incl. overtime, excl. shootout; starters = GK In at 00:00",
-  "played": 151,
+  "played": 154,
   "season": "2026/27",
   "series": "20961",
   "source": "https://stats.swehockey.se/Game/Events/<id>"
