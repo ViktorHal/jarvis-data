@@ -1,25 +1,6 @@
 {
  "matches": [
   {
-   "away": "Canadiens",
-   "awayAbbrev": "MTL",
-   "ended": "OT",
-   "home": "Mammoth",
-   "homeAbbrev": "UTA",
-   "id": "2026020435",
-   "league": "NHL",
-   "reg": [
-    0,
-    0
-   ],
-   "score": [
-    1,
-    0
-   ],
-   "sport": "nhl",
-   "start": "2026-12-01T02:30:00Z"
-  },
-  {
    "away": "Flames",
    "awayAbbrev": "CGY",
    "ended": "REG",
@@ -593,10 +574,29 @@
    ],
    "sport": "nhl",
    "start": "2026-12-04T03:00:00Z"
+  },
+  {
+   "away": "Sharks",
+   "awayAbbrev": "SJS",
+   "ended": "REG",
+   "home": "Islanders",
+   "homeAbbrev": "NYI",
+   "id": "2026020460",
+   "league": "NHL",
+   "reg": [
+    2,
+    3
+   ],
+   "score": [
+    2,
+    3
+   ],
+   "sport": "nhl",
+   "start": "2026-12-05T00:00:00Z"
   }
  ],
  "meta": {
-  "fetchedAt": "2026-12-05T02:16:45Z",
+  "fetchedAt": "2026-12-05T03:17:05Z",
   "matches": 32,
   "note": "settle bets with jarvis/settle.py; football cards = yellow + red as FotMob counts them; goals markets settle on the score after 90 minutes (ended AET/Pen -> needs a manual check)",
   "sources": {
@@ -605,7 +605,7 @@
     "ok": false
    },
    "nhl": {
-    "new": 0,
+    "new": 1,
     "ok": true
    },
    "shl": {
