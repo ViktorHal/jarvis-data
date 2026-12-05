@@ -8529,14 +8529,179 @@
     }
    ],
    "time": "15:15"
+  },
+  {
+   "away": "HV 71",
+   "codes": [
+    "FBK",
+    "HV71"
+   ],
+   "date": "2026-12-05",
+   "final": [
+    5,
+    2
+   ],
+   "goalies": [
+    [
+     "FBK",
+     "Larmi, Emil",
+     16,
+     18
+    ],
+    [
+     "HV71",
+     "Sandström, Felix",
+     29,
+     33
+    ]
+   ],
+   "goals": [
+    5,
+    2
+   ],
+   "home": "Färjestad BK",
+   "id": "1110092",
+   "overtime": false,
+   "reg": [
+    5,
+    2
+   ],
+   "shootout": false,
+   "shots": [
+    34,
+    18
+   ],
+   "starters": [
+    {
+     "name": "Larmi, Emil",
+     "saves": 16,
+     "shotsAgainst": 18
+    },
+    {
+     "name": "Sandström, Felix",
+     "saves": 29,
+     "shotsAgainst": 34
+    }
+   ],
+   "time": "18:00"
+  },
+  {
+   "away": "Brynäs IF",
+   "codes": [
+    "RBK",
+    "BIF"
+   ],
+   "date": "2026-12-05",
+   "final": [
+    4,
+    1
+   ],
+   "goalies": [
+    [
+     "RBK",
+     "Holm, Arvid",
+     23,
+     24
+    ],
+    [
+     "BIF",
+     "Källgren, Erik",
+     25,
+     28
+    ]
+   ],
+   "goals": [
+    4,
+    1
+   ],
+   "home": "Rögle BK",
+   "id": "1110093",
+   "overtime": false,
+   "reg": [
+    4,
+    1
+   ],
+   "shootout": false,
+   "shots": [
+    29,
+    24
+   ],
+   "starters": [
+    {
+     "name": "Holm, Arvid",
+     "saves": 23,
+     "shotsAgainst": 24
+    },
+    {
+     "name": "Källgren, Erik",
+     "saves": 25,
+     "shotsAgainst": 29
+    }
+   ],
+   "time": "18:00"
+  },
+  {
+   "away": "Linköping HC",
+   "codes": [
+    "VÄX",
+    "LHC"
+   ],
+   "date": "2026-12-05",
+   "final": [
+    4,
+    3
+   ],
+   "goalies": [
+    [
+     "VÄX",
+     "Åhman, Adam",
+     26,
+     29
+    ],
+    [
+     "LHC",
+     "Ignatjew, Waltteri",
+     18,
+     22
+    ]
+   ],
+   "goals": [
+    4,
+    3
+   ],
+   "home": "Växjö Lakers HC",
+   "id": "1110094",
+   "overtime": true,
+   "reg": [
+    3,
+    3
+   ],
+   "shootout": false,
+   "shots": [
+    22,
+    29
+   ],
+   "starters": [
+    {
+     "name": "Åhman, Adam",
+     "saves": 26,
+     "shotsAgainst": 29
+    },
+    {
+     "name": "Ignatjew, Waltteri",
+     "saves": 18,
+     "shotsAgainst": 22
+    }
+   ],
+   "time": "18:00"
   }
  ],
  "meta": {
-  "fetchedAt": "2026-12-05T18:51:13Z",
+  "fetchedAt": "2026-12-05T22:45:26Z",
   "fetchedThisRun": 3,
-  "games": 154,
+  "games": 157,
   "note": "shots/goals incl. overtime, excl. shootout; starters = GK In at 00:00",
-  "played": 154,
+  "played": 157,
   "season": "2026/27",
   "series": "20961",
   "source": "https://stats.swehockey.se/Game/Events/<id>"
