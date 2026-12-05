@@ -8309,14 +8309,69 @@
     }
    ],
    "time": "19:00"
+  },
+  {
+   "away": "Timrå IK",
+   "codes": [
+    "DIF",
+    "TIK"
+   ],
+   "date": "2026-12-05",
+   "final": [
+    2,
+    1
+   ],
+   "goalies": [
+    [
+     "DIF",
+     "Hellberg, Magnus",
+     27,
+     28
+    ],
+    [
+     "TIK",
+     "Johansson, Jacob",
+     13,
+     15
+    ]
+   ],
+   "goals": [
+    2,
+    1
+   ],
+   "home": "Djurgårdens IF",
+   "id": "1110088",
+   "overtime": false,
+   "reg": [
+    2,
+    1
+   ],
+   "shootout": false,
+   "shots": [
+    15,
+    28
+   ],
+   "starters": [
+    {
+     "name": "Hellberg, Magnus",
+     "saves": 27,
+     "shotsAgainst": 28
+    },
+    {
+     "name": "Johansson, Jacob",
+     "saves": 13,
+     "shotsAgainst": 15
+    }
+   ],
+   "time": "15:15"
   }
  ],
  "meta": {
-  "fetchedAt": "2026-12-05T13:31:33Z",
-  "fetchedThisRun": 0,
-  "games": 150,
+  "fetchedAt": "2026-12-05T16:32:09Z",
+  "fetchedThisRun": 1,
+  "games": 151,
   "note": "shots/goals incl. overtime, excl. shootout; starters = GK In at 00:00",
-  "played": 150,
+  "played": 151,
   "season": "2026/27",
   "series": "20961",
   "source": "https://stats.swehockey.se/Game/Events/<id>"

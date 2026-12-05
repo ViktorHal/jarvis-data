@@ -1,10 +1,30 @@
 {
  "games": [
   {
+   "ag": 1,
    "away": "Timrå IK",
    "date": "2026-12-05",
+   "hg": 2,
    "home": "Djurgårdens IF",
-   "played": false,
+   "overtime": false,
+   "periods": [
+    [
+     2,
+     1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "played": true,
+   "reg_ag": 1,
+   "reg_hg": 2,
+   "shootout": false,
    "startUTC": "2026-12-05T14:15:00Z",
    "time": "15:15"
   },
@@ -58,7 +78,7 @@
   }
  ],
  "meta": {
-  "fetchedAt": "2026-12-05T16:17:37Z",
+  "fetchedAt": "2026-12-05T16:32:06Z",
   "source": "https://stats.swehockey.se/ScheduleAndResults/Schedule/20961"
  }
 }
