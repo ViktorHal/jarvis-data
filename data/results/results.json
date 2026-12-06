@@ -1,63 +1,6 @@
 {
  "matches": [
   {
-   "away": "Stars",
-   "awayAbbrev": "DAL",
-   "ended": "REG",
-   "home": "Kraken",
-   "homeAbbrev": "SEA",
-   "id": "2026020442",
-   "league": "NHL",
-   "reg": [
-    2,
-    4
-   ],
-   "score": [
-    2,
-    4
-   ],
-   "sport": "nhl",
-   "start": "2026-12-02T02:40:00Z"
-  },
-  {
-   "away": "Wild",
-   "awayAbbrev": "MIN",
-   "ended": "OT",
-   "home": "Ducks",
-   "homeAbbrev": "ANA",
-   "id": "2026020443",
-   "league": "NHL",
-   "reg": [
-    4,
-    4
-   ],
-   "score": [
-    4,
-    5
-   ],
-   "sport": "nhl",
-   "start": "2026-12-02T03:00:00Z"
-  },
-  {
-   "away": "Golden Knights",
-   "awayAbbrev": "VGK",
-   "ended": "SO",
-   "home": "Kings",
-   "homeAbbrev": "LAK",
-   "id": "2026020444",
-   "league": "NHL",
-   "reg": [
-    3,
-    3
-   ],
-   "score": [
-    4,
-    3
-   ],
-   "sport": "nhl",
-   "start": "2026-12-02T03:00:00Z"
-  },
-  {
    "away": "Lightning",
    "awayAbbrev": "TBL",
    "ended": "REG",
@@ -750,11 +693,87 @@
    ],
    "sport": "nhl",
    "start": "2026-12-05T20:30:00Z"
+  },
+  {
+   "away": "Lightning",
+   "awayAbbrev": "TBL",
+   "ended": "REG",
+   "home": "Senators",
+   "homeAbbrev": "OTT",
+   "id": "2026020469",
+   "league": "NHL",
+   "reg": [
+    4,
+    0
+   ],
+   "score": [
+    4,
+    0
+   ],
+   "sport": "nhl",
+   "start": "2026-12-06T00:00:00Z"
+  },
+  {
+   "away": "Avalanche",
+   "awayAbbrev": "COL",
+   "ended": "OT",
+   "home": "Rangers",
+   "homeAbbrev": "NYR",
+   "id": "2026020470",
+   "league": "NHL",
+   "reg": [
+    3,
+    3
+   ],
+   "score": [
+    3,
+    4
+   ],
+   "sport": "nhl",
+   "start": "2026-12-06T00:00:00Z"
+  },
+  {
+   "away": "Maple Leafs",
+   "awayAbbrev": "TOR",
+   "ended": "OT",
+   "home": "Hurricanes",
+   "homeAbbrev": "CAR",
+   "id": "2026020471",
+   "league": "NHL",
+   "reg": [
+    3,
+    3
+   ],
+   "score": [
+    4,
+    3
+   ],
+   "sport": "nhl",
+   "start": "2026-12-06T00:00:00Z"
+  },
+  {
+   "away": "Jets",
+   "awayAbbrev": "WPG",
+   "ended": "REG",
+   "home": "Golden Knights",
+   "homeAbbrev": "VGK",
+   "id": "2026020472",
+   "league": "NHL",
+   "reg": [
+    3,
+    2
+   ],
+   "score": [
+    3,
+    2
+   ],
+   "sport": "nhl",
+   "start": "2026-12-06T00:00:00Z"
   }
  ],
  "meta": {
-  "fetchedAt": "2026-12-06T02:17:35Z",
-  "matches": 41,
+  "fetchedAt": "2026-12-06T03:18:03Z",
+  "matches": 42,
   "note": "settle bets with jarvis/settle.py; football cards = yellow + red as FotMob counts them; goals markets settle on the score after 90 minutes (ended AET/Pen -> needs a manual check)",
   "sources": {
    "fotmob": {
@@ -762,7 +781,7 @@
     "ok": false
    },
    "nhl": {
-    "new": 0,
+    "new": 4,
     "ok": true
    },
    "shl": {
