@@ -764,11 +764,30 @@
    ],
    "sport": "nhl",
    "start": "2026-12-07T01:00:00Z"
+  },
+  {
+   "away": "Avalanche",
+   "awayAbbrev": "COL",
+   "ended": "SO",
+   "home": "Islanders",
+   "homeAbbrev": "NYI",
+   "id": "2026020482",
+   "league": "NHL",
+   "reg": [
+    1,
+    1
+   ],
+   "score": [
+    1,
+    2
+   ],
+   "sport": "nhl",
+   "start": "2026-12-07T18:00:00Z"
   }
  ],
  "meta": {
-  "fetchedAt": "2026-12-07T20:18:15Z",
-  "matches": 41,
+  "fetchedAt": "2026-12-07T21:16:48Z",
+  "matches": 42,
   "note": "settle bets with jarvis/settle.py; football cards = yellow + red as FotMob counts them; goals markets settle on the score after 90 minutes (ended AET/Pen -> needs a manual check)",
   "sources": {
    "fotmob": {
@@ -776,7 +795,7 @@
     "ok": false
    },
    "nhl": {
-    "new": 0,
+    "new": 1,
     "ok": true
    },
    "shl": {
