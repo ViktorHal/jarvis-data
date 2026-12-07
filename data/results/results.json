@@ -845,11 +845,49 @@
    ],
    "sport": "nhl",
    "start": "2026-12-07T00:00:00Z"
+  },
+  {
+   "away": "Jets",
+   "awayAbbrev": "WPG",
+   "ended": "REG",
+   "home": "Ducks",
+   "homeAbbrev": "ANA",
+   "id": "2026020480",
+   "league": "NHL",
+   "reg": [
+    4,
+    3
+   ],
+   "score": [
+    4,
+    3
+   ],
+   "sport": "nhl",
+   "start": "2026-12-07T01:00:00Z"
+  },
+  {
+   "away": "Sabres",
+   "awayAbbrev": "BUF",
+   "ended": "REG",
+   "home": "Kraken",
+   "homeAbbrev": "SEA",
+   "id": "2026020481",
+   "league": "NHL",
+   "reg": [
+    5,
+    3
+   ],
+   "score": [
+    5,
+    3
+   ],
+   "sport": "nhl",
+   "start": "2026-12-07T01:00:00Z"
   }
  ],
  "meta": {
-  "fetchedAt": "2026-12-07T03:20:40Z",
-  "matches": 46,
+  "fetchedAt": "2026-12-07T04:17:06Z",
+  "matches": 48,
   "note": "settle bets with jarvis/settle.py; football cards = yellow + red as FotMob counts them; goals markets settle on the score after 90 minutes (ended AET/Pen -> needs a manual check)",
   "sources": {
    "fotmob": {
@@ -857,7 +895,7 @@
     "ok": false
    },
    "nhl": {
-    "new": 0,
+    "new": 2,
     "ok": true
    },
    "shl": {
