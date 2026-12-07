@@ -1,12 +1,20 @@
 {
  "meta": {
-  "fetchedAt": "2026-12-07T10:31:47Z",
+  "fetchedAt": "2026-12-07T15:46:14Z",
   "minGames": 5,
   "rows": 807,
   "season": "2026-27",
   "source": "https://api.nhle.com/stats/rest/en/skater/summary?limit=100&start=0&cayenneExp=seasonId%3D20262027%20and%20gameTypeId%3D2"
  },
  "skaters": {
+  "A.J. Greer": {
+   "gp": 14,
+   "points_pg": 0.42857,
+   "pos": "L",
+   "shots_pg": 1.714,
+   "team": "ANA",
+   "toi_pg_sec": 732.7857
+  },
   "Aaron Ekblad": {
    "gp": 28,
    "points_pg": 0.39285,
@@ -55,13 +63,13 @@
    "team": "CBJ",
    "toi_pg_sec": 1206.9629
   },
-  "Adam Fox": {
-   "gp": 28,
-   "points_pg": 1.07142,
-   "pos": "D",
-   "shots_pg": 1.536,
-   "team": "NYR",
-   "toi_pg_sec": 1368.0714
+  "Adam Gaudette": {
+   "gp": 17,
+   "points_pg": 0.29411,
+   "pos": "R",
+   "shots_pg": 0.941,
+   "team": "SJS",
+   "toi_pg_sec": 669.9411
   },
   "Adam Jiricek": {
    "gp": 20,
@@ -230,14 +238,6 @@
    "shots_pg": 1.083,
    "team": "LAK",
    "toi_pg_sec": 685.0
-  },
-  "Alex Vlasic": {
-   "gp": 31,
-   "points_pg": 0.2258,
-   "pos": "D",
-   "shots_pg": 1.065,
-   "team": "CHI",
-   "toi_pg_sec": 1336.8387
   },
   "Alexander Kerfoot": {
    "gp": 30,
@@ -543,6 +543,14 @@
    "team": "PIT",
    "toi_pg_sec": 765.7142
   },
+  "Axel Sandin-Pellikka": {
+   "gp": 7,
+   "points_pg": 0.14285,
+   "pos": "D",
+   "shots_pg": 0.857,
+   "team": "DET",
+   "toi_pg_sec": 762.1428
+  },
   "Aydar Suniev": {
    "gp": 26,
    "points_pg": 0.30769,
@@ -614,14 +622,6 @@
    "shots_pg": 0.769,
    "team": "SEA",
    "toi_pg_sec": 740.1153
-  },
-  "Berkly Catton": {
-   "gp": 24,
-   "points_pg": 0.79166,
-   "pos": "C",
-   "shots_pg": 1.375,
-   "team": "SEA",
-   "toi_pg_sec": 897.5833
   },
   "Blake Coleman": {
    "gp": 32,
@@ -855,6 +855,14 @@
    "team": "VGK",
    "toi_pg_sec": 893.7419
   },
+  "Brett Kulak": {
+   "gp": 29,
+   "points_pg": 0.20689,
+   "pos": "D",
+   "shots_pg": 1.069,
+   "team": "COL",
+   "toi_pg_sec": 1137.9655
+  },
   "Brett Pesce": {
    "gp": 28,
    "points_pg": 0.39285,
@@ -1031,14 +1039,6 @@
    "team": "CBJ",
    "toi_pg_sec": 1213.4444
   },
-  "Charlie McAvoy": {
-   "gp": 22,
-   "points_pg": 0.63636,
-   "pos": "D",
-   "shots_pg": 1.545,
-   "team": "BOS",
-   "toi_pg_sec": 1474.8181
-  },
   "Chris Kreider": {
    "gp": 19,
    "points_pg": 0.47368,
@@ -1086,14 +1086,6 @@
    "shots_pg": 0.812,
    "team": "LAK",
    "toi_pg_sec": 909.875
-  },
-  "Cody Glass": {
-   "gp": 30,
-   "points_pg": 0.3,
-   "pos": "C",
-   "shots_pg": 1.2,
-   "team": "NJD",
-   "toi_pg_sec": 738.2333
   },
   "Cole Caufield": {
    "gp": 31,
@@ -1271,6 +1263,14 @@
    "team": "CBJ",
    "toi_pg_sec": 813.0
   },
+  "Conor Geekie": {
+   "gp": 20,
+   "points_pg": 0.25,
+   "pos": "C",
+   "shots_pg": 1.35,
+   "team": "TBL",
+   "toi_pg_sec": 686.75
+  },
   "Conor Timmins": {
    "gp": 15,
    "points_pg": 0.13333,
@@ -1286,6 +1286,14 @@
    "shots_pg": 1.25,
    "team": "LAK",
    "toi_pg_sec": 685.7916
+  },
+  "Curtis Douglas": {
+   "gp": 5,
+   "points_pg": 0.0,
+   "pos": "C",
+   "shots_pg": 0.2,
+   "team": "SEA",
+   "toi_pg_sec": 324.4
   },
   "Cutter Gauthier": {
    "gp": 30,
@@ -1342,14 +1350,6 @@
    "shots_pg": 1.16,
    "team": "UTA",
    "toi_pg_sec": 620.36
-  },
-  "Danila Yurov": {
-   "gp": 28,
-   "points_pg": 0.42857,
-   "pos": "R",
-   "shots_pg": 1.607,
-   "team": "MIN",
-   "toi_pg_sec": 916.6071
   },
   "Dante Fabbro": {
    "gp": 17,
@@ -1511,6 +1511,14 @@
    "team": "FLA",
    "toi_pg_sec": 889.5172
   },
+  "Dmitry Orlov": {
+   "gp": 33,
+   "points_pg": 0.57575,
+   "pos": "D",
+   "shots_pg": 1.121,
+   "team": "SJS",
+   "toi_pg_sec": 1060.3636
+  },
   "Dominic James": {
    "gp": 8,
    "points_pg": 0.25,
@@ -1582,14 +1590,6 @@
    "shots_pg": 0.85,
    "team": "WPG",
    "toi_pg_sec": 1162.2
-  },
-  "Dylan Guenther": {
-   "gp": 26,
-   "points_pg": 0.73076,
-   "pos": "R",
-   "shots_pg": 2.577,
-   "team": "UTA",
-   "toi_pg_sec": 1050.5
   },
   "Dylan Holloway": {
    "gp": 30,
@@ -1782,14 +1782,6 @@
    "shots_pg": 1.167,
    "team": "DAL",
    "toi_pg_sec": 1377.0
-  },
-  "Ethan Del Mastro": {
-   "gp": 20,
-   "points_pg": 0.2,
-   "pos": "D",
-   "shots_pg": 0.65,
-   "team": "CHI",
-   "toi_pg_sec": 825.25
   },
   "Evan Bouchard": {
    "gp": 32,
@@ -2047,6 +2039,14 @@
    "team": "CHI",
    "toi_pg_sec": 1194.387
   },
+  "Ian Moore": {
+   "gp": 11,
+   "points_pg": 0.54545,
+   "pos": "D",
+   "shots_pg": 2.273,
+   "team": "ANA",
+   "toi_pg_sec": 1086.3636
+  },
   "Igor Chernyshov": {
    "gp": 11,
    "points_pg": 0.36363,
@@ -2150,6 +2150,14 @@
    "shots_pg": 1.318,
    "team": "DET",
    "toi_pg_sec": 928.909
+  },
+  "J.T. Miller": {
+   "gp": 29,
+   "points_pg": 0.89655,
+   "pos": "C",
+   "shots_pg": 2.069,
+   "team": "NYR",
+   "toi_pg_sec": 1167.0344
   },
   "JJ Peterka": {
    "gp": 28,
@@ -2343,6 +2351,14 @@
    "team": "OTT",
    "toi_pg_sec": 1409.0416
   },
+  "Jake Walman": {
+   "gp": 15,
+   "points_pg": 0.06666,
+   "pos": "D",
+   "shots_pg": 1.333,
+   "team": "EDM",
+   "toi_pg_sec": 849.6
+  },
   "Jakob Chychrun": {
    "gp": 24,
    "points_pg": 0.66666,
@@ -2350,14 +2366,6 @@
    "shots_pg": 3.0,
    "team": "WSH",
    "toi_pg_sec": 1406.7083
-  },
-  "Jalen Chatfield": {
-   "gp": 29,
-   "points_pg": 0.27586,
-   "pos": "D",
-   "shots_pg": 1.379,
-   "team": "CAR",
-   "toi_pg_sec": 1232.0344
   },
   "James Hagens": {
    "gp": 20,
@@ -2591,6 +2599,14 @@
    "team": "UTA",
    "toi_pg_sec": 1222.5555
   },
+  "John Tavares": {
+   "gp": 21,
+   "points_pg": 0.57142,
+   "pos": "C",
+   "shots_pg": 2.143,
+   "team": "TOR",
+   "toi_pg_sec": 1007.5238
+  },
   "Johnathan Kovacevic": {
    "gp": 13,
    "points_pg": 0.15384,
@@ -2694,6 +2710,14 @@
    "shots_pg": 0.938,
    "team": "OTT",
    "toi_pg_sec": 1222.25
+  },
+  "Jordan Staal": {
+   "gp": 15,
+   "points_pg": 0.26666,
+   "pos": "C",
+   "shots_pg": 1.467,
+   "team": "CAR",
+   "toi_pg_sec": 906.9333
   },
   "Josh Anderson": {
    "gp": 22,
@@ -3175,6 +3199,14 @@
    "team": "DET",
    "toi_pg_sec": 1175.6551
   },
+  "Luke Evangelista": {
+   "gp": 27,
+   "points_pg": 0.62962,
+   "pos": "R",
+   "shots_pg": 2.37,
+   "team": "NJD",
+   "toi_pg_sec": 1019.0
+  },
   "Luke Hughes": {
    "gp": 30,
    "points_pg": 0.6,
@@ -3255,6 +3287,22 @@
    "team": "VAN",
    "toi_pg_sec": 976.2
   },
+  "Marcus Foligno": {
+   "gp": 18,
+   "points_pg": 0.11111,
+   "pos": "L",
+   "shots_pg": 0.833,
+   "team": "MIN",
+   "toi_pg_sec": 628.3333
+  },
+  "Marcus Pettersson": {
+   "gp": 29,
+   "points_pg": 0.20689,
+   "pos": "D",
+   "shots_pg": 0.586,
+   "team": "NYR",
+   "toi_pg_sec": 1279.4137
+  },
   "Mario Ferraro": {
    "gp": 32,
    "points_pg": 0.15625,
@@ -3326,6 +3374,14 @@
    "shots_pg": 1.0,
    "team": "DET",
    "toi_pg_sec": 684.375
+  },
+  "Mason Lohrei": {
+   "gp": 27,
+   "points_pg": 0.51851,
+   "pos": "D",
+   "shots_pg": 1.148,
+   "team": "BOS",
+   "toi_pg_sec": 1046.8888
   },
   "Mason Marchment": {
    "gp": 32,
@@ -3422,14 +3478,6 @@
    "shots_pg": 1.476,
    "team": "WSH",
    "toi_pg_sec": 1301.7142
-  },
-  "Matthew Kessel": {
-   "gp": 21,
-   "points_pg": 0.28571,
-   "pos": "D",
-   "shots_pg": 0.81,
-   "team": "NYI",
-   "toi_pg_sec": 858.1428
   },
   "Matthew Knies": {
    "gp": 27,
@@ -3615,6 +3663,14 @@
    "team": "SJS",
    "toi_pg_sec": 906.4545
   },
+  "Michael Rasmussen": {
+   "gp": 27,
+   "points_pg": 0.14814,
+   "pos": "C",
+   "shots_pg": 1.407,
+   "team": "DET",
+   "toi_pg_sec": 849.6666
+  },
   "Mika Zibanejad": {
    "gp": 29,
    "points_pg": 0.86206,
@@ -3671,6 +3727,14 @@
    "team": "LAK",
    "toi_pg_sec": 1190.8518
   },
+  "Mikhail Sergachev": {
+   "gp": 28,
+   "points_pg": 0.92857,
+   "pos": "D",
+   "shots_pg": 2.464,
+   "team": "UTA",
+   "toi_pg_sec": 1454.2857
+  },
   "Mikko Rantanen": {
    "gp": 29,
    "points_pg": 1.27586,
@@ -3678,6 +3742,14 @@
    "shots_pg": 2.172,
    "team": "DAL",
    "toi_pg_sec": 1214.3793
+  },
+  "Miro Heiskanen": {
+   "gp": 24,
+   "points_pg": 0.83333,
+   "pos": "D",
+   "shots_pg": 1.75,
+   "team": "DAL",
+   "toi_pg_sec": 1535.3333
   },
   "Mitch Marner": {
    "gp": 29,
@@ -3742,6 +3814,14 @@
    "shots_pg": 0.5,
    "team": "DET",
    "toi_pg_sec": 662.0714
+  },
+  "Nate Schmidt": {
+   "gp": 17,
+   "points_pg": 0.23529,
+   "pos": "D",
+   "shots_pg": 1.0,
+   "team": "UTA",
+   "toi_pg_sec": 1144.7647
   },
   "Nathan MacKinnon": {
    "gp": 20,
@@ -3871,6 +3951,14 @@
    "team": "NJD",
    "toi_pg_sec": 1096.5
   },
+  "Nico Myatovic": {
+   "gp": 8,
+   "points_pg": 0.125,
+   "pos": "L",
+   "shots_pg": 0.625,
+   "team": "ANA",
+   "toi_pg_sec": 676.875
+  },
   "Nico Sturm": {
    "gp": 18,
    "points_pg": 0.16666,
@@ -3878,6 +3966,14 @@
    "shots_pg": 0.5,
    "team": "MIN",
    "toi_pg_sec": 634.6111
+  },
+  "Nicolas Deslauriers": {
+   "gp": 16,
+   "points_pg": 0.25,
+   "pos": "L",
+   "shots_pg": 0.812,
+   "team": "CAR",
+   "toi_pg_sec": 520.6875
   },
   "Nicolas Hague": {
    "gp": 22,
@@ -4015,14 +4111,6 @@
    "team": "BUF",
    "toi_pg_sec": 1068.48
   },
-  "Noah Warren": {
-   "gp": 23,
-   "points_pg": 0.26086,
-   "pos": "D",
-   "shots_pg": 0.652,
-   "team": "ANA",
-   "toi_pg_sec": 933.0434
-  },
   "Noel Acciari": {
    "gp": 31,
    "points_pg": 0.16129,
@@ -4038,6 +4126,14 @@
    "shots_pg": 1.0,
    "team": "SJS",
    "toi_pg_sec": 983.1764
+  },
+  "Olen Zellweger": {
+   "gp": 29,
+   "points_pg": 0.34482,
+   "pos": "D",
+   "shots_pg": 1.483,
+   "team": "BUF",
+   "toi_pg_sec": 1064.4137
   },
   "Oliver Bjorkstrand": {
    "gp": 22,
@@ -4223,6 +4319,14 @@
    "team": "STL",
    "toi_pg_sec": 1507.8333
   },
+  "Philip Tomasino": {
+   "gp": 14,
+   "points_pg": 0.57142,
+   "pos": "R",
+   "shots_pg": 1.214,
+   "team": "OTT",
+   "toi_pg_sec": 607.0
+  },
   "Phillip Danault": {
    "gp": 31,
    "points_pg": 0.29032,
@@ -4254,6 +4358,14 @@
    "shots_pg": 1.667,
    "team": "TBL",
    "toi_pg_sec": 870.375
+  },
+  "Porter Martone": {
+   "gp": 32,
+   "points_pg": 0.34375,
+   "pos": "R",
+   "shots_pg": 1.594,
+   "team": "PHI",
+   "toi_pg_sec": 850.125
   },
   "Quinn Hughes": {
    "gp": 26,
@@ -4287,6 +4399,14 @@
    "team": "FLA",
    "toi_pg_sec": 808.8571
   },
+  "Raphael Lavoie": {
+   "gp": 17,
+   "points_pg": 0.29411,
+   "pos": "C",
+   "shots_pg": 1.0,
+   "team": "VGK",
+   "toi_pg_sec": 610.4705
+  },
   "Rasmus Andersson": {
    "gp": 31,
    "points_pg": 0.35483,
@@ -4318,6 +4438,14 @@
    "shots_pg": 1.0,
    "team": "NSH",
    "toi_pg_sec": 658.2727
+  },
+  "Rickard Rakell": {
+   "gp": 29,
+   "points_pg": 0.5862,
+   "pos": "R",
+   "shots_pg": 2.552,
+   "team": "PIT",
+   "toi_pg_sec": 1179.0689
   },
   "Ridly Greig": {
    "gp": 28,
@@ -4526,6 +4654,14 @@
    "shots_pg": 1.464,
    "team": "SEA",
    "toi_pg_sec": 814.3571
+  },
+  "Ryker Evans": {
+   "gp": 28,
+   "points_pg": 0.35714,
+   "pos": "D",
+   "shots_pg": 0.821,
+   "team": "SEA",
+   "toi_pg_sec": 1341.7857
   },
   "Sam Bennett": {
    "gp": 30,
@@ -4823,14 +4959,6 @@
    "team": "PIT",
    "toi_pg_sec": 1045.8
   },
-  "Stefan Noesen": {
-   "gp": 15,
-   "points_pg": 0.33333,
-   "pos": "R",
-   "shots_pg": 0.933,
-   "team": "NJD",
-   "toi_pg_sec": 600.7333
-  },
   "Stephen Halliday": {
    "gp": 32,
    "points_pg": 0.40625,
@@ -4838,6 +4966,14 @@
    "shots_pg": 1.438,
    "team": "OTT",
    "toi_pg_sec": 700.0937
+  },
+  "Steven Lorentz": {
+   "gp": 7,
+   "points_pg": 0.0,
+   "pos": "C",
+   "shots_pg": 0.857,
+   "team": "CBJ",
+   "toi_pg_sec": 484.1428
   },
   "Steven Stamkos": {
    "gp": 30,
@@ -5159,6 +5295,14 @@
    "team": "OTT",
    "toi_pg_sec": 1085.0967
   },
+  "Tyler Myers": {
+   "gp": 26,
+   "points_pg": 0.07692,
+   "pos": "D",
+   "shots_pg": 0.654,
+   "team": "DAL",
+   "toi_pg_sec": 944.6538
+  },
   "Tyler Pitlick": {
    "gp": 13,
    "points_pg": 0.0,
@@ -5166,6 +5310,14 @@
    "shots_pg": 0.846,
    "team": "MIN",
    "toi_pg_sec": 466.5384
+  },
+  "Tyler Seguin": {
+   "gp": 29,
+   "points_pg": 0.37931,
+   "pos": "C",
+   "shots_pg": 2.138,
+   "team": "DAL",
+   "toi_pg_sec": 899.7586
   },
   "Tyler Toffoli": {
    "gp": 33,
@@ -5183,6 +5335,14 @@
    "team": "WPG",
    "toi_pg_sec": 499.4782
   },
+  "Tyson Foerster": {
+   "gp": 31,
+   "points_pg": 0.48387,
+   "pos": "R",
+   "shots_pg": 2.0,
+   "team": "PHI",
+   "toi_pg_sec": 1030.6774
+  },
   "Tyson Hinds": {
    "gp": 17,
    "points_pg": 0.11764,
@@ -5190,14 +5350,6 @@
    "shots_pg": 1.294,
    "team": "ANA",
    "toi_pg_sec": 916.0588
-  },
-  "Tyson Kozak": {
-   "gp": 15,
-   "points_pg": 0.26666,
-   "pos": "C",
-   "shots_pg": 0.467,
-   "team": "BUF",
-   "toi_pg_sec": 654.8666
   },
   "Uvis Balinskis": {
    "gp": 13,
@@ -5231,6 +5383,14 @@
    "team": "NYI",
    "toi_pg_sec": 880.7931
   },
+  "Victor Hedman": {
+   "gp": 23,
+   "points_pg": 0.26086,
+   "pos": "D",
+   "shots_pg": 0.957,
+   "team": "TBL",
+   "toi_pg_sec": 923.8695
+  },
   "Victor Mancini": {
    "gp": 8,
    "points_pg": 0.0,
@@ -5262,14 +5422,6 @@
    "shots_pg": 2.828,
    "team": "DET",
    "toi_pg_sec": 1070.2413
-  },
-  "Ville Koivunen": {
-   "gp": 26,
-   "points_pg": 0.38461,
-   "pos": "R",
-   "shots_pg": 1.038,
-   "team": "PIT",
-   "toi_pg_sec": 829.8846
   },
   "Ville Ottavainen": {
    "gp": 12,
@@ -5479,6 +5631,14 @@
    "team": "BUF",
    "toi_pg_sec": 1218.8571
   },
+  "Zach Bogosian": {
+   "gp": 31,
+   "points_pg": 0.16129,
+   "pos": "D",
+   "shots_pg": 0.806,
+   "team": "MIN",
+   "toi_pg_sec": 920.3548
+  },
   "Zach Hyman": {
    "gp": 14,
    "points_pg": 0.42857,
@@ -5486,6 +5646,14 @@
    "shots_pg": 1.714,
    "team": "EDM",
    "toi_pg_sec": 1033.9285
+  },
+  "Zach Metsa": {
+   "gp": 21,
+   "points_pg": 0.19047,
+   "pos": "D",
+   "shots_pg": 0.714,
+   "team": "BUF",
+   "toi_pg_sec": 789.4761
   },
   "Zach Werenski": {
    "gp": 27,
