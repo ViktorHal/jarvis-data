@@ -1,1845 +1,465 @@
 {
  "events": [
   {
-   "away": "SK Sturm Graz",
+   "away": "Colorado Avalanche",
+   "books": {
+    "betsson": {
+     "h2h": {
+      "away": 27.0,
+      "home": 1.0
+     }
+    },
+    "mrgreen_se": {
+     "h2h": {
+      "away": 26.0,
+      "home": 1.0
+     }
+    },
+    "nordicbet": {
+     "h2h": {
+      "away": 28.0,
+      "home": 1.0
+     }
+    },
+    "sport888_se": {
+     "h2h": {
+      "away": 26.0,
+      "home": 1.0
+     }
+    }
+   },
+   "home": "St Louis Blues",
+   "id": "51d55e7630fd75c1ff380a99dd23da3e",
+   "league": "NHL",
+   "sportKey": "icehockey_nhl",
+   "start": "2026-12-09T01:09:00Z"
+  },
+  {
+   "away": "Nashville Predators",
+   "books": {
+    "betsson": {
+     "h2h": {
+      "away": 6.47,
+      "home": 1.11
+     }
+    },
+    "hajper_se": {
+     "h2h": {
+      "away": 10.0,
+      "home": 1.03
+     }
+    },
+    "mrgreen_se": {
+     "h2h": {
+      "away": 11.0,
+      "home": 1.04
+     }
+    },
+    "nordicbet": {
+     "h2h": {
+      "away": 6.47,
+      "home": 1.11
+     }
+    },
+    "sport888_se": {
+     "h2h": {
+      "away": 11.0,
+      "home": 1.04
+     }
+    }
+   },
+   "home": "Calgary Flames",
+   "id": "5af846c4533434d95cd21fcf1cd0956d",
+   "league": "NHL",
+   "sportKey": "icehockey_nhl",
+   "start": "2026-12-09T01:10:00Z"
+  },
+  {
+   "away": "Seattle Kraken",
    "books": {
     "atg_se": {
      "h2h": {
-      "away": 7.0,
-      "draw": 5.25,
-      "home": 1.44
-     }
-    },
-    "betinia_se": {
-     "h2h": {
-      "away": 7.0,
-      "draw": 5.33,
-      "home": 1.36
-     }
-    },
-    "betmgm_se": {
-     "h2h": {
-      "away": 6.1,
-      "draw": 4.7,
-      "home": 1.4
-     }
-    },
-    "betsson": {
-     "h2h": {
-      "away": 8.0,
+      "away": 1.41,
       "draw": 4.9,
-      "home": 1.4
-     }
-    },
-    "campobet_se": {
-     "h2h": {
-      "away": 7.0,
-      "draw": 5.33,
-      "home": 1.36
-     }
-    },
-    "expekt_se": {
-     "h2h": {
-      "away": 6.75,
-      "draw": 5.0,
-      "home": 1.42
-     }
-    },
-    "hajper_se": {
-     "h2h": {
-      "away": 6.7,
-      "draw": 5.1,
-      "home": 1.4
-     }
-    },
-    "leovegas_se": {
-     "h2h": {
-      "away": 6.25,
-      "draw": 4.8,
-      "home": 1.4
-     }
-    },
-    "mrgreen_se": {
-     "h2h": {
-      "away": 6.5,
-      "draw": 4.6,
-      "home": 1.36
-     }
-    },
-    "nordicbet": {
-     "h2h": {
-      "away": 8.0,
-      "draw": 4.9,
-      "home": 1.4
-     }
-    },
-    "sport888_se": {
-     "h2h": {
-      "away": 6.5,
-      "draw": 4.6,
-      "home": 1.36
-     }
-    },
-    "svenskaspel_se": {
-     "h2h": {
-      "away": 7.0,
-      "draw": 5.25,
-      "home": 1.44
-     }
-    },
-    "unibet_se": {
-     "h2h": {
-      "away": 7.0,
-      "draw": 5.25,
-      "home": 1.44
-     }
-    }
-   },
-   "home": "AZ Alkmaar",
-   "id": "29b7977e60b22e9a6f53559a55d5c4e9",
-   "league": "UEFA - Europa League",
-   "sportKey": "soccer_uefa_europa_league",
-   "start": "2026-12-10T17:45:00Z"
-  },
-  {
-   "away": "TSG Hoffenheim",
-   "books": {
-    "atg_se": {
-     "h2h": {
-      "away": 2.63,
-      "draw": 3.75,
-      "home": 2.65
-     }
-    },
-    "betinia_se": {
-     "h2h": {
-      "away": 2.45,
-      "draw": 3.67,
-      "home": 2.6
-     }
-    },
-    "betmgm_se": {
-     "h2h": {
-      "away": 2.45,
-      "draw": 3.45,
-      "home": 2.48
-     }
-    },
-    "betsson": {
-     "h2h": {
-      "away": 2.55,
-      "draw": 3.7,
-      "home": 2.65
-     }
-    },
-    "campobet_se": {
-     "h2h": {
-      "away": 2.45,
-      "draw": 3.67,
-      "home": 2.6
-     }
-    },
-    "expekt_se": {
-     "h2h": {
-      "away": 2.55,
-      "draw": 3.6,
-      "home": 2.55
-     }
-    },
-    "hajper_se": {
-     "h2h": {
-      "away": 2.49,
-      "draw": 3.7,
-      "home": 2.6
-     }
-    },
-    "leovegas_se": {
-     "h2h": {
-      "away": 2.5,
-      "draw": 3.5,
-      "home": 2.5
-     }
-    },
-    "mrgreen_se": {
-     "h2h": {
-      "away": 2.5,
-      "draw": 3.4,
-      "home": 2.5
-     }
-    },
-    "nordicbet": {
-     "h2h": {
-      "away": 2.55,
-      "draw": 3.7,
-      "home": 2.65
-     }
-    },
-    "sport888_se": {
-     "h2h": {
-      "away": 2.5,
-      "draw": 3.4,
-      "home": 2.5
-     }
-    },
-    "svenskaspel_se": {
-     "h2h": {
-      "away": 2.63,
-      "draw": 3.75,
-      "home": 2.65
-     }
-    },
-    "unibet_se": {
-     "h2h": {
-      "away": 2.63,
-      "draw": 3.75,
-      "home": 2.65
-     }
-    }
-   },
-   "home": "Anderlecht",
-   "id": "62756acb4634f1b47e135cca1ca7f96e",
-   "league": "UEFA - Europa League",
-   "sportKey": "soccer_uefa_europa_league",
-   "start": "2026-12-10T17:45:00Z"
-  },
-  {
-   "away": "Celta Vigo",
-   "books": {
-    "atg_se": {
-     "h2h": {
-      "away": 3.1,
-      "draw": 3.55,
-      "home": 2.4
-     }
-    },
-    "betinia_se": {
-     "h2h": {
-      "away": 3.0,
-      "draw": 3.5,
-      "home": 2.25
-     }
-    },
-    "betmgm_se": {
-     "h2h": {
-      "away": 2.85,
-      "draw": 3.25,
-      "home": 2.25
-     }
-    },
-    "betsson": {
-     "h2h": {
-      "away": 3.1,
-      "draw": 3.55,
-      "home": 2.3
-     }
-    },
-    "campobet_se": {
-     "h2h": {
-      "away": 3.0,
-      "draw": 3.5,
-      "home": 2.25
-     }
-    },
-    "expekt_se": {
-     "h2h": {
-      "away": 3.0,
-      "draw": 3.45,
-      "home": 2.33
-     }
-    },
-    "hajper_se": {
-     "h2h": {
-      "away": 3.1,
-      "draw": 3.5,
-      "home": 2.21
-     }
-    },
-    "leovegas_se": {
-     "h2h": {
-      "away": 2.9,
-      "draw": 3.35,
-      "home": 2.3
-     }
-    },
-    "mrgreen_se": {
-     "h2h": {
-      "away": 3.0,
-      "draw": 3.3,
-      "home": 2.2
-     }
-    },
-    "nordicbet": {
-     "h2h": {
-      "away": 3.1,
-      "draw": 3.55,
-      "home": 2.3
-     }
-    },
-    "sport888_se": {
-     "h2h": {
-      "away": 3.0,
-      "draw": 3.3,
-      "home": 2.2
-     }
-    },
-    "svenskaspel_se": {
-     "h2h": {
-      "away": 3.1,
-      "draw": 3.55,
-      "home": 2.4
-     }
-    },
-    "unibet_se": {
-     "h2h": {
-      "away": 3.1,
-      "draw": 3.55,
-      "home": 2.4
-     }
-    }
-   },
-   "home": "Marseille",
-   "id": "2e5ea90c709ce99730ba75eede871274",
-   "league": "UEFA - Europa League",
-   "sportKey": "soccer_uefa_europa_league",
-   "start": "2026-12-10T17:45:00Z"
-  },
-  {
-   "away": "Celtic",
-   "books": {
-    "atg_se": {
-     "h2h": {
-      "away": 2.18,
-      "draw": 3.9,
-      "home": 3.25
-     }
-    },
-    "betinia_se": {
-     "h2h": {
-      "away": 2.12,
-      "draw": 3.67,
-      "home": 3.1
-     }
-    },
-    "betmgm_se": {
-     "h2h": {
-      "away": 2.06,
-      "draw": 3.55,
-      "home": 3.0
-     }
-    },
-    "betsson": {
-     "h2h": {
-      "away": 2.22,
-      "draw": 3.7,
-      "home": 3.1
-     }
-    },
-    "campobet_se": {
-     "h2h": {
-      "away": 2.12,
-      "draw": 3.67,
-      "home": 3.1
-     }
-    },
-    "expekt_se": {
-     "h2h": {
-      "away": 2.12,
-      "draw": 3.75,
-      "home": 3.15
-     }
-    },
-    "hajper_se": {
-     "h2h": {
-      "away": 2.21,
-      "draw": 3.65,
-      "home": 3.0
-     }
-    },
-    "leovegas_se": {
-     "h2h": {
-      "away": 2.08,
-      "draw": 3.65,
-      "home": 3.05
-     }
-    },
-    "mrgreen_se": {
-     "h2h": {
-      "away": 2.1,
-      "draw": 3.4,
-      "home": 3.0
-     }
-    },
-    "nordicbet": {
-     "h2h": {
-      "away": 2.22,
-      "draw": 3.7,
-      "home": 3.1
-     }
-    },
-    "sport888_se": {
-     "h2h": {
-      "away": 2.1,
-      "draw": 3.4,
-      "home": 3.0
-     }
-    },
-    "svenskaspel_se": {
-     "h2h": {
-      "away": 2.18,
-      "draw": 3.9,
-      "home": 3.25
-     }
-    },
-    "unibet_se": {
-     "h2h": {
-      "away": 2.18,
-      "draw": 3.9,
-      "home": 3.25
-     }
-    }
-   },
-   "home": "Omonoia FC",
-   "id": "b6223a8630a2bb549b8b0b92db3a673d",
-   "league": "UEFA - Europa League",
-   "sportKey": "soccer_uefa_europa_league",
-   "start": "2026-12-10T17:45:00Z"
-  },
-  {
-   "away": "Crystal Palace",
-   "books": {
-    "atg_se": {
-     "h2h": {
-      "away": 1.65,
-      "draw": 4.5,
-      "home": 5.1
-     }
-    },
-    "betinia_se": {
-     "h2h": {
-      "away": 1.65,
-      "draw": 4.2,
-      "home": 4.5
-     }
-    },
-    "betmgm_se": {
-     "h2h": {
-      "away": 1.57,
-      "draw": 4.1,
-      "home": 4.6
-     }
-    },
-    "betsson": {
-     "h2h": {
-      "away": 1.68,
-      "draw": 4.25,
-      "home": 4.75
-     }
-    },
-    "campobet_se": {
-     "h2h": {
-      "away": 1.65,
-      "draw": 4.2,
-      "home": 4.5
-     }
-    },
-    "expekt_se": {
-     "h2h": {
-      "away": 1.61,
-      "draw": 4.3,
-      "home": 4.9
-     }
-    },
-    "hajper_se": {
-     "h2h": {
-      "away": 1.66,
-      "draw": 4.2,
-      "home": 4.6
-     }
-    },
-    "leovegas_se": {
-     "h2h": {
-      "away": 1.6,
-      "draw": 4.2,
-      "home": 4.7
-     }
-    },
-    "mrgreen_se": {
-     "h2h": {
-      "away": 1.67,
-      "draw": 3.9,
-      "home": 4.33
-     }
-    },
-    "nordicbet": {
-     "h2h": {
-      "away": 1.68,
-      "draw": 4.25,
-      "home": 4.75
-     }
-    },
-    "sport888_se": {
-     "h2h": {
-      "away": 1.67,
-      "draw": 3.9,
-      "home": 4.33
-     }
-    },
-    "svenskaspel_se": {
-     "h2h": {
-      "away": 1.65,
-      "draw": 4.5,
-      "home": 5.1
-     }
-    },
-    "unibet_se": {
-     "h2h": {
-      "away": 1.65,
-      "draw": 4.5,
-      "home": 5.1
-     }
-    }
-   },
-   "home": "Jagiellonia Białystok",
-   "id": "7a3ee787c3b9e721e3198a75f1c73f6c",
-   "league": "UEFA - Europa League",
-   "sportKey": "soccer_uefa_europa_league",
-   "start": "2026-12-10T17:45:00Z"
-  },
-  {
-   "away": "Dinamo Zagreb",
-   "books": {
-    "atg_se": {
-     "h2h": {
-      "away": 4.4,
-      "draw": 4.1,
-      "home": 1.81
-     }
-    },
-    "betinia_se": {
-     "h2h": {
-      "away": 4.33,
-      "draw": 4.0,
-      "home": 1.71
-     }
-    },
-    "betmgm_se": {
-     "h2h": {
-      "away": 3.95,
-      "draw": 3.75,
-      "home": 1.72
-     }
-    },
-    "betsson": {
-     "h2h": {
-      "away": 4.35,
-      "draw": 3.9,
-      "home": 1.8
-     }
-    },
-    "campobet_se": {
-     "h2h": {
-      "away": 4.33,
-      "draw": 4.0,
-      "home": 1.71
-     }
-    },
-    "expekt_se": {
-     "h2h": {
-      "away": 4.2,
-      "draw": 3.95,
-      "home": 1.77
-     }
-    },
-    "hajper_se": {
-     "h2h": {
-      "away": 4.2,
-      "draw": 3.9,
-      "home": 1.77
-     }
-    },
-    "leovegas_se": {
-     "h2h": {
-      "away": 4.0,
-      "draw": 3.85,
-      "home": 1.74
-     }
-    },
-    "mrgreen_se": {
-     "h2h": {
-      "away": 4.0,
-      "draw": 3.7,
-      "home": 1.75
-     }
-    },
-    "nordicbet": {
-     "h2h": {
-      "away": 4.35,
-      "draw": 3.9,
-      "home": 1.8
-     }
-    },
-    "sport888_se": {
-     "h2h": {
-      "away": 4.0,
-      "draw": 3.7,
-      "home": 1.75
-     }
-    },
-    "svenskaspel_se": {
-     "h2h": {
-      "away": 4.4,
-      "draw": 4.1,
-      "home": 1.81
-     }
-    },
-    "unibet_se": {
-     "h2h": {
-      "away": 4.4,
-      "draw": 4.1,
-      "home": 1.81
-     }
-    }
-   },
-   "home": "Rennes",
-   "id": "8db8757f07e81f9737b3023f4f23a6c7",
-   "league": "UEFA - Europa League",
-   "sportKey": "soccer_uefa_europa_league",
-   "start": "2026-12-10T17:45:00Z"
-  },
-  {
-   "away": "NEC Nijmegen",
-   "books": {
-    "atg_se": {
-     "h2h": {
-      "away": 1.38,
-      "draw": 6.0,
-      "home": 7.5
-     }
-    },
-    "betinia_se": {
-     "h2h": {
-      "away": 1.38,
-      "draw": 5.0,
-      "home": 7.0
-     }
-    },
-    "betmgm_se": {
-     "h2h": {
-      "away": 1.34,
-      "draw": 5.2,
-      "home": 6.4
-     }
-    },
-    "betsson": {
-     "h2h": {
-      "away": 1.43,
-      "draw": 4.95,
-      "home": 7.1
-     }
-    },
-    "campobet_se": {
-     "h2h": {
-      "away": 1.38,
-      "draw": 5.0,
-      "home": 7.0
-     }
-    },
-    "expekt_se": {
-     "h2h": {
-      "away": 1.36,
-      "draw": 5.6,
-      "home": 7.0
-     }
-    },
-    "hajper_se": {
-     "h2h": {
-      "away": 1.42,
-      "draw": 5.1,
-      "home": 6.15
-     }
-    },
-    "leovegas_se": {
-     "h2h": {
-      "away": 1.35,
-      "draw": 5.3,
       "home": 6.75
      }
     },
-    "mrgreen_se": {
-     "h2h": {
-      "away": 1.36,
-      "draw": 5.0,
-      "home": 6.0
-     }
-    },
-    "nordicbet": {
-     "h2h": {
-      "away": 1.43,
-      "draw": 4.95,
-      "home": 7.1
-     }
-    },
-    "sport888_se": {
-     "h2h": {
-      "away": 1.36,
-      "draw": 5.0,
-      "home": 6.0
-     }
-    },
-    "svenskaspel_se": {
-     "h2h": {
-      "away": 1.38,
-      "draw": 6.0,
-      "home": 7.5
-     }
-    },
-    "unibet_se": {
-     "h2h": {
-      "away": 1.38,
-      "draw": 6.0,
-      "home": 7.5
-     }
-    }
-   },
-   "home": "FC Ararat-Armenia",
-   "id": "edbdd61fe8779811320eb3fccbaa7c04",
-   "league": "UEFA - Europa League",
-   "sportKey": "soccer_uefa_europa_league",
-   "start": "2026-12-10T17:45:00Z"
-  },
-  {
-   "away": "Juventus",
-   "books": {
-    "atg_se": {
-     "h2h": {
-      "away": 1.32,
-      "draw": 6.1,
-      "home": 9.0
-     }
-    },
-    "betinia_se": {
-     "h2h": {
-      "away": 1.25,
-      "draw": 6.5,
-      "home": 9.0
-     }
-    },
     "betmgm_se": {
      "h2h": {
-      "away": 1.28,
-      "draw": 5.5,
-      "home": 7.5
+      "away": 1.38,
+      "draw": 4.8,
+      "home": 6.5
      }
     },
     "betsson": {
      "h2h": {
       "away": 1.26,
-      "draw": 6.3,
-      "home": 11.0
-     }
-    },
-    "campobet_se": {
-     "h2h": {
-      "away": 1.25,
-      "draw": 6.5,
-      "home": 9.0
+      "home": 3.86
      }
     },
     "expekt_se": {
+     "h2h": {
+      "away": 1.41,
+      "draw": 4.9,
+      "home": 6.75
+     }
+    },
+    "hajper_se": {
      "h2h": {
       "away": 1.3,
-      "draw": 5.8,
-      "home": 8.5
-     }
-    },
-    "hajper_se": {
-     "h2h": {
-      "away": 1.27,
-      "draw": 6.1,
-      "home": 9.2
+      "home": 3.5
      }
     },
     "leovegas_se": {
      "h2h": {
-      "away": 1.29,
-      "draw": 5.6,
-      "home": 8.0
+      "away": 1.4,
+      "draw": 4.9,
+      "home": 6.5
      }
     },
     "mrgreen_se": {
      "h2h": {
-      "away": 1.25,
-      "draw": 5.5,
-      "home": 8.5
+      "away": 1.29,
+      "home": 3.6
      }
     },
     "nordicbet": {
      "h2h": {
       "away": 1.26,
-      "draw": 6.3,
-      "home": 11.0
+      "home": 3.89
      }
     },
     "sport888_se": {
      "h2h": {
-      "away": 1.25,
-      "draw": 5.5,
-      "home": 8.5
+      "away": 1.29,
+      "home": 3.6
      }
     },
     "svenskaspel_se": {
      "h2h": {
-      "away": 1.32,
-      "draw": 6.1,
-      "home": 9.0
-     }
-    },
-    "unibet_se": {
-     "h2h": {
-      "away": 1.32,
-      "draw": 6.1,
-      "home": 9.0
-     }
-    }
-   },
-   "home": "Hapoel Be'er Sheva",
-   "id": "0a39ca511dc2a00eddcfdbdef9235655",
-   "league": "UEFA - Europa League",
-   "sportKey": "soccer_uefa_europa_league",
-   "start": "2026-12-10T17:45:00Z"
-  },
-  {
-   "away": "Olympiakos Piraeus",
-   "books": {
-    "atg_se": {
-     "h2h": {
-      "away": 1.57,
-      "draw": 4.5,
-      "home": 6.1
-     }
-    },
-    "betinia_se": {
-     "h2h": {
-      "away": 1.5,
-      "draw": 4.33,
-      "home": 6.0
-     }
-    },
-    "betmgm_se": {
-     "h2h": {
-      "away": 1.5,
-      "draw": 4.0,
-      "home": 5.4
-     }
-    },
-    "betsson": {
-     "h2h": {
-      "away": 1.55,
-      "draw": 4.45,
-      "home": 6.1
-     }
-    },
-    "campobet_se": {
-     "h2h": {
-      "away": 1.5,
-      "draw": 4.33,
-      "home": 6.0
-     }
-    },
-    "expekt_se": {
-     "h2h": {
-      "away": 1.54,
-      "draw": 4.25,
-      "home": 5.8
-     }
-    },
-    "hajper_se": {
-     "h2h": {
-      "away": 1.52,
-      "draw": 4.4,
-      "home": 5.7
-     }
-    },
-    "leovegas_se": {
-     "h2h": {
-      "away": 1.51,
-      "draw": 4.1,
-      "home": 5.5
-     }
-    },
-    "mrgreen_se": {
-     "h2h": {
-      "away": 1.53,
-      "draw": 3.9,
-      "home": 5.5
-     }
-    },
-    "nordicbet": {
-     "h2h": {
-      "away": 1.55,
-      "draw": 4.45,
-      "home": 6.1
-     }
-    },
-    "sport888_se": {
-     "h2h": {
-      "away": 1.53,
-      "draw": 3.9,
-      "home": 5.5
-     }
-    },
-    "svenskaspel_se": {
-     "h2h": {
-      "away": 1.57,
-      "draw": 4.5,
-      "home": 6.1
-     }
-    },
-    "unibet_se": {
-     "h2h": {
-      "away": 1.57,
-      "draw": 4.5,
-      "home": 6.1
-     }
-    }
-   },
-   "home": "NK Celje",
-   "id": "d53edd76832cb10e01dc73412241d3f4",
-   "league": "UEFA - Europa League",
-   "sportKey": "soccer_uefa_europa_league",
-   "start": "2026-12-10T17:45:00Z"
-  },
-  {
-   "away": "Sunderland",
-   "books": {
-    "atg_se": {
-     "h2h": {
-      "away": 4.5,
-      "draw": 3.85,
-      "home": 1.85
-     }
-    },
-    "betinia_se": {
-     "h2h": {
-      "away": 4.5,
-      "draw": 3.8,
-      "home": 1.73
-     }
-    },
-    "betmgm_se": {
-     "h2h": {
-      "away": 4.1,
-      "draw": 3.5,
-      "home": 1.76
-     }
-    },
-    "betsson": {
-     "h2h": {
-      "away": 4.7,
-      "draw": 3.9,
-      "home": 1.75
-     }
-    },
-    "campobet_se": {
-     "h2h": {
-      "away": 4.5,
-      "draw": 3.8,
-      "home": 1.73
-     }
-    },
-    "expekt_se": {
-     "h2h": {
-      "away": 4.3,
-      "draw": 3.7,
-      "home": 1.81
-     }
-    },
-    "hajper_se": {
-     "h2h": {
-      "away": 4.4,
-      "draw": 3.75,
-      "home": 1.74
-     }
-    },
-    "leovegas_se": {
-     "h2h": {
-      "away": 4.1,
-      "draw": 3.6,
-      "home": 1.78
-     }
-    },
-    "mrgreen_se": {
-     "h2h": {
-      "away": 4.2,
-      "draw": 3.6,
-      "home": 1.73
-     }
-    },
-    "nordicbet": {
-     "h2h": {
-      "away": 4.7,
-      "draw": 3.9,
-      "home": 1.75
-     }
-    },
-    "sport888_se": {
-     "h2h": {
-      "away": 4.2,
-      "draw": 3.6,
-      "home": 1.73
-     }
-    },
-    "svenskaspel_se": {
-     "h2h": {
-      "away": 4.5,
-      "draw": 3.85,
-      "home": 1.85
-     }
-    },
-    "unibet_se": {
-     "h2h": {
-      "away": 4.5,
-      "draw": 3.85,
-      "home": 1.85
-     }
-    }
-   },
-   "home": "AC Milan",
-   "id": "53e8fe5cddc0274fa5b093aa1c31b239",
-   "league": "UEFA - Europa League",
-   "sportKey": "soccer_uefa_europa_league",
-   "start": "2026-12-10T20:00:00Z"
-  },
-  {
-   "away": "Besiktas JK",
-   "books": {
-    "atg_se": {
-     "h2h": {
-      "away": 5.5,
+      "away": 1.42,
       "draw": 4.9,
-      "home": 1.56
+      "home": 6.5
+     }
+    },
+    "unibet_se": {
+     "h2h": {
+      "away": 1.42,
+      "draw": 4.9,
+      "home": 6.5
+     }
+    }
+   },
+   "home": "San Jose Sharks",
+   "id": "5a63a7925601135e1eca6f91ec27cda6",
+   "league": "NHL",
+   "sportKey": "icehockey_nhl",
+   "start": "2026-12-09T03:10:00Z"
+  },
+  {
+   "away": "Detroit Red Wings",
+   "books": {
+    "atg_se": {
+     "h2h": {
+      "away": 3.85,
+      "draw": 5.0,
+      "home": 1.75
      }
     },
     "betinia_se": {
      "h2h": {
-      "away": 5.33,
-      "draw": 4.75,
-      "home": 1.5
+      "away": 2.85,
+      "home": 1.44
      }
     },
     "betmgm_se": {
      "h2h": {
-      "away": 4.9,
-      "draw": 4.35,
-      "home": 1.5
+      "away": 3.85,
+      "draw": 5.0,
+      "home": 1.75
      }
     },
     "betsson": {
      "h2h": {
-      "away": 5.5,
-      "draw": 4.65,
-      "home": 1.55
+      "away": 2.72,
+      "home": 1.46
      }
     },
     "campobet_se": {
      "h2h": {
-      "away": 5.33,
-      "draw": 4.75,
-      "home": 1.5
+      "away": 2.85,
+      "home": 1.44
      }
     },
     "expekt_se": {
      "h2h": {
-      "away": 5.25,
-      "draw": 4.6,
-      "home": 1.54
+      "away": 3.8,
+      "draw": 4.9,
+      "home": 1.72
      }
     },
     "hajper_se": {
      "h2h": {
-      "away": 5.1,
+      "away": 2.7,
+      "home": 1.45
+     }
+    },
+    "leovegas_se": {
+     "h2h": {
+      "away": 3.85,
+      "draw": 5.0,
+      "home": 1.75
+     }
+    },
+    "mrgreen_se": {
+     "h2h": {
+      "away": 2.75,
+      "home": 1.44
+     }
+    },
+    "nordicbet": {
+     "h2h": {
+      "away": 2.72,
+      "home": 1.46
+     }
+    },
+    "sport888_se": {
+     "h2h": {
+      "away": 2.75,
+      "home": 1.44
+     }
+    },
+    "svenskaspel_se": {
+     "h2h": {
+      "away": 3.85,
+      "draw": 5.0,
+      "home": 1.75
+     }
+    },
+    "unibet_se": {
+     "h2h": {
+      "away": 3.85,
+      "draw": 5.0,
+      "home": 1.75
+     }
+    }
+   },
+   "home": "New Jersey Devils",
+   "id": "1d1338a5a4c07d81b0447543512eebc0",
+   "league": "NHL",
+   "sportKey": "icehockey_nhl",
+   "start": "2026-12-10T00:10:00Z"
+  },
+  {
+   "away": "Toronto Maple Leafs",
+   "books": {
+    "atg_se": {
+     "h2h": {
+      "away": 3.65,
       "draw": 4.7,
+      "home": 1.83
+     }
+    },
+    "betinia_se": {
+     "h2h": {
+      "away": 2.6,
+      "home": 1.53
+     }
+    },
+    "betmgm_se": {
+     "h2h": {
+      "away": 3.65,
+      "draw": 4.7,
+      "home": 1.83
+     }
+    },
+    "betsson": {
+     "h2h": {
+      "away": 2.51,
+      "home": 1.53
+     }
+    },
+    "campobet_se": {
+     "h2h": {
+      "away": 2.6,
+      "home": 1.53
+     }
+    },
+    "expekt_se": {
+     "h2h": {
+      "away": 3.6,
+      "draw": 4.6,
+      "home": 1.79
+     }
+    },
+    "hajper_se": {
+     "h2h": {
+      "away": 2.48,
       "home": 1.52
      }
     },
     "leovegas_se": {
      "h2h": {
-      "away": 5.0,
-      "draw": 4.5,
-      "home": 1.51
+      "away": 3.65,
+      "draw": 4.7,
+      "home": 1.83
      }
     },
     "mrgreen_se": {
-     "h2h": {
-      "away": 4.8,
-      "draw": 4.2,
-      "home": 1.53
-     }
-    },
-    "nordicbet": {
-     "h2h": {
-      "away": 5.5,
-      "draw": 4.65,
-      "home": 1.55
-     }
-    },
-    "sport888_se": {
-     "h2h": {
-      "away": 4.8,
-      "draw": 4.2,
-      "home": 1.53
-     }
-    },
-    "svenskaspel_se": {
-     "h2h": {
-      "away": 5.5,
-      "draw": 4.9,
-      "home": 1.56
-     }
-    },
-    "unibet_se": {
-     "h2h": {
-      "away": 5.5,
-      "draw": 4.9,
-      "home": 1.56
-     }
-    }
-   },
-   "home": "Bayer Leverkusen",
-   "id": "125a811d4892638eccd0ef01051664c9",
-   "league": "UEFA - Europa League",
-   "sportKey": "soccer_uefa_europa_league",
-   "start": "2026-12-10T20:00:00Z"
-  },
-  {
-   "away": "OFI Crete",
-   "books": {
-    "atg_se": {
-     "h2h": {
-      "away": 20.0,
-      "draw": 10.0,
-      "home": 1.14
-     }
-    },
-    "betinia_se": {
-     "h2h": {
-      "away": 17.0,
-      "draw": 8.5,
-      "home": 1.12
-     }
-    },
-    "betmgm_se": {
-     "h2h": {
-      "away": 15.0,
-      "draw": 8.5,
-      "home": 1.11
-     }
-    },
-    "betsson": {
-     "h2h": {
-      "away": 23.0,
-      "draw": 10.5,
-      "home": 1.11
-     }
-    },
-    "campobet_se": {
-     "h2h": {
-      "away": 17.0,
-      "draw": 8.5,
-      "home": 1.12
-     }
-    },
-    "expekt_se": {
-     "h2h": {
-      "away": 18.0,
-      "draw": 9.5,
-      "home": 1.12
-     }
-    },
-    "hajper_se": {
-     "h2h": {
-      "away": 17.0,
-      "draw": 9.0,
-      "home": 1.11
-     }
-    },
-    "leovegas_se": {
-     "h2h": {
-      "away": 16.0,
-      "draw": 9.0,
-      "home": 1.11
-     }
-    },
-    "mrgreen_se": {
-     "h2h": {
-      "away": 15.0,
-      "draw": 8.5,
-      "home": 1.12
-     }
-    },
-    "nordicbet": {
-     "h2h": {
-      "away": 23.0,
-      "draw": 10.5,
-      "home": 1.11
-     }
-    },
-    "sport888_se": {
-     "h2h": {
-      "away": 15.0,
-      "draw": 8.5,
-      "home": 1.12
-     }
-    },
-    "svenskaspel_se": {
-     "h2h": {
-      "away": 20.0,
-      "draw": 10.0,
-      "home": 1.14
-     }
-    },
-    "unibet_se": {
-     "h2h": {
-      "away": 20.0,
-      "draw": 10.0,
-      "home": 1.14
-     }
-    }
-   },
-   "home": "Benfica",
-   "id": "1d860010d70f018a5ea87b50f00d44de",
-   "league": "UEFA - Europa League",
-   "sportKey": "soccer_uefa_europa_league",
-   "start": "2026-12-10T20:00:00Z"
-  },
-  {
-   "away": "Viktoria Plzeň",
-   "books": {
-    "atg_se": {
-     "h2h": {
-      "away": 15.0,
-      "draw": 8.0,
-      "home": 1.21
-     }
-    },
-    "betinia_se": {
-     "h2h": {
-      "away": 12.0,
-      "draw": 6.67,
-      "home": 1.2
-     }
-    },
-    "betmgm_se": {
-     "h2h": {
-      "away": 11.5,
-      "draw": 6.75,
-      "home": 1.16
-     }
-    },
-    "betsson": {
-     "h2h": {
-      "away": 13.0,
-      "draw": 7.7,
-      "home": 1.2
-     }
-    },
-    "campobet_se": {
-     "h2h": {
-      "away": 12.0,
-      "draw": 6.67,
-      "home": 1.2
-     }
-    },
-    "expekt_se": {
-     "h2h": {
-      "away": 14.0,
-      "draw": 7.5,
-      "home": 1.18
-     }
-    },
-    "hajper_se": {
-     "h2h": {
-      "away": 10.75,
-      "draw": 6.9,
-      "home": 1.2
-     }
-    },
-    "leovegas_se": {
-     "h2h": {
-      "away": 12.5,
-      "draw": 7.0,
-      "home": 1.17
-     }
-    },
-    "mrgreen_se": {
-     "h2h": {
-      "away": 12.0,
-      "draw": 6.5,
-      "home": 1.2
-     }
-    },
-    "nordicbet": {
-     "h2h": {
-      "away": 13.0,
-      "draw": 7.7,
-      "home": 1.2
-     }
-    },
-    "sport888_se": {
-     "h2h": {
-      "away": 12.0,
-      "draw": 6.5,
-      "home": 1.2
-     }
-    },
-    "svenskaspel_se": {
-     "h2h": {
-      "away": 15.0,
-      "draw": 8.0,
-      "home": 1.21
-     }
-    },
-    "unibet_se": {
-     "h2h": {
-      "away": 15.0,
-      "draw": 8.0,
-      "home": 1.21
-     }
-    }
-   },
-   "home": "Bournemouth",
-   "id": "d62405187df08a62c8248b1e99618f92",
-   "league": "UEFA - Europa League",
-   "sportKey": "soccer_uefa_europa_league",
-   "start": "2026-12-10T20:00:00Z"
-  },
-  {
-   "away": "Ferencváros TC",
-   "books": {
-    "atg_se": {
-     "h2h": {
-      "away": 2.63,
-      "draw": 3.65,
-      "home": 2.7
-     }
-    },
-    "betinia_se": {
-     "h2h": {
-      "away": 2.43,
-      "draw": 3.5,
-      "home": 2.71
-     }
-    },
-    "betmgm_se": {
-     "h2h": {
-      "away": 2.48,
-      "draw": 3.35,
-      "home": 2.5
-     }
-    },
-    "betsson": {
-     "h2h": {
-      "away": 2.45,
-      "draw": 3.55,
-      "home": 2.85
-     }
-    },
-    "campobet_se": {
-     "h2h": {
-      "away": 2.43,
-      "draw": 3.5,
-      "home": 2.71
-     }
-    },
-    "expekt_se": {
-     "h2h": {
-      "away": 2.55,
-      "draw": 3.55,
-      "home": 2.6
-     }
-    },
-    "hajper_se": {
-     "h2h": {
-      "away": 2.41,
-      "draw": 3.4,
-      "home": 2.75
-     }
-    },
-    "leovegas_se": {
      "h2h": {
       "away": 2.5,
-      "draw": 3.45,
-      "home": 2.55
-     }
-    },
-    "mrgreen_se": {
-     "h2h": {
-      "away": 2.4,
-      "draw": 3.3,
-      "home": 2.62
+      "home": 1.53
      }
     },
     "nordicbet": {
      "h2h": {
-      "away": 2.45,
-      "draw": 3.55,
-      "home": 2.85
+      "away": 2.51,
+      "home": 1.53
      }
     },
     "sport888_se": {
      "h2h": {
-      "away": 2.4,
-      "draw": 3.3,
-      "home": 2.62
+      "away": 2.5,
+      "home": 1.53
      }
     },
     "svenskaspel_se": {
      "h2h": {
-      "away": 2.63,
-      "draw": 3.65,
-      "home": 2.7
+      "away": 3.65,
+      "draw": 4.7,
+      "home": 1.83
      }
     },
     "unibet_se": {
      "h2h": {
-      "away": 2.63,
-      "draw": 3.65,
-      "home": 2.7
+      "away": 3.65,
+      "draw": 4.7,
+      "home": 1.83
      }
     }
    },
-   "home": "Lech Poznań",
-   "id": "6c9201a6b009c1ef18018ccbaf9c8e58",
-   "league": "UEFA - Europa League",
-   "sportKey": "soccer_uefa_europa_league",
-   "start": "2026-12-10T20:00:00Z"
+   "home": "Dallas Stars",
+   "id": "7d0518c089c23ed9ebc53e6595221fd4",
+   "league": "NHL",
+   "sportKey": "icehockey_nhl",
+   "start": "2026-12-10T00:40:00Z"
   },
   {
-   "away": "Lillestrom",
+   "away": "San Jose Sharks",
    "books": {
     "atg_se": {
      "h2h": {
-      "away": 5.0,
-      "draw": 4.0,
-      "home": 1.75
+      "away": 3.7,
+      "draw": 4.7,
+      "home": 1.83
      }
     },
     "betinia_se": {
      "h2h": {
-      "away": 4.75,
-      "draw": 3.8,
-      "home": 1.69
+      "away": 2.75,
+      "home": 1.48
      }
     },
     "betmgm_se": {
      "h2h": {
-      "away": 4.5,
-      "draw": 3.65,
-      "home": 1.67
+      "away": 3.7,
+      "draw": 4.7,
+      "home": 1.83
      }
     },
     "betsson": {
      "h2h": {
-      "away": 4.8,
-      "draw": 3.95,
-      "home": 1.72
+      "away": 2.72,
+      "home": 1.46
      }
     },
     "campobet_se": {
      "h2h": {
-      "away": 4.75,
-      "draw": 3.8,
-      "home": 1.69
+      "away": 2.75,
+      "home": 1.48
      }
     },
     "expekt_se": {
      "h2h": {
-      "away": 4.75,
-      "draw": 3.85,
-      "home": 1.7
+      "away": 3.6,
+      "draw": 4.6,
+      "home": 1.8
      }
     },
     "hajper_se": {
      "h2h": {
-      "away": 4.5,
-      "draw": 3.75,
-      "home": 1.72
+      "away": 2.6,
+      "home": 1.48
      }
     },
     "leovegas_se": {
      "h2h": {
-      "away": 4.6,
-      "draw": 3.7,
-      "home": 1.68
+      "away": 3.7,
+      "draw": 4.7,
+      "home": 1.83
      }
     },
     "mrgreen_se": {
      "h2h": {
-      "away": 4.6,
-      "draw": 3.6,
-      "home": 1.7
+      "away": 2.6,
+      "home": 1.5
      }
     },
     "nordicbet": {
      "h2h": {
-      "away": 4.8,
-      "draw": 3.95,
-      "home": 1.72
+      "away": 2.72,
+      "home": 1.46
      }
     },
     "sport888_se": {
      "h2h": {
-      "away": 4.6,
-      "draw": 3.6,
-      "home": 1.7
+      "away": 2.6,
+      "home": 1.5
      }
     },
     "svenskaspel_se": {
      "h2h": {
-      "away": 5.0,
-      "draw": 4.0,
-      "home": 1.75
+      "away": 3.7,
+      "draw": 4.7,
+      "home": 1.83
      }
     },
     "unibet_se": {
      "h2h": {
-      "away": 5.0,
-      "draw": 4.0,
-      "home": 1.75
+      "away": 3.7,
+      "draw": 4.7,
+      "home": 1.83
      }
     }
    },
-   "home": "PFC Levski Sofia",
-   "id": "6e75fd0183488ce2a880e4f6d750f38a",
-   "league": "UEFA - Europa League",
-   "sportKey": "soccer_uefa_europa_league",
-   "start": "2026-12-10T20:00:00Z"
-  },
-  {
-   "away": "Union Saint-Gilloise",
-   "books": {
-    "atg_se": {
-     "h2h": {
-      "away": 3.3,
-      "draw": 3.8,
-      "home": 2.2
-     }
-    },
-    "betinia_se": {
-     "h2h": {
-      "away": 3.1,
-      "draw": 3.4,
-      "home": 2.22
-     }
-    },
-    "betmgm_se": {
-     "h2h": {
-      "away": 3.05,
-      "draw": 3.5,
-      "home": 2.07
-     }
-    },
-    "betsson": {
-     "h2h": {
-      "away": 3.1,
-      "draw": 3.45,
-      "home": 2.32
-     }
-    },
-    "campobet_se": {
-     "h2h": {
-      "away": 3.1,
-      "draw": 3.4,
-      "home": 2.22
-     }
-    },
-    "expekt_se": {
-     "h2h": {
-      "away": 3.15,
-      "draw": 3.65,
-      "home": 2.14
-     }
-    },
-    "hajper_se": {
-     "h2h": {
-      "away": 3.1,
-      "draw": 3.4,
-      "home": 2.21
-     }
-    },
-    "leovegas_se": {
-     "h2h": {
-      "away": 3.1,
-      "draw": 3.55,
-      "home": 2.1
-     }
-    },
-    "mrgreen_se": {
-     "h2h": {
-      "away": 3.1,
-      "draw": 3.3,
-      "home": 2.1
-     }
-    },
-    "nordicbet": {
-     "h2h": {
-      "away": 3.1,
-      "draw": 3.45,
-      "home": 2.32
-     }
-    },
-    "sport888_se": {
-     "h2h": {
-      "away": 3.1,
-      "draw": 3.3,
-      "home": 2.1
-     }
-    },
-    "svenskaspel_se": {
-     "h2h": {
-      "away": 3.3,
-      "draw": 3.8,
-      "home": 2.2
-     }
-    },
-    "unibet_se": {
-     "h2h": {
-      "away": 3.3,
-      "draw": 3.8,
-      "home": 2.2
-     }
-    }
-   },
-   "home": "Lyon",
-   "id": "41c7087b2fc732932a7f4fb1fbe9c949",
-   "league": "UEFA - Europa League",
-   "sportKey": "soccer_uefa_europa_league",
-   "start": "2026-12-10T20:00:00Z"
-  },
-  {
-   "away": "Torreense",
-   "books": {
-    "atg_se": {
-     "h2h": {
-      "away": 14.0,
-      "draw": 8.5,
-      "home": 1.2
-     }
-    },
-    "betinia_se": {
-     "h2h": {
-      "away": 14.0,
-      "draw": 8.0,
-      "home": 1.15
-     }
-    },
-    "betmgm_se": {
-     "h2h": {
-      "away": 11.5,
-      "draw": 7.0,
-      "home": 1.16
-     }
-    },
-    "betsson": {
-     "h2h": {
-      "away": 19.5,
-      "draw": 8.7,
-      "home": 1.14
-     }
-    },
-    "campobet_se": {
-     "h2h": {
-      "away": 14.0,
-      "draw": 8.0,
-      "home": 1.15
-     }
-    },
-    "expekt_se": {
-     "h2h": {
-      "away": 13.0,
-      "draw": 8.0,
-      "home": 1.18
-     }
-    },
-    "hajper_se": {
-     "h2h": {
-      "away": 14.0,
-      "draw": 8.0,
-      "home": 1.15
-     }
-    },
-    "leovegas_se": {
-     "h2h": {
-      "away": 12.0,
-      "draw": 7.5,
-      "home": 1.17
-     }
-    },
-    "mrgreen_se": {
-     "h2h": {
-      "away": 13.0,
-      "draw": 7.0,
-      "home": 1.17
-     }
-    },
-    "nordicbet": {
-     "h2h": {
-      "away": 19.5,
-      "draw": 8.7,
-      "home": 1.14
-     }
-    },
-    "sport888_se": {
-     "h2h": {
-      "away": 13.0,
-      "draw": 7.0,
-      "home": 1.17
-     }
-    },
-    "svenskaspel_se": {
-     "h2h": {
-      "away": 14.0,
-      "draw": 8.5,
-      "home": 1.2
-     }
-    },
-    "unibet_se": {
-     "h2h": {
-      "away": 14.0,
-      "draw": 8.5,
-      "home": 1.2
-     }
-    }
-   },
-   "home": "Real Sociedad",
-   "id": "e0e928315b7daa85f25d40219a120598",
-   "league": "UEFA - Europa League",
-   "sportKey": "soccer_uefa_europa_league",
-   "start": "2026-12-10T20:00:00Z"
-  },
-  {
-   "away": "Sparta Prague",
-   "books": {
-    "atg_se": {
-     "h2h": {
-      "away": 3.45,
-      "draw": 4.2,
-      "home": 2.02
-     }
-    },
-    "betinia_se": {
-     "h2h": {
-      "away": 3.33,
-      "draw": 4.0,
-      "home": 1.95
-     }
-    },
-    "betmgm_se": {
-     "h2h": {
-      "away": 3.15,
-      "draw": 3.8,
-      "home": 1.92
-     }
-    },
-    "betsson": {
-     "h2h": {
-      "away": 3.5,
-      "draw": 3.9,
-      "home": 2.0
-     }
-    },
-    "campobet_se": {
-     "h2h": {
-      "away": 3.33,
-      "draw": 4.0,
-      "home": 1.95
-     }
-    },
-    "expekt_se": {
-     "h2h": {
-      "away": 3.3,
-      "draw": 4.0,
-      "home": 1.96
-     }
-    },
-    "hajper_se": {
-     "h2h": {
-      "away": 3.35,
-      "draw": 3.65,
-      "home": 2.01
-     }
-    },
-    "leovegas_se": {
-     "h2h": {
-      "away": 3.25,
-      "draw": 3.9,
-      "home": 1.93
-     }
-    },
-    "mrgreen_se": {
-     "h2h": {
-      "away": 3.3,
-      "draw": 3.6,
-      "home": 1.95
-     }
-    },
-    "nordicbet": {
-     "h2h": {
-      "away": 3.5,
-      "draw": 3.9,
-      "home": 2.0
-     }
-    },
-    "sport888_se": {
-     "h2h": {
-      "away": 3.3,
-      "draw": 3.6,
-      "home": 1.95
-     }
-    },
-    "svenskaspel_se": {
-     "h2h": {
-      "away": 3.45,
-      "draw": 4.2,
-      "home": 2.02
-     }
-    },
-    "unibet_se": {
-     "h2h": {
-      "away": 3.45,
-      "draw": 4.2,
-      "home": 2.02
-     }
-    }
-   },
-   "home": "Salzburg",
-   "id": "ab3c975c1f43f7ba6b479dc06b2d2394",
-   "league": "UEFA - Europa League",
-   "sportKey": "soccer_uefa_europa_league",
-   "start": "2026-12-10T20:00:00Z"
+   "home": "Los Angeles Kings",
+   "id": "9d1fd3f54c81ab258ef6e2ffb752b346",
+   "league": "NHL",
+   "sportKey": "icehockey_nhl",
+   "start": "2026-12-10T02:40:00Z"
   },
   {
    "away": "Mallorca",
    "books": {
     "atg_se": {
      "h2h": {
-      "away": 2.7,
+      "away": 2.8,
       "draw": 3.3,
-      "home": 2.55
+      "home": 2.48
      }
     },
     "betinia_se": {
      "h2h": {
-      "away": 2.86,
-      "draw": 3.25,
-      "home": 2.36
+      "away": 2.75,
+      "draw": 3.2,
+      "home": 2.55
      }
     },
     "betmgm_se": {
      "h2h": {
-      "away": 2.55,
+      "away": 2.65,
       "draw": 3.15,
-      "home": 2.43
+      "home": 2.35
      }
     },
     "betsson": {
@@ -1851,16 +471,16 @@
     },
     "campobet_se": {
      "h2h": {
-      "away": 2.86,
-      "draw": 3.25,
-      "home": 2.36
+      "away": 2.75,
+      "draw": 3.2,
+      "home": 2.55
      }
     },
     "expekt_se": {
      "h2h": {
-      "away": 2.55,
+      "away": 2.65,
       "draw": 3.15,
-      "home": 2.45
+      "home": 2.35
      }
     },
     "hajper_se": {
@@ -1872,16 +492,16 @@
     },
     "leovegas_se": {
      "h2h": {
-      "away": 2.55,
+      "away": 2.65,
       "draw": 3.15,
-      "home": 2.43
+      "home": 2.35
      }
     },
     "mrgreen_se": {
      "h2h": {
-      "away": 2.75,
-      "draw": 3.2,
-      "home": 2.45
+      "away": 2.7,
+      "draw": 3.1,
+      "home": 2.5
      }
     },
     "nordicbet": {
@@ -1893,16 +513,16 @@
     },
     "svenskaspel_se": {
      "h2h": {
-      "away": 2.7,
+      "away": 2.8,
       "draw": 3.3,
-      "home": 2.55
+      "home": 2.48
      }
     },
     "unibet_se": {
      "h2h": {
-      "away": 2.7,
+      "away": 2.8,
       "draw": 3.3,
-      "home": 2.55
+      "home": 2.48
      }
     }
    },
@@ -1924,8 +544,8 @@
     },
     "betinia_se": {
      "h2h": {
-      "away": 4.75,
-      "draw": 4.0,
+      "away": 5.33,
+      "draw": 3.8,
       "home": 1.62
      }
     },
@@ -1938,15 +558,15 @@
     },
     "betsson": {
      "h2h": {
-      "away": 4.9,
+      "away": 5.1,
       "draw": 3.85,
-      "home": 1.6
+      "home": 1.58
      }
     },
     "campobet_se": {
      "h2h": {
-      "away": 4.75,
-      "draw": 4.0,
+      "away": 5.33,
+      "draw": 3.8,
       "home": 1.62
      }
     },
@@ -1959,9 +579,9 @@
     },
     "hajper_se": {
      "h2h": {
-      "away": 5.0,
-      "draw": 3.95,
-      "home": 1.6
+      "away": 5.1,
+      "draw": 4.0,
+      "home": 1.58
      }
     },
     "leovegas_se": {
@@ -1973,16 +593,16 @@
     },
     "mrgreen_se": {
      "h2h": {
-      "away": 4.8,
-      "draw": 3.9,
-      "home": 1.61
+      "away": 5.0,
+      "draw": 3.8,
+      "home": 1.6
      }
     },
     "nordicbet": {
      "h2h": {
-      "away": 4.9,
+      "away": 5.1,
       "draw": 3.85,
-      "home": 1.6
+      "home": 1.58
      }
     },
     "svenskaspel_se": {
@@ -2018,9 +638,9 @@
     },
     "betinia_se": {
      "h2h": {
-      "away": 3.8,
+      "away": 4.0,
       "draw": 3.25,
-      "home": 1.96
+      "home": 1.95
      }
     },
     "betmgm_se": {
@@ -2032,16 +652,16 @@
     },
     "betsson": {
      "h2h": {
-      "away": 3.85,
+      "away": 3.95,
       "draw": 3.2,
-      "home": 1.92
+      "home": 1.9
      }
     },
     "campobet_se": {
      "h2h": {
-      "away": 3.8,
+      "away": 4.0,
       "draw": 3.25,
-      "home": 1.96
+      "home": 1.95
      }
     },
     "expekt_se": {
@@ -2053,9 +673,9 @@
     },
     "hajper_se": {
      "h2h": {
-      "away": 3.9,
-      "draw": 3.25,
-      "home": 1.95
+      "away": 4.0,
+      "draw": 3.3,
+      "home": 1.9
      }
     },
     "leovegas_se": {
@@ -2067,16 +687,16 @@
     },
     "mrgreen_se": {
      "h2h": {
-      "away": 3.9,
+      "away": 4.0,
       "draw": 3.25,
-      "home": 1.95
+      "home": 1.91
      }
     },
     "nordicbet": {
      "h2h": {
-      "away": 3.85,
+      "away": 3.95,
       "draw": 3.2,
-      "home": 1.92
+      "home": 1.9
      }
     },
     "svenskaspel_se": {
@@ -2953,7 +1573,7 @@
      "h2h": {
       "away": 3.67,
       "draw": 3.25,
-      "home": 1.96
+      "home": 2.0
      }
     },
     "betmgm_se": {
@@ -2974,7 +1594,7 @@
      "h2h": {
       "away": 3.67,
       "draw": 3.25,
-      "home": 1.96
+      "home": 2.0
      }
     },
     "expekt_se": {
@@ -3168,38 +1788,38 @@
   ],
   "calls": [
    {
-    "at": "2026-12-08T19:46:56Z",
+    "at": "2026-12-09T03:44:51Z",
     "credits": 1,
-    "events": 18,
-    "key": "soccer_uefa_europa_league",
-    "league": "UEFA - Europa League"
+    "events": 6,
+    "key": "icehockey_nhl",
+    "league": "NHL"
    },
    {
-    "at": "2026-12-08T19:46:56Z",
+    "at": "2026-12-09T03:44:52Z",
     "credits": 1,
     "events": 14,
     "key": "soccer_spain_segunda_division",
     "league": "Spain - Segunda Division"
    },
    {
-    "at": "2026-12-08T19:47:09Z",
+    "at": "2026-12-09T03:45:04Z",
     "error": "HTTP 422",
     "key": "americanfootball_ncaaf_championship_winner",
     "league": "England - Championship"
    }
   ],
   "cap": 450,
-  "creditsThisMonth": 87,
-  "creditsToday": 14,
+  "creditsThisMonth": 90,
+  "creditsToday": 3,
   "day": 14,
-  "events": 32,
-  "fetchedAt": "2026-12-08T19:47:09Z",
+  "events": 20,
+  "fetchedAt": "2026-12-09T03:45:04Z",
   "hisBooks": [
    "betmgm_se",
    "svenskaspel_se"
   ],
   "keys": [
-   "soccer_uefa_europa_league",
+   "icehockey_nhl",
    "soccer_spain_segunda_division",
    "americanfootball_ncaaf_championship_winner"
   ],
