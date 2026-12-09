@@ -707,11 +707,30 @@
    ],
    "sport": "nhl",
    "start": "2026-12-09T01:00:00Z"
+  },
+  {
+   "away": "Kraken",
+   "awayAbbrev": "SEA",
+   "ended": "OT",
+   "home": "Sharks",
+   "homeAbbrev": "SJS",
+   "id": "2026020495",
+   "league": "NHL",
+   "reg": [
+    4,
+    4
+   ],
+   "score": [
+    5,
+    4
+   ],
+   "sport": "nhl",
+   "start": "2026-12-09T03:00:00Z"
   }
  ],
  "meta": {
-  "fetchedAt": "2026-12-09T05:16:57Z",
-  "matches": 38,
+  "fetchedAt": "2026-12-09T06:17:22Z",
+  "matches": 39,
   "note": "settle bets with jarvis/settle.py; football cards = yellow + red as FotMob counts them; goals markets settle on the score after 90 minutes (ended AET/Pen -> needs a manual check)",
   "sources": {
    "fotmob": {
@@ -719,7 +738,7 @@
     "ok": false
    },
    "nhl": {
-    "new": 0,
+    "new": 1,
     "ok": true
    },
    "shl": {
