@@ -1,25 +1,6 @@
 {
  "matches": [
   {
-   "away": "Kraken",
-   "awayAbbrev": "SEA",
-   "ended": "REG",
-   "home": "Ducks",
-   "homeAbbrev": "ANA",
-   "id": "2026020463",
-   "league": "NHL",
-   "reg": [
-    7,
-    4
-   ],
-   "score": [
-    7,
-    4
-   ],
-   "sport": "nhl",
-   "start": "2026-12-05T03:00:00Z"
-  },
-  {
    "away": "Timrå IK",
    "ended": "REG",
    "home": "Djurgårdens IF",
@@ -555,11 +536,125 @@
    ],
    "sport": "nhl",
    "start": "2026-12-08T02:00:00Z"
+  },
+  {
+   "away": "Golden Knights",
+   "awayAbbrev": "VGK",
+   "ended": "REG",
+   "home": "Canadiens",
+   "homeAbbrev": "MTL",
+   "id": "2026020486",
+   "league": "NHL",
+   "reg": [
+    3,
+    5
+   ],
+   "score": [
+    3,
+    5
+   ],
+   "sport": "nhl",
+   "start": "2026-12-09T00:00:00Z"
+  },
+  {
+   "away": "Ducks",
+   "awayAbbrev": "ANA",
+   "ended": "REG",
+   "home": "Senators",
+   "homeAbbrev": "OTT",
+   "id": "2026020487",
+   "league": "NHL",
+   "reg": [
+    6,
+    1
+   ],
+   "score": [
+    6,
+    1
+   ],
+   "sport": "nhl",
+   "start": "2026-12-09T00:00:00Z"
+  },
+  {
+   "away": "Bruins",
+   "awayAbbrev": "BOS",
+   "ended": "REG",
+   "home": "Panthers",
+   "homeAbbrev": "FLA",
+   "id": "2026020488",
+   "league": "NHL",
+   "reg": [
+    7,
+    3
+   ],
+   "score": [
+    7,
+    3
+   ],
+   "sport": "nhl",
+   "start": "2026-12-09T00:00:00Z"
+  },
+  {
+   "away": "Rangers",
+   "awayAbbrev": "NYR",
+   "ended": "REG",
+   "home": "Hurricanes",
+   "homeAbbrev": "CAR",
+   "id": "2026020490",
+   "league": "NHL",
+   "reg": [
+    6,
+    0
+   ],
+   "score": [
+    6,
+    0
+   ],
+   "sport": "nhl",
+   "start": "2026-12-09T00:00:00Z"
+  },
+  {
+   "away": "Flyers",
+   "awayAbbrev": "PHI",
+   "ended": "REG",
+   "home": "Jets",
+   "homeAbbrev": "WPG",
+   "id": "2026020492",
+   "league": "NHL",
+   "reg": [
+    4,
+    3
+   ],
+   "score": [
+    4,
+    3
+   ],
+   "sport": "nhl",
+   "start": "2026-12-09T00:00:00Z"
+  },
+  {
+   "away": "Blackhawks",
+   "awayAbbrev": "CHI",
+   "ended": "REG",
+   "home": "Penguins",
+   "homeAbbrev": "PIT",
+   "id": "2026020489",
+   "league": "NHL",
+   "reg": [
+    5,
+    3
+   ],
+   "score": [
+    5,
+    3
+   ],
+   "sport": "nhl",
+   "start": "2026-12-09T00:30:00Z"
   }
  ],
  "meta": {
-  "fetchedAt": "2026-12-09T02:31:22Z",
-  "matches": 30,
+  "fetchedAt": "2026-12-09T03:18:13Z",
+  "matches": 35,
   "note": "settle bets with jarvis/settle.py; football cards = yellow + red as FotMob counts them; goals markets settle on the score after 90 minutes (ended AET/Pen -> needs a manual check)",
   "sources": {
    "fotmob": {
@@ -567,7 +662,7 @@
     "ok": false
    },
    "nhl": {
-    "new": 0,
+    "new": 6,
     "ok": true
    },
    "shl": {
