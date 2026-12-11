@@ -1,100 +1,6 @@
 {
- "favourites": [
-  {
-   "event": "Al-Kholood – Al-Hilal",
-   "fair": 1.25,
-   "key": "Match_result_Al_Hilal",
-   "matchId": "2026-12-11-al-kholood-al-hilal",
-   "minOdds": 1.23,
-   "odds": 1.1905,
-   "pMarket": 79.8,
-   "pick": "Al-Hilal (Match result)",
-   "prob": 79.8,
-   "start": "2026-12-11T14:50:00Z",
-   "value": false
-  },
-  {
-   "event": "Al-Qadisiyah – Al-Fateh",
-   "fair": 1.29,
-   "key": "Match_result_Al_Qadisiyah",
-   "matchId": "2026-12-11-al-qadisiyah-al-fateh",
-   "minOdds": 1.33,
-   "odds": 1.2283,
-   "pMarket": 77.8,
-   "pick": "Al-Qadisiyah (Match result)",
-   "prob": 77.8,
-   "start": "2026-12-11T11:40:00Z",
-   "value": false
-  },
-  {
-   "event": "Hertha BSC – Darmstadt",
-   "fair": 1.38,
-   "key": "Match_result_Hertha_BSC",
-   "matchId": "2026-12-12-hertha-bsc-darmstadt",
-   "minOdds": 1.42,
-   "odds": 1.3115,
-   "pMarket": 72.7,
-   "pick": "Hertha BSC (Match result)",
-   "prob": 72.7,
-   "start": "2026-12-12T12:00:00Z",
-   "value": false
-  },
-  {
-   "event": "Al-Nassr – Al-Shabab",
-   "fair": 1.52,
-   "key": "Match_result_Al_Nassr",
-   "matchId": "2026-12-12-al-nassr-al-shabab",
-   "minOdds": 1.57,
-   "odds": 1.4149,
-   "pMarket": 65.9,
-   "pick": "Al-Nassr (Match result)",
-   "prob": 65.9,
-   "start": "2026-12-12T17:30:00Z",
-   "value": false
-  },
-  {
-   "event": "Nancy – Clermont",
-   "fair": 1.61,
-   "key": "Match_result_Nancy",
-   "matchId": "2026-12-11-nancy-clermont",
-   "minOdds": 1.67,
-   "odds": 1.5405,
-   "pMarket": 62.0,
-   "pick": "Nancy (Match result)",
-   "prob": 62.0,
-   "start": "2026-12-11T19:00:00Z",
-   "value": false
-  },
-  {
-   "event": "Nantes – Annecy",
-   "fair": 1.67,
-   "key": "Match_result_Nantes",
-   "matchId": "2026-12-11-nantes-annecy",
-   "minOdds": 1.72,
-   "odds": 1.5917,
-   "pMarket": 60.0,
-   "pick": "Nantes (Match result)",
-   "prob": 60.0,
-   "start": "2026-12-11T19:00:00Z",
-   "value": false
-  }
- ],
- "hunts": [
-  {
-   "event": "Pau FC – Saint-Etienne",
-   "fair": 4.41,
-   "key": "Match_result_Pau_FC",
-   "matchId": "2026-12-12-pau-fc-saint-etienne",
-   "minOdds": 4.54,
-   "move": 1.7,
-   "pick": "Pau FC (Match result)",
-   "pinnacle": 4.17,
-   "prob": 22.7,
-   "since": "2026-12-10T13:47:02Z",
-   "start": "2026-12-12T13:00:00Z",
-   "wasProb": 21.0
-  }
- ],
+ "favourites": [],
+ "hunts": [],
  "matches": [
   {
    "coverage": 71,
@@ -13926,7 +13832,7 @@
      "minOdds": 3.45,
      "odds": 3.5,
      "pMarket": 29.9,
-     "post": true,
+     "post": false,
      "prob": 29.9,
      "probModel": 20.7,
      "selection": "Draw",
@@ -41557,81 +41463,25 @@
  "meta": {
   "bookPriced": 10,
   "decisionVersion": "3.14",
-  "fetchedAt": "2026-12-11T02:35:38Z",
+  "fetchedAt": "2026-12-11T06:48:00Z",
   "matches": 89,
   "note": "priced by code from repo data and Pinnacle; line-ups, injuries and referees are NOT known to the robot",
   "oddsFetchedAt": "2026-12-11T02:35:34Z",
-  "products": 1,
+  "products": 0,
   "profile": "value",
-  "repoCommit": "4da8fbee84b036dd0deb961ce6152c8c4e3c87f3",
+  "repoCommit": "8b53971a6f19bd05e4441d27b6a21f0a722caa5f",
   "rules": "v1",
   "skipped": 0
  },
- "products": [
-  {
-   "event": "Kalamata – Panetolikos",
-   "line": {
-    "anchored": true,
-    "book": "betmgm_se",
-    "bookOdds": {
-     "betmgm_se": 3.5,
-     "svenskaspel_se": 3.5
-    },
-    "bookPrice": 3.5,
-    "ev": 4.7,
-    "fair": 3.34,
-    "gap": 0.0,
-    "group": "Match result",
-    "key": "Match_result_Draw",
-    "minOdds": 3.45,
-    "minOddsV1": 3.45,
-    "minOddsV2": 3.45,
-    "nEff": 20000,
-    "odds": 3.5,
-    "oddsAgeMin": 0,
-    "oddsStale": false,
-    "pMarket": 29.9,
-    "pMarketKind": "novig",
-    "pQ": 29.7,
-    "prob": 29.9,
-    "probHigh": 29.9,
-    "probLow": 29.9,
-    "probModel": 20.7,
-    "qualityBreakdown": {
-     "data": 7,
-     "ev": 14.2,
-     "evidence": 9,
-     "info": 2,
-     "market": 10,
-     "model": 20
-    },
-    "qualityScore": 62,
-    "selection": "Draw",
-    "status": "active",
-    "v1": {
-     "post": true,
-     "why": []
-    },
-    "v2": {
-     "post": true,
-     "why": []
-    }
-   },
-   "matchId": "2026-12-12-kalamata-panetolikos",
-   "needsSquadCheck": false,
-   "rank": 1,
-   "start": "2026-12-12T15:00:00Z",
-   "tier": "value"
-  }
- ],
+ "products": [],
  "skipped": [],
  "summary": {
-  "both": 1,
+  "both": 0,
   "lines": 6477,
   "priced": 1339,
   "v1Only": 0,
-  "v1Post": 1,
+  "v1Post": 0,
   "v2Only": 0,
-  "v2Post": 1
+  "v2Post": 0
  }
 }
