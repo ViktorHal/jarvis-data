@@ -455,11 +455,68 @@
    ],
    "sport": "nhl",
    "start": "2026-12-11T02:30:00Z"
+  },
+  {
+   "away": "Rangers",
+   "awayAbbrev": "NYR",
+   "ended": "OT",
+   "home": "Red Wings",
+   "homeAbbrev": "DET",
+   "id": "2026020510",
+   "league": "NHL",
+   "reg": [
+    4,
+    4
+   ],
+   "score": [
+    4,
+    5
+   ],
+   "sport": "nhl",
+   "start": "2026-12-12T00:00:00Z"
+  },
+  {
+   "away": "Flames",
+   "awayAbbrev": "CGY",
+   "ended": "REG",
+   "home": "Flyers",
+   "homeAbbrev": "PHI",
+   "id": "2026020511",
+   "league": "NHL",
+   "reg": [
+    4,
+    0
+   ],
+   "score": [
+    4,
+    0
+   ],
+   "sport": "nhl",
+   "start": "2026-12-12T00:00:00Z"
+  },
+  {
+   "away": "Islanders",
+   "awayAbbrev": "NYI",
+   "ended": "OT",
+   "home": "Hurricanes",
+   "homeAbbrev": "CAR",
+   "id": "2026020512",
+   "league": "NHL",
+   "reg": [
+    2,
+    2
+   ],
+   "score": [
+    3,
+    2
+   ],
+   "sport": "nhl",
+   "start": "2026-12-12T00:00:00Z"
   }
  ],
  "meta": {
-  "fetchedAt": "2026-12-12T02:17:54Z",
-  "matches": 24,
+  "fetchedAt": "2026-12-12T03:18:04Z",
+  "matches": 27,
   "note": "settle bets with jarvis/settle.py; football cards = yellow + red as FotMob counts them; goals markets settle on the score after 90 minutes (ended AET/Pen -> needs a manual check)",
   "sources": {
    "fotmob": {
@@ -467,7 +524,7 @@
     "ok": false
    },
    "nhl": {
-    "new": 0,
+    "new": 3,
     "ok": true
    },
    "shl": {
