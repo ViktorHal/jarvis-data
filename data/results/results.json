@@ -588,11 +588,30 @@
    ],
    "sport": "nhl",
    "start": "2026-12-13T03:00:00Z"
+  },
+  {
+   "away": "Bruins",
+   "awayAbbrev": "BOS",
+   "ended": "REG",
+   "home": "Hurricanes",
+   "homeAbbrev": "CAR",
+   "id": "2026020527",
+   "league": "NHL",
+   "reg": [
+    4,
+    1
+   ],
+   "score": [
+    4,
+    1
+   ],
+   "sport": "nhl",
+   "start": "2026-12-13T18:00:00Z"
   }
  ],
  "meta": {
-  "fetchedAt": "2026-12-13T20:18:07Z",
-  "matches": 31,
+  "fetchedAt": "2026-12-13T21:16:33Z",
+  "matches": 32,
   "note": "settle bets with jarvis/settle.py; football cards = yellow + red as FotMob counts them; goals markets settle on the score after 90 minutes (ended AET/Pen -> needs a manual check)",
   "sources": {
    "fotmob": {
@@ -600,7 +619,7 @@
     "ok": false
    },
    "nhl": {
-    "new": 0,
+    "new": 1,
     "ok": true
    },
    "shl": {
