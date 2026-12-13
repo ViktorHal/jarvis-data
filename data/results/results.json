@@ -1,25 +1,6 @@
 {
  "matches": [
   {
-   "away": "Kraken",
-   "awayAbbrev": "SEA",
-   "ended": "OT",
-   "home": "Sharks",
-   "homeAbbrev": "SJS",
-   "id": "2026020495",
-   "league": "NHL",
-   "reg": [
-    4,
-    4
-   ],
-   "score": [
-    5,
-    4
-   ],
-   "sport": "nhl",
-   "start": "2026-12-09T03:00:00Z"
-  },
-  {
    "away": "Red Wings",
    "awayAbbrev": "DET",
    "ended": "REG",
@@ -436,11 +417,106 @@
    ],
    "sport": "nhl",
    "start": "2026-12-12T20:30:00Z"
+  },
+  {
+   "away": "Ducks",
+   "awayAbbrev": "ANA",
+   "ended": "OT",
+   "home": "Sabres",
+   "homeAbbrev": "BUF",
+   "id": "2026020518",
+   "league": "NHL",
+   "reg": [
+    2,
+    2
+   ],
+   "score": [
+    3,
+    2
+   ],
+   "sport": "nhl",
+   "start": "2026-12-13T00:00:00Z"
+  },
+  {
+   "away": "Golden Knights",
+   "awayAbbrev": "VGK",
+   "ended": "OT",
+   "home": "Maple Leafs",
+   "homeAbbrev": "TOR",
+   "id": "2026020519",
+   "league": "NHL",
+   "reg": [
+    3,
+    3
+   ],
+   "score": [
+    4,
+    3
+   ],
+   "sport": "nhl",
+   "start": "2026-12-13T00:00:00Z"
+  },
+  {
+   "away": "Oilers",
+   "awayAbbrev": "EDM",
+   "ended": "OT",
+   "home": "Senators",
+   "homeAbbrev": "OTT",
+   "id": "2026020520",
+   "league": "NHL",
+   "reg": [
+    0,
+    0
+   ],
+   "score": [
+    0,
+    1
+   ],
+   "sport": "nhl",
+   "start": "2026-12-13T00:00:00Z"
+  },
+  {
+   "away": "Panthers",
+   "awayAbbrev": "FLA",
+   "ended": "SO",
+   "home": "Red Wings",
+   "homeAbbrev": "DET",
+   "id": "2026020521",
+   "league": "NHL",
+   "reg": [
+    4,
+    4
+   ],
+   "score": [
+    4,
+    5
+   ],
+   "sport": "nhl",
+   "start": "2026-12-13T00:00:00Z"
+  },
+  {
+   "away": "Mammoth",
+   "awayAbbrev": "UTA",
+   "ended": "REG",
+   "home": "Blackhawks",
+   "homeAbbrev": "CHI",
+   "id": "2026020522",
+   "league": "NHL",
+   "reg": [
+    1,
+    7
+   ],
+   "score": [
+    1,
+    7
+   ],
+   "sport": "nhl",
+   "start": "2026-12-13T00:00:00Z"
   }
  ],
  "meta": {
-  "fetchedAt": "2026-12-13T02:17:30Z",
-  "matches": 23,
+  "fetchedAt": "2026-12-13T03:17:55Z",
+  "matches": 27,
   "note": "settle bets with jarvis/settle.py; football cards = yellow + red as FotMob counts them; goals markets settle on the score after 90 minutes (ended AET/Pen -> needs a manual check)",
   "sources": {
    "fotmob": {
@@ -448,7 +524,7 @@
     "ok": false
    },
    "nhl": {
-    "new": 0,
+    "new": 5,
     "ok": true
    },
    "shl": {
