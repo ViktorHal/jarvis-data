@@ -569,11 +569,30 @@
    ],
    "sport": "nhl",
    "start": "2026-12-13T18:00:00Z"
+  },
+  {
+   "away": "Blue Jackets",
+   "awayAbbrev": "CBJ",
+   "ended": "REG",
+   "home": "Rangers",
+   "homeAbbrev": "NYR",
+   "id": "2026020528",
+   "league": "NHL",
+   "reg": [
+    2,
+    1
+   ],
+   "score": [
+    2,
+    1
+   ],
+   "sport": "nhl",
+   "start": "2026-12-13T23:00:00Z"
   }
  ],
  "meta": {
-  "fetchedAt": "2026-12-14T01:18:09Z",
-  "matches": 30,
+  "fetchedAt": "2026-12-14T02:16:49Z",
+  "matches": 31,
   "note": "settle bets with jarvis/settle.py; football cards = yellow + red as FotMob counts them; goals markets settle on the score after 90 minutes (ended AET/Pen -> needs a manual check)",
   "sources": {
    "fotmob": {
@@ -581,7 +600,7 @@
     "ok": false
    },
    "nhl": {
-    "new": 0,
+    "new": 1,
     "ok": true
    },
    "shl": {
