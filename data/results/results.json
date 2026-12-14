@@ -607,11 +607,30 @@
    ],
    "sport": "nhl",
    "start": "2026-12-14T01:00:00Z"
+  },
+  {
+   "away": "Sabres",
+   "awayAbbrev": "BUF",
+   "ended": "OT",
+   "home": "Senators",
+   "homeAbbrev": "OTT",
+   "id": "2026020531",
+   "league": "NHL",
+   "reg": [
+    3,
+    3
+   ],
+   "score": [
+    3,
+    4
+   ],
+   "sport": "nhl",
+   "start": "2026-12-14T19:00:00Z"
   }
  ],
  "meta": {
-  "fetchedAt": "2026-12-14T21:18:05Z",
-  "matches": 32,
+  "fetchedAt": "2026-12-14T22:18:13Z",
+  "matches": 33,
   "note": "settle bets with jarvis/settle.py; football cards = yellow + red as FotMob counts them; goals markets settle on the score after 90 minutes (ended AET/Pen -> needs a manual check)",
   "sources": {
    "fotmob": {
@@ -619,7 +638,7 @@
     "ok": false
    },
    "nhl": {
-    "new": 0,
+    "new": 1,
     "ok": true
    },
    "shl": {
