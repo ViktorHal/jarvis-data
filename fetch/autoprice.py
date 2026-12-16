@@ -803,6 +803,7 @@ def widget_today(board, now):
             "book": p.get("book"), "price": p.get("odds") or line.get("bookPrice"),
             "marginPct": p.get("marginPct"), "minOdds": p.get("minOdds"),
             "needsPrice": bool(p.get("needsPrice"))}
+        out["others"] = p.get("shortlist") or []
     return out
 
 

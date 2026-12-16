@@ -192,6 +192,7 @@ DEFAULT_CONFIG = {
     "tonight": {"fairRange": [1.25, 3.00],
                 "minRatio": 0.90,       # a price below 90% of the fair price is a robbery and is refused
                 "withinHours": 18,      # it says "today" on his Home Screen, so it kicks off today
+                "shortlist": 4,         # runners-up for the widget's larger sizes; never bets
                 "unpricedPenalty": 0.08,  # how much likelier an unpriced pick must be to beat a priced one
                 "perDay": 1, "perMatch": 1, "combos": True, "comboPool": 4, "comboMinProb": 0.34,
                 "allowUnpriced": True,  # cards, corners and player props have no Swedish feed: he checks one
@@ -1368,6 +1369,19 @@ def tonight_products(processed, cfg, rules, room, add, taken, now=None):
         chosen.append(x)
         if len(chosen) >= t.get("perDay", 1):
             break
+    # The runners-up, so the widget's larger sizes have something worth showing: the best candidate of each
+    # other match tonight, in the same order the pick was chosen by. They are not bets and are never posted.
+    shortlist, seen_m = [], set()
+    for m, c, legs in best:
+        if legs or m["id"] in seen_m or (chosen and m["id"] == chosen[0][0]["id"]):
+            continue
+        seen_m.add(m["id"])
+        shortlist.append({"event": m["event"], "what": _pick(c["line"]),
+                          "prob": round(c["prob"] * 100, 1), "start": m["start"],
+                          "price": c["price"], "book": c["line"].get("book"),
+                          "needsPrice": c["needsPrice"]})
+        if len(shortlist) >= t.get("shortlist", 6):
+            break
     for m, c, legs in chosen:
         fair = c["fair"]
         bet = {"kind": "tonight", "tier": "tonight", "matchId": m["id"], "event": m["event"],
@@ -1384,6 +1398,7 @@ def tonight_products(processed, cfg, rules, room, add, taken, now=None):
                 bet.update({"odds": c["price"], "book": c["line"].get("book"),
                             "bookPrice": c["line"].get("bookPrice"),
                             "marginPct": round(100 * (1 - c["ratio"]), 1)})
+        bet["shortlist"] = shortlist
         add(bet, [m["id"]])
 
 
