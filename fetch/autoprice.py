@@ -785,11 +785,36 @@ def build(now=None, drift_path="auto/drift.json"):
             "skipped": skipped, "summary": out["summary"]}, payload
 
 
+def widget_today(board, now):
+    """The one line the iPhone widget shows: today's pick, small enough to fetch on every refresh.
+
+    The widget cannot read the Jarvis database, so the robot writes this next to the board, in the public
+    repo. It holds the pick and its price and nothing about him - no stake, no ledger, no history.
+    """
+    picks = [p for p in (board.get("products") or []) if p.get("kind") == "tonight"]
+    out = {"generatedAt": board["meta"]["fetchedAt"], "pick": None}
+    if picks:
+        p = picks[0]
+        line = p.get("line") or {}
+        out["pick"] = {
+            "event": p.get("event"), "league": (p.get("line") or {}).get("league") or p.get("league"),
+            "what": p.get("pick"), "start": p.get("start"),
+            "prob": p.get("confidence"), "fair": p.get("fairOdds"),
+            "book": p.get("book"), "price": p.get("odds") or line.get("bookPrice"),
+            "marginPct": p.get("marginPct"), "minOdds": p.get("minOdds"),
+            "needsPrice": bool(p.get("needsPrice"))}
+    return out
+
+
 def run(log):
     try:
         board, payload = build()
         write_json("auto/board.json", board)
         write_json("auto/payload.json", {"meta": board["meta"], **payload})
+        try:
+            write_json("widget/today.json", widget_today(board, datetime.now(timezone.utc)))
+        except Exception as e:                      # the widget must never stop the board
+            print(f"widget/today.json skipped: {e}", file=sys.stderr)
         log.ok("autoprice", "data/auto/board.json", board["meta"]["matches"])
     except Exception as e:
         log.fail("autoprice", "data/auto/board.json", e)
@@ -799,4 +824,5 @@ if __name__ == "__main__":
     b, p = build(sys.argv[1] if len(sys.argv) > 1 else None)
     write_json("auto/board.json", b)
     write_json("auto/payload.json", {"meta": b["meta"], **p})
+    write_json("widget/today.json", widget_today(b, datetime.now(timezone.utc)))
     print(json.dumps(b["meta"]))

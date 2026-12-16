@@ -37,7 +37,7 @@ try:  # hockey model 1.2 (production for hockey from 26 Nov 2026 when its inputs
 except Exception:  # a missing or broken hockey12.py falls back to 1.1, recorded per match
     hockey12 = None
 
-VERSION = "3.14"
+VERSION = "3.15"
 
 DEFAULT_CONFIG = {
     "mode": "shadow",                 # "shadow" | "active"
@@ -191,6 +191,8 @@ DEFAULT_CONFIG = {
     # 1.28, over 3.5 cards at about 1.6, a two-leg combo at about 1.8.
     "tonight": {"fairRange": [1.25, 3.00],
                 "minRatio": 0.90,       # a price below 90% of the fair price is a robbery and is refused
+                "withinHours": 18,      # it says "today" on his Home Screen, so it kicks off today
+                "unpricedPenalty": 0.08,  # how much likelier an unpriced pick must be to beat a priced one
                 "perDay": 1, "perMatch": 1, "combos": True, "comboPool": 4, "comboMinProb": 0.34,
                 "allowUnpriced": True,  # cards, corners and player props have no Swedish feed: he checks one
                 # Ranking by probability alone put the first pick on Borac Banja Luka - Riga FC at 80.0%
@@ -1309,7 +1311,7 @@ def tonight_candidates(m, cfg, rules):
     return sorted(out, key=lambda c: -c["prob"])
 
 
-def tonight_products(processed, cfg, rules, room, add, taken):
+def tonight_products(processed, cfg, rules, room, add, taken, now=None):
     """One pick for the day: the likeliest qualifying thing, singles and grid-priced goal combos together."""
     t = cfg.get("tonight") or {}
     lo, hi = t.get("fairRange", [1.25, 3.00])
@@ -1317,8 +1319,16 @@ def tonight_products(processed, cfg, rules, room, add, taken):
     for m in processed:
         if not room(m["id"]):
             continue
+        # It is called tonight's pick, so it kicks off tonight: the board looks two days ahead and the first
+        # version put a match 31 hours away on a widget that says "today".
+        mins = _minutes_to(m.get("start"), now)
+        if mins is not None and mins > 60 * t.get("withinHours", 18):
+            continue
         cands = [c for c in tonight_candidates(m, cfg, rules) if (m["id"], c["line"]["key"]) not in taken]
-        for c in cands[: t.get("perMatch", 1)]:
+        # EVERY candidate goes into the ranking, not the match's likeliest one: taking the top per match
+        # first threw away a priced line further down the same match, which is exactly the one he can place
+        # without looking anything up. perMatch is enforced after the ranking instead.
+        for c in cands:
             best.append((m, c, None))
         # a two-leg goal combo from the same match, priced exactly off the score grid rather than multiplied
         g = m.get("grid")
@@ -1343,13 +1353,25 @@ def tonight_products(processed, cfg, rules, room, add, taken):
 
     def order(x):
         m, c = x[0], x[1]
-        return (-int(c["prob"] / bucket), pref.get(m.get("league"), len(pref)), c["needsPrice"], -c["prob"])
+        # A pick he can place without looking anything up is worth a few points of probability to him: he
+        # asked twice for picks that need no price check, and cards, corners and player props have no
+        # Swedish feed at all. So an unpriced pick must be clearly better, not marginally, to win.
+        p = c["prob"] - (0 if not c["needsPrice"] else t.get("unpricedPenalty", 0.04))
+        return (-int(p / bucket), pref.get(m.get("league"), len(pref)), -c["prob"])
 
     best.sort(key=order)
-    for m, c, legs in best[: t.get("perDay", 1)]:
+    picked, chosen = set(), []
+    for x in best:
+        if x[0]["id"] in picked and t.get("perMatch", 1) <= 1:
+            continue
+        picked.add(x[0]["id"])
+        chosen.append(x)
+        if len(chosen) >= t.get("perDay", 1):
+            break
+    for m, c, legs in chosen:
         fair = c["fair"]
         bet = {"kind": "tonight", "tier": "tonight", "matchId": m["id"], "event": m["event"],
-               "start": m["start"], "confidence": round(c["prob"] * 100, 1),
+               "league": m.get("league"), "start": m["start"], "confidence": round(c["prob"] * 100, 1),
                "fairOdds": round(fair, 2), "needsPrice": c["needsPrice"],
                "minOdds": ceil2(fair * t.get("minRatio", 0.90))}
         if legs:
@@ -1365,7 +1387,7 @@ def tonight_products(processed, cfg, rules, room, add, taken):
         add(bet, [m["id"]])
 
 
-def build_products(processed, open_bets, cfg, rules):
+def build_products(processed, open_bets, cfg, rules, now=None):
     tonight = cfg.get("profile") == "tonight"
     hr = (cfg.get("hitrate") or {}) if cfg.get("profile") == "hitrate" else None
     per_event = {}
@@ -1390,7 +1412,7 @@ def build_products(processed, open_bets, cfg, rules):
     add.products = new          # extra_products reads what is already offered
 
     if tonight:                 # fun first: one likely pick, chosen without the value rules (3.15)
-        tonight_products(processed, cfg, rules, room, add, taken)
+        tonight_products(processed, cfg, rules, room, add, taken, now)
         return new
 
     # singles: the best postable priced line per market group of each event (near-duplicates merged, no quota)
@@ -1510,11 +1532,11 @@ def run(payload, cfg=None):
     return {"decisionVersion": VERSION, "mode": cfg["mode"], "rules": active, "now": now,
             "matches": [storable(m) for m in processed],
             "profile": cfg.get("profile", "value"),
-            "products": build_products(processed, open_bets, cfg, active),
-            "shadowProducts": build_products(processed, open_bets, cfg, shadow),
+            "products": build_products(processed, open_bets, cfg, active, now),
+            "shadowProducts": build_products(processed, open_bets, cfg, shadow, now),
             # what the other product profile would have posted with the active rules (recorded, never posted)
             "otherProfileProducts": build_products(processed, open_bets,
-                                                   dict(cfg, profile="value" if cfg.get("profile") == "hitrate" else "hitrate"), active),
+                                                   dict(cfg, profile="value" if cfg.get("profile") == "hitrate" else "hitrate"), active, now),
             "favourites": favourites(processed, cfg, active),
             "hunts": hunts(processed, cfg),
             "summary": summarise(processed), "coverage": run_coverage(processed)}
