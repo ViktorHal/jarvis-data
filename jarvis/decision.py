@@ -195,6 +195,16 @@ DEFAULT_CONFIG = {
                 "shortlist": 4,         # runners-up for the widget's larger sizes; never bets
                 "unpricedPenalty": 0.08,  # how much likelier an unpriced pick must be to beat a priced one
                 "perDay": 1, "perMatch": 1, "combos": True, "comboPool": 4, "comboMinProb": 0.34,
+                # The ladder: one leg on each of several matches tonight, the way the tipsters he follows
+                # post them ("8 CL matches: 4 over 2.5, 3 over 1.5, one BTTS"). Legs on different matches
+                # are independent, so the joint probability is the product and the price multiplies with it.
+                # The floor is what keeps it honest: at 30% it comes in about once in three tries, which is
+                # the "rimligt att vinna" he asked for, not a lottery ticket at 4%.
+                # 0.65 and 0.25 were measured against a thin Tuesday slate: at 0.70/0.30 the ladder was
+                # empty on an evening that had three honest legs. 0.25 is about one win in four.
+                "ladder": {"on": True, "minLegs": 3, "maxLegs": 5, "legMinProb": 0.65, "minJoint": 0.25,
+                           "families": ["Total goals", "Total goals (60 min)", "Both teams to score",
+                                        "Team goals", "Double chance", "Match result"]},
                 "allowUnpriced": True,  # cards, corners and player props have no Swedish feed: he checks one
                 # Ranking by probability alone put the first pick on Borac Banja Luka - Riga FC at 80.0%
                 # while Crvena Zvezda - Trabzonspor sat at 79.7% and a Premier League match a point below.
@@ -1312,6 +1322,51 @@ def tonight_candidates(m, cfg, rules):
     return sorted(out, key=lambda c: -c["prob"])
 
 
+def tonight_ladder(best, cfg, rules, skip=None):
+    """Several matches, one leg each, multiplied together. None when it cannot be built honestly."""
+    t = cfg.get("tonight") or {}
+    L = t.get("ladder") or {}
+    if not L.get("on", True):
+        return None
+    fams = set(L.get("families") or cfg.get("goalFamilies") or [])
+    pool, seen = [], set()
+    for m, c, legs in best:
+        # legs: a same-match two-leg combo, which is not a ladder leg. One leg per match, the likeliest.
+        if legs or m["id"] in seen or m["id"] == skip:
+            continue
+        line = c.get("line") or {}
+        if line.get("group") not in fams or c["prob"] < L.get("legMinProb", 0.70):
+            continue
+        seen.add(m["id"])
+        pool.append((m, c))
+    pool.sort(key=lambda x: -x[1]["prob"])
+    chosen, joint = [], 1.0
+    for m, c in pool:
+        if len(chosen) >= L.get("maxLegs", 5):
+            break
+        j = joint * c["prob"]
+        if j < L.get("minJoint", 0.30):
+            break               # the pool is sorted, so every leg after this one is worse
+        chosen.append((m, c))
+        joint = j
+    if len(chosen) < L.get("minLegs", 3):
+        return None
+    P, mo = combo_min_odds([(c["prob"], (c["line"].get("nEff") or 100)) for _, c in chosen], cfg, rules)
+    prices = [c["price"] for _, c in chosen]
+    books = sorted({c["line"].get("book") for _, c in chosen if c["line"].get("book")})
+    out = {"kind": "ladder", "legs": [], "prob": round(P * 100, 1), "fairOdds": round(1 / P, 2),
+           "minOdds": mo, "needsPrice": any(p is None for p in prices), "books": books}
+    if all(isinstance(p, (int, float)) for p in prices):
+        out["odds"] = round(math.prod(prices), 2)
+        out["marginPct"] = round(100 * (1 - out["odds"] * P), 1)
+    for m, c in chosen:
+        out["legs"].append({"event": m["event"], "league": m.get("league"), "start": m["start"],
+                            "what": _pick(c["line"]), "prob": round(c["prob"] * 100, 1),
+                            "price": c["price"], "book": c["line"].get("book"),
+                            "needsPrice": c["needsPrice"]})
+    return out
+
+
 def tonight_products(processed, cfg, rules, room, add, taken, now=None):
     """One pick for the day: the likeliest qualifying thing, singles and grid-priced goal combos together."""
     t = cfg.get("tonight") or {}
@@ -1412,6 +1467,7 @@ def tonight_products(processed, cfg, rules, room, add, taken, now=None):
             "pHome": res.get(home), "pDraw": res.get("Draw"), "pAway": res.get(away),
             "drift": ((c["line"] or {}).get("drift") or {}).get("move") if c.get("line") else None}
         bet["shortlist"] = shortlist
+        bet["ladder"] = tonight_ladder(best, cfg, rules, skip=m["id"])
         add(bet, [m["id"]])
 
 

@@ -805,6 +805,7 @@ def widget_today(board, now):
             "needsPrice": bool(p.get("needsPrice"))}
         out["others"] = p.get("shortlist") or []
         out["stats"] = p.get("stats") or {}
+        out["ladder"] = p.get("ladder")
     return out
 
 
