@@ -37,7 +37,7 @@ try:  # hockey model 1.2 (production for hockey from 26 Nov 2026 when its inputs
 except Exception:  # a missing or broken hockey12.py falls back to 1.1, recorded per match
     hockey12 = None
 
-VERSION = "3.15"
+VERSION = "3.16"
 
 DEFAULT_CONFIG = {
     "mode": "shadow",                 # "shadow" | "active"
