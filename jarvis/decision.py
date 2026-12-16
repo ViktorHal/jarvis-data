@@ -1398,6 +1398,19 @@ def tonight_products(processed, cfg, rules, room, add, taken, now=None):
                 bet.update({"odds": c["price"], "book": c["line"].get("book"),
                             "bookPrice": c["line"].get("bookPrice"),
                             "marginPct": round(100 * (1 - c["ratio"]), 1)})
+        # Facts the widget can show beside the pick, so the card is not three lines on a colour: the two
+        # sides, the market's own 1X2 split, and the goal rates the grid was fitted to. All of it is already
+        # computed here; none of it is new modelling.
+        exp = m.get("expected") or {}
+        g = m.get("grid") or {}
+        res = {r["selection"]: r["prob"] for r in m["markets"] if r["group"] == "Match result"}
+        home, away = g.get("home"), g.get("away")
+        bet["stats"] = {
+            "home": home, "away": away,
+            "xgHome": round(exp.get("home_goals"), 2) if isinstance(exp.get("home_goals"), (int, float)) else None,
+            "xgAway": round(exp.get("away_goals"), 2) if isinstance(exp.get("away_goals"), (int, float)) else None,
+            "pHome": res.get(home), "pDraw": res.get("Draw"), "pAway": res.get(away),
+            "drift": ((c["line"] or {}).get("drift") or {}).get("move") if c.get("line") else None}
         bet["shortlist"] = shortlist
         add(bet, [m["id"]])
 
