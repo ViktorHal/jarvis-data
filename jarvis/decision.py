@@ -37,7 +37,7 @@ try:  # hockey model 1.2 (production for hockey from 26 Nov 2026 when its inputs
 except Exception:  # a missing or broken hockey12.py falls back to 1.1, recorded per match
     hockey12 = None
 
-VERSION = "3.16"
+VERSION = "3.17"
 
 DEFAULT_CONFIG = {
     "mode": "shadow",                 # "shadow" | "active"
@@ -192,7 +192,14 @@ DEFAULT_CONFIG = {
     # 1.25 to 3.00 is a 33-80% chance, which is where the things he named live - over 1.5 goals at about
     # 1.28, over 3.5 cards at about 1.6, a two-leg combo at about 1.8.
     "tonight": {"fairRange": [1.25, 3.00],
-                "minRatio": 0.90,       # a price below 90% of the fair price is a robbery and is refused
+                # 16 Dec 2026, the owner: "I can't keep up any more... nobody can hold two limits in their
+                # head." He was right. Until now this was 0.90 - a floor set so that there would be a pick
+                # every day, which meant the number printed on his widget was NOT the number that makes
+                # money. He had two: 1.29 to have a bet, 1.47 to have a bet worth having. So there is one
+                # number now, and it is the one that pays: the fair price plus the same 3 % edge every
+                # other profile asks for (research/odds_floor.json, 12,155 bets, +6.3 % flat). The cost is
+                # that most days have no pick at all, which he agreed to.
+                "minRatio": 1.03,
                 "withinHours": 18,      # it says "today" on his Home Screen, so it kicks off today
                 "shortlist": 4,         # runners-up for the widget's larger sizes; never bets
                 "unpricedPenalty": 0.08,  # how much likelier an unpriced pick must be to beat a priced one
@@ -1378,9 +1385,9 @@ def extra_products(processed, cfg, rules, room, add, taken):
 # He is right that a Jarvis he never opens is worth nothing, so this picks ONE thing a day by how likely it
 # is, not by whether it beats the market. What that costs is stated and never dressed up: a bookmaker margin
 # makes these bets negative on average, and the honest number goes in the bet text. Two things are kept from
-# the value rules: a robbery price is still refused (below minRatio of the fair price the pick is dropped
-# rather than offered), and the probability still comes from the market wherever Pinnacle prices it (3.8,
-# 3.10), because an honest chance is the whole point of the exercise.
+# the value rules: the price must beat the fair price by the same edge as everywhere else (minRatio), and
+# the probability still comes from the market wherever Pinnacle prices it (3.8, 3.10), because an honest
+# chance is the whole point of the exercise. One number on the card, and it is the one that pays.
 # "Total goals (60 min)" is NOT here on purpose: Swedish bookmakers quote the hockey total for the whole
 # game, overtime and the shootout included, so a 60-minute line is a bet he cannot place anywhere. It is
 # still modelled and graded, for calibration. The 60-minute RESULT stays: BetMGM and Svenska Spel do quote
@@ -1418,7 +1425,7 @@ def tonight_candidates(m, cfg, rules):
             ratio = None
         else:
             ratio = price / fair
-            if ratio < t.get("minRatio", 0.90):
+            if ratio < t.get("minRatio", 1.03):
                 continue
         out.append({"line": r, "prob": p, "fair": fair, "price": price, "ratio": ratio,
                     "needsPrice": price is None})
@@ -1545,7 +1552,7 @@ def tonight_products(processed, cfg, rules, room, add, taken, now=None):
         bet = {"kind": "tonight", "tier": "tonight", "matchId": m["id"], "event": m["event"],
                "league": m.get("league"), "start": m["start"], "confidence": round(c["prob"] * 100, 1),
                "fairOdds": round(fair, 2), "needsPrice": c["needsPrice"],
-               "minOdds": ceil2(fair * t.get("minRatio", 0.90))}
+               "minOdds": ceil2(fair * t.get("minRatio", 1.03))}
         if legs:
             bet["pick"] = " + ".join(_pick(x["line"]) for x in legs)
             bet["legs"] = [x["line"] for x in legs]

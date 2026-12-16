@@ -60,18 +60,18 @@ class WhichPickWins(unittest.TestCase):
     def test_a_priced_pick_beats_a_slightly_likelier_one_he_would_have_to_check(self):
         # A clear favourite, so the priced 1X2 line itself sits high in the band and the unpriced double
         # chance above it is only a few points likelier - inside the penalty.
-        books = {"Match_result_Alpha": {"svenskaspel_se": 1.33}}
+        books = {"Match_result_Alpha": {"svenskaspel_se": 1.42}}
         got = pick([match(pinnacle=(1.30, 5.5, 11.0), lam=(2.1, 0.8), books=books)])
         self.assertEqual(len(got), 1)
         self.assertFalse(got[0]["needsPrice"], "a pick he can place at once is worth a few points to him")
         self.assertEqual(got[0]["book"], "svenskaspel_se")
-        self.assertEqual(got[0]["odds"], 1.33)
+        self.assertEqual(got[0]["odds"], 1.42)
 
     def test_the_priced_line_is_found_even_when_it_is_not_the_likeliest_in_its_match(self):
         # The fault: perMatch was applied BEFORE the ranking, so the match's likeliest (unpriced) candidate
         # was the only one considered and the priced line below it never reached the comparison.
         m = match(pinnacle=(1.30, 5.5, 11.0), lam=(2.1, 0.8),
-                  books={"Match_result_Alpha": {"svenskaspel_se": 1.33}})
+                  books={"Match_result_Alpha": {"svenskaspel_se": 1.42}})
         rows = D.tonight_candidates(D.process_match(m, STATUSES, NOW, CFG), CFG, "v1")
         self.assertGreater(len(rows), 1)
         self.assertTrue(rows[0]["needsPrice"], "the likeliest candidate here is an unpriced goals line")
@@ -82,7 +82,7 @@ class WhichPickWins(unittest.TestCase):
         far = CFG["tonight"]["unpricedPenalty"] + 0.05
         self.assertGreater(far, 0, "the penalty is a nudge, not a ban: cards and corners have no feed")
         got = pick([match(mid="cheap", pinnacle=(1.30, 5.5, 11.0), lam=(2.1, 0.8),
-                          books={"Match_result_Alpha": {"svenskaspel_se": 1.33}}),
+                          books={"Match_result_Alpha": {"svenskaspel_se": 1.42}}),
                     match(mid="likely", pinnacle=(1.28, 5.5, 11.0))])
         self.assertEqual(len(got), 1)
 
@@ -99,23 +99,33 @@ class WhichPickWins(unittest.TestCase):
 
 
 class HonestAboutThePrice(unittest.TestCase):
-    def test_a_robbery_price_is_refused_rather_than_offered(self):
+    def test_a_price_under_the_fair_price_is_refused_rather_than_offered(self):
         m = match(books={"Match_result_Alpha": {"svenskaspel_se": 1.40}})      # fair about 2.00
         rows = D.tonight_candidates(D.process_match(m, STATUSES, NOW, CFG), CFG, "v1")
         priced = [r for r in rows if r["line"]["key"] == "Match_result_Alpha"]
-        self.assertEqual(priced, [], "below 90% of fair the pick is dropped, not shown")
+        self.assertEqual(priced, [], "a price that does not beat fair is dropped, not shown")
 
-    def test_the_margin_is_stated_as_a_number(self):
-        got = pick([match(pinnacle=(1.30, 5.5, 11.0), lam=(2.1, 0.8), books={"Match_result_Alpha": {"svenskaspel_se": 1.33}})])
+    def test_one_number_and_it_is_the_one_that_pays(self):
+        # 16 Dec 2026: "nobody can hold two limits in their head." The floor used to be 0.90 of fair, so
+        # the number on his widget was not the number that makes money. Now there is only the second one.
+        self.assertGreaterEqual(CFG["tonight"]["minRatio"], 1.0,
+                                "a pick is never offered below its own fair price")
+        got = pick([match(pinnacle=(1.30, 5.5, 11.0), lam=(2.1, 0.8))])
+        self.assertGreater(got[0]["minOdds"], got[0]["fairOdds"],
+                           "the price he is told to demand beats the fair price")
+
+    def test_what_the_price_is_worth_is_stated_as_a_number(self):
+        got = pick([match(pinnacle=(1.30, 5.5, 11.0), lam=(2.1, 0.8), books={"Match_result_Alpha": {"svenskaspel_se": 1.42}})])
         self.assertIn("marginPct", got[0])
-        self.assertGreater(got[0]["marginPct"], 0, "what the margin costs him is never dressed up")
-        # the margin is the price against the true fair price, not against the rounded one on display
+        # Negative now, and that is the point: the price beats the fair price, so the number is what he
+        # gains rather than what the margin costs him. It is still the price against the TRUE fair price,
+        # not the rounded one on display, and it is never dressed up either way.
+        self.assertLess(got[0]["marginPct"], 0)
         self.assertAlmostEqual(got[0]["marginPct"],
                                round(100 * (1 - got[0]["odds"] * got[0]["confidence"] / 100), 1), places=1)
-        self.assertLess(got[0]["marginPct"], 10, "a robbery would have been refused outright")
 
     def test_the_probability_is_the_market_s_where_pinnacle_prices_it(self):
-        got = pick([match(pinnacle=(1.30, 5.5, 11.0), lam=(2.1, 0.8), books={"Match_result_Alpha": {"svenskaspel_se": 1.33}})])
+        got = pick([match(pinnacle=(1.30, 5.5, 11.0), lam=(2.1, 0.8), books={"Match_result_Alpha": {"svenskaspel_se": 1.42}})])
         line = got[0]["line"]
         self.assertTrue(line.get("anchored"), "an honest chance is the whole point of this profile")
 
