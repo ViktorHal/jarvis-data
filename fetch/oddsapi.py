@@ -62,6 +62,13 @@ MIN_GAP_H = 4.0                         # never fetch again within this many hou
 MAX_LEAGUES = 10                        # a ceiling per run, so one run can never eat a whole day
 BASE = "https://api.the-odds-api.com/v4"
 REGION = "se"                 # the only region with BetMGM and Svenska Spel
+# MARKETS (16 Dec 2026): h2h AND totals, at two credits a league instead of one. The value profile wanted
+# 1X2 alone, because per credit it yields the most playable lines; the tonight profile wants the market the
+# owner actually names - "over 1.5 goals in Liverpool-Bournemouth" - and that is totals. Cards, corners and
+# player props cannot be had at all: the API offers them only through its per-event endpoint and only for
+# US bookmakers, so for those he looks the price up himself. The horizon comes back from 48 hours to 20,
+# because a pick for tonight needs tonight's price, not the one two days out.
+#
 # The region's exact keys, as the API's own bookmaker list gives them: most Swedish books carry a _se suffix,
 # Betsson and NordicBet do not. Getting these wrong is silent - the book simply never appears - which is what
 # happened on the first live run, when only betsson and nordicbet came through. Everything the region returns is
@@ -274,7 +281,7 @@ def parse_event(ev):
     return out if out["books"] else None
 
 
-def run(log: Log, now=None, markets="h2h", hours=48, max_keys=None, all_leagues=False):
+def run(log: Log, now=None, markets="h2h,totals", hours=20, max_keys=None, all_leagues=False):
     if not os.environ.get("ODDSAPI_KEY"):
         log.fail("oddsapi", "the-odds-api.com", "no ODDSAPI_KEY secret; set it and this runs by itself")
         return

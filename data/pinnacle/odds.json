@@ -1451,7 +1451,7 @@
        "max": 300,
        "over": 1.3436,
        "points": 0.5,
-       "under": 3.13
+       "under": 3.08
       },
       "0.75": {
        "max": 300,
@@ -4553,10 +4553,10 @@
      "meta": {
       "away_score": null,
       "home_score": null,
-      "max_money_line": 300,
-      "max_spread": 300,
+      "max_money_line": 150,
+      "max_spread": 150,
       "max_team_total": 100,
-      "max_total": 300,
+      "max_total": 150,
       "number": 1
      },
      "money_line": {
@@ -4784,6 +4784,12 @@
       }
      },
      "totals": {
+      "1.25": {
+       "max": 2000,
+       "over": 1.2193,
+       "points": 1.25,
+       "under": 4.53
+      },
       "1.5": {
        "max": 450,
        "over": 1.1055,
@@ -21257,6 +21263,12 @@
       }
      },
      "totals": {
+      "0.5": {
+       "max": 500,
+       "over": 1.4167,
+       "points": 0.5,
+       "under": 2.78
+      },
       "0.75": {
        "max": 100,
        "over": 1.3663,
@@ -83394,7 +83406,7 @@
        "max": 100,
        "over": 2.18,
        "points": 10,
-       "under": 1.6623
+       "under": 1.6711
       },
       "10.5": {
        "max": 100,
@@ -83418,7 +83430,7 @@
        "max": 100,
        "over": 1.9091,
        "points": 9.5,
-       "under": 1.885
+       "under": 1.9009
       }
      }
     },
@@ -84520,6 +84532,12 @@
       }
      },
      "totals": {
+      "1.5": {
+       "max": 250,
+       "over": 1.5714,
+       "points": 1.5,
+       "under": 2.4
+      },
       "2": {
        "max": 250,
        "over": 1.5714,
@@ -84532,7 +84550,52 @@
        "points": 2.5,
        "under": 1.7407
       },
-      "3": {
+      "-1": {
+       "away": 1.4367,
+       "hdp": -1,
+       "home": 2.81,
+       "max": 500
+      },
+      "0.5": {
+       "away": 3.54,
+       "hdp": 0.5,
+       "home": 1.2985,
+       "max": 500
+      }
+     },
+     "status": "open",
+     "team_total": {
+      "away": {
+       "over": 1.6623,
+       "points": 0.5,
+       "under": 2.22
+      },
+      "home": {
+       "over": 2.34,
+       "points": 1.5,
+       "under": 1.5988
+      }
+     },
+     "team_totals": {
+      "away": {
+       "0.5": {
+        "max": 250,
+        "over": 1.6623,
+        "points": 0.5,
+        "under": 2.22
+       }
+      },
+      "home": {
+       "1.5": {
+        "max": 250,
+        "over": 2.34,
+        "points": 1.5,
+        "under": 1.5988
+       }
+      }
+     },
+     "totals": {
+      "1.5": {
        "max": 250,
        "over": 3.14,
        "points": 3,
@@ -84633,7 +84696,7 @@
       }
      },
      "totals": {
-      "6.5": {
+      "6": {
        "max": 1250,
        "over": 1.9091,
        "points": 6.5,

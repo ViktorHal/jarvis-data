@@ -409,12 +409,23 @@ class EarlyPrices(UsageIsolated):
             {"id": "b", "league": "Netherlands - Eredivisie", "start": iso(hours_ahead[1])},
             {"id": "c", "league": "Belgium - Pro League", "start": iso(hours_ahead[2])}]}
 
-    def test_the_default_horizon_reaches_two_days_not_ten_hours(self):
+    def test_the_horizon_reaches_well_past_kick_off_day_not_ten_hours(self):
         import inspect
-        self.assertEqual(inspect.signature(O.run).parameters["hours"].default, 48)
-        got = O.leagues_wanted(self.board(), datetime.now(timezone.utc), 48)
-        self.assertEqual(len(got), 3, "a match two days out must be reachable; its price is the generous one")
-        self.assertNotIn("Belgium - Pro League", O.leagues_wanted(self.board(), datetime.now(timezone.utc), 10))
+        # 48 while the value profile ran, 20 since the tonight profile took over on 16 Dec: a pick for
+        # tonight needs tonight's price. Either way it must reach past the ten hours it used to use, which
+        # research/early_vs_late.json shows is the one window with no edge in it.
+        default = inspect.signature(O.run).parameters["hours"].default
+        self.assertGreaterEqual(default, 20)
+        got = O.leagues_wanted(self.board(hours_ahead=(3, 12, 18)), datetime.now(timezone.utc), default)
+        self.assertEqual(len(got), 3, "an evening match must be reachable from a morning fetch")
+        self.assertNotIn("Belgium - Pro League",
+                         O.leagues_wanted(self.board(hours_ahead=(3, 12, 18)), datetime.now(timezone.utc), 10))
+
+    def test_both_markets_are_fetched_so_a_goals_line_has_a_price(self):
+        import inspect
+        markets = inspect.signature(O.run).parameters["markets"].default
+        self.assertIn("totals", markets, "over/under goals is the market he actually names")
+        self.assertIn("h2h", markets)
 
     def test_a_league_asked_for_recently_goes_to_the_back(self):
         now = datetime.now(timezone.utc)

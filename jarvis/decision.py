@@ -181,6 +181,28 @@ DEFAULT_CONFIG = {
     # ceiling could not tell them apart. All three lines of 4 Dec stay refused, correctly: the Monza draw at
     # 5.1 against a fair 4.9 is a 4% overlay at fair 3.5-6, the losing cell.
     "verifiedOnly": {"on": True, "minOdds": 1.20, "maxFair": 6.0, "bands": [[3.5, 0.03], [6.0, 0.12]]},
+    # Profile "tonight" (3.15, the owner's decision of 16 Dec 2026 after twelve days of not opening Jarvis):
+    # one pick a day chosen by how LIKELY it is rather than by whether it beats the market. The whole
+    # reasoning, and its honest cost, is in tonight_products below.
+    # fairRange is the whole character of the pick, and the first attempt got it wrong: ranking purely by
+    # probability chose "Al-Hilal to score" at 96.8% and fair odds 1.03, which is boring in a new way and
+    # pays nothing. The band is on the FAIR price, so it holds whether or not a bookmaker price is known:
+    # 1.25 to 3.00 is a 33-80% chance, which is where the things he named live - over 1.5 goals at about
+    # 1.28, over 3.5 cards at about 1.6, a two-leg combo at about 1.8.
+    "tonight": {"fairRange": [1.25, 3.00],
+                "minRatio": 0.90,       # a price below 90% of the fair price is a robbery and is refused
+                "perDay": 1, "perMatch": 1, "combos": True, "comboPool": 4, "comboMinProb": 0.34,
+                "allowUnpriced": True,  # cards, corners and player props have no Swedish feed: he checks one
+                # Ranking by probability alone put the first pick on Borac Banja Luka - Riga FC at 80.0%
+                # while Crvena Zvezda - Trabzonspor sat at 79.7% and a Premier League match a point below.
+                # Within a band this narrow the probabilities are a coin toss, and the point of this profile
+                # is a bet he will enjoy watching, so a match he has heard of wins a near-tie. This is a
+                # preference about enjoyment, not a claim about edge, and it never moves a probability.
+                "bucket": 0.02,         # probabilities inside this are treated as equal
+                "leagues": ["England - Premier League", "Spain - La Liga", "Italy - Serie A",
+                            "Germany - Bundesliga", "France - Ligue 1", "UEFA - Champions League",
+                            "UEFA - Europa League", "UEFA - Conference League", "England - Championship",
+                            "Sweden - SHL", "Sweden - Allsvenskan", "NHL"]},
     # 3.11 THE MOVEMENT EXCEPTION (owner, 28 Nov 2026: "choose for yourself about the margin; think that he should
     # make money"). Jarvis' standing rule is a 3% cushion over fair - a price that is positive expected value by
     # the market's own reckoning. On lines the market is MOVING toward, that cushion costs more than it earns:
@@ -963,6 +985,7 @@ def process_match(m, statuses, now, cfg):
         except Exception as e:
             shadow12 = {"error": str(e)[:200]}
     out = {"id": m.get("id"), "event": m.get("event"), "sport": sport, "start": m.get("start"),
+           "league": m.get("league"),      # the tonight profile prefers a league he follows on a near-tie
            "markets": rows, "expected": priced["expected"], "dataQuality": dq, "dataTier": tier,
            "modelVersion": priced["modelVersion"],
            "coverage": coverage_report({r["group"] for r in rows}, prov, sets_by_group, sport, now, h12_used),
@@ -1232,7 +1255,118 @@ def extra_products(processed, cfg, rules, room, add, taken):
             used_keys |= {(m["id"], _gkey(r)) for m, r in legs}
             n_combo += 1
     check_pass(False)                     # then every other likely line without a public price
+# ---------------------------------------------------------------- tonight's pick (3.15)
+# The owner, 16 Dec 2026, after not opening Jarvis for twelve days: "above all we are going to rebuild what
+# gets suggested, because this is deadly boring. We are trying to beat the market now... but I want to bet
+# more like 'over 1.5 goals in Liverpool-Bournemouth tonight', 'over 3.5 yellow cards in Crystal Palace -
+# Sunderland', a combo of the two. 'Gakpo 1+ shot on target + Sunderland win'. I want you to work out what is
+# most likely to happen and suggest bets from that. As it is we are down to putting 10 kr on a draw every
+# third day and it is never a draw. Right now I think it is completely useless. I do not use it at all."
+#
+# He is right that a Jarvis he never opens is worth nothing, so this picks ONE thing a day by how likely it
+# is, not by whether it beats the market. What that costs is stated and never dressed up: a bookmaker margin
+# makes these bets negative on average, and the honest number goes in the bet text. Two things are kept from
+# the value rules: a robbery price is still refused (below minRatio of the fair price the pick is dropped
+# rather than offered), and the probability still comes from the market wherever Pinnacle prices it (3.8,
+# 3.10), because an honest chance is the whole point of the exercise.
+TONIGHT_FAMILIES = ("Match result", "Double chance", "Total goals", "Both teams to score", "Team goals",
+                    "Corners", "Team corners", "Cards", "Player shots", "Player shots on target",
+                    "Total goals (60 min)", "Moneyline (incl. OT)", "60-minute result")
+
+
+def tonight_candidates(m, cfg, rules):
+    """Lines on one match that could be tonight's pick, most likely first."""
+    t = cfg.get("tonight") or {}
+    out = []
+    for r in m["markets"]:
+        if r["group"] not in TONIGHT_FAMILIES or r["status"] not in ("active", "trial"):
+            continue
+        # Everything the value rules would refuse ON PRICE is allowed here; everything else still holds:
+        # a market without its required data, a sport that is off, a match starting inside 30 minutes.
+        if [w for w in r[rules]["why"] if w.startswith(("data", "sport", "market", "starts"))]:
+            continue
+        p = r["prob"] / 100
+        if p <= 0:
+            continue
+        fair = 1 / p
+        lo, hi = t.get("fairRange", [1.25, 3.00])
+        if not lo <= fair <= hi:
+            continue
+        price = r.get("bookPrice") if isinstance(r.get("bookPrice"), (int, float)) else None
+        if price is None:
+            # No price from his own bookmakers: the market exists but the feed cannot reach it. Cards,
+            # corners and player props are not offered for Swedish bookmakers at all, so for those he looks
+            # the price up himself - one a day, which is the trade he accepted for picks worth having.
+            if not t.get("allowUnpriced", True):
+                continue
+            ratio = None
+        else:
+            ratio = price / fair
+            if ratio < t.get("minRatio", 0.90):
+                continue
+        out.append({"line": r, "prob": p, "fair": fair, "price": price, "ratio": ratio,
+                    "needsPrice": price is None})
+    return sorted(out, key=lambda c: -c["prob"])
+
+
+def tonight_products(processed, cfg, rules, room, add, taken):
+    """One pick for the day: the likeliest qualifying thing, singles and grid-priced goal combos together."""
+    t = cfg.get("tonight") or {}
+    lo, hi = t.get("fairRange", [1.25, 3.00])
+    best = []
+    for m in processed:
+        if not room(m["id"]):
+            continue
+        cands = [c for c in tonight_candidates(m, cfg, rules) if (m["id"], c["line"]["key"]) not in taken]
+        for c in cands[: t.get("perMatch", 1)]:
+            best.append((m, c, None))
+        # a two-leg goal combo from the same match, priced exactly off the score grid rather than multiplied
+        g = m.get("grid")
+        if g and t.get("combos", True):
+            goals = [c for c in cands if c["line"]["group"] in cfg["goalFamilies"]][: t.get("comboPool", 4)]
+            for i in range(len(goals)):
+                for j in range(i + 1, len(goals)):
+                    a, b = goals[i]["line"], goals[j]["line"]
+                    if a["group"] == b["group"]:
+                        continue
+                    pj = joint_grid_prob(g["lh"], g["la"], [(a["group"], a["selection"]),
+                                                            (b["group"], b["selection"])],
+                                         g["home"], g["away"], g["rho"])
+                    if pj is None or not (1 / hi <= pj <= 1 / lo) or pj < t.get("comboMinProb", 0.34):
+                        continue
+                    best.append((m, {"prob": pj, "fair": 1 / pj, "price": None, "ratio": None,
+                                     "needsPrice": True, "line": None}, [goals[i], goals[j]]))
+    # Fun first: the likeliest wins, but probabilities within `bucket` count as equal, and among those a
+    # league he follows comes first, then the one he can place without looking any price up.
+    pref = {lg: i for i, lg in enumerate(t.get("leagues") or [])}
+    bucket = t.get("bucket", 0.02) or 1e-9
+
+    def order(x):
+        m, c = x[0], x[1]
+        return (-int(c["prob"] / bucket), pref.get(m.get("league"), len(pref)), c["needsPrice"], -c["prob"])
+
+    best.sort(key=order)
+    for m, c, legs in best[: t.get("perDay", 1)]:
+        fair = c["fair"]
+        bet = {"kind": "tonight", "tier": "tonight", "matchId": m["id"], "event": m["event"],
+               "start": m["start"], "confidence": round(c["prob"] * 100, 1),
+               "fairOdds": round(fair, 2), "needsPrice": c["needsPrice"],
+               "minOdds": ceil2(fair * t.get("minRatio", 0.90))}
+        if legs:
+            bet["pick"] = " + ".join(_pick(x["line"]) for x in legs)
+            bet["legs"] = [x["line"] for x in legs]
+        else:
+            bet["pick"] = _pick(c["line"])
+            bet["line"] = c["line"]
+            if c["price"] is not None:
+                bet.update({"odds": c["price"], "book": c["line"].get("book"),
+                            "bookPrice": c["line"].get("bookPrice"),
+                            "marginPct": round(100 * (1 - c["ratio"]), 1)})
+        add(bet, [m["id"]])
+
+
 def build_products(processed, open_bets, cfg, rules):
+    tonight = cfg.get("profile") == "tonight"
     hr = (cfg.get("hitrate") or {}) if cfg.get("profile") == "hitrate" else None
     per_event = {}
     for b in open_bets:
@@ -1254,6 +1388,10 @@ def build_products(processed, open_bets, cfg, rules):
         new.append(bet)
         return True
     add.products = new          # extra_products reads what is already offered
+
+    if tonight:                 # fun first: one likely pick, chosen without the value rules (3.15)
+        tonight_products(processed, cfg, rules, room, add, taken)
+        return new
 
     # singles: the best postable priced line per market group of each event (near-duplicates merged, no quota)
     for m in processed:

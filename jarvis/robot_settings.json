@@ -1,6 +1,6 @@
 {
- "note": "copy of brain/markets.markets and the active decision profile, for the hourly robot (fetch/autoprice.py). Keep in step with the database (the weekly task checks it). profile moved from hitrate to value on 29 Nov 2026: hitrate required a 60% probability, which forces odds of about 1.25-1.35, and those are the prices his bookmakers never pay - it was the setting that made every pick unplayable. Under decision.py 3.14 a verified bookmaker price decides what is offered, not the profile.",
- "updated": "2026-11-29T23:20:00Z",
+ "note": "copy of brain/markets.markets and the active decision profile, for the hourly robot (fetch/autoprice.py). Keep in step with the database (the weekly task checks it). profile moved to 'tonight' on 16 Dec 2026, the owner's decision after twelve days of not opening Jarvis: one pick a day chosen by how LIKELY it is rather than by whether it beats the market, with the bookmaker's margin stated honestly instead of dressed up as value. The value machinery is untouched and a change of this one field brings it back.",
+ "updated": "2026-12-16T13:00:00Z",
  "markets": {
   "60-minute result": {
    "status": "active"
@@ -70,6 +70,6 @@
   }
  },
  "config": {
-  "profile": "value"
+  "profile": "tonight"
  }
 }
