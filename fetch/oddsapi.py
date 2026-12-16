@@ -224,6 +224,13 @@ def leagues_wanted(board, now, hours, market_only=True, seen=None):
             s = starts.get(mid) or p.get("start")
             if mid and s and s <= horizon and lg.get(mid) and lg[mid] not in out:
                 out.append(lg[mid])
+        # The ladder's legs are whole matches of their own, and they are exactly the ones he has to find a
+        # price for. Without this the feed asked for the leagues of the single pick and left every leg of
+        # the ladder unpriced, which is how the first ladder came out with three prices to look up by hand.
+        for leg in ((p.get("ladder") or {}).get("legs") or []):
+            if isinstance(leg, dict) and leg.get("league") and leg.get("start") and leg["start"] <= horizon:
+                if leg["league"] not in out:
+                    out.append(leg["league"])
     out.sort(key=stale)                 # a league already priced in the last ROTATE_H hours waits its turn
     # Then every other league with a match in the window, the busiest first, to fill the day's remaining
     # allowance: a league Jarvis has no price for is a league it cannot find a bet in at all, and the measured

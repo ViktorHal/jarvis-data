@@ -504,6 +504,16 @@ def hockey_match(repo, ev, odds_meta, D):
         mo[D.line_key("Moneyline (incl. OT)", hn)] = ml["home"]
         mo[D.line_key("Moneyline (incl. OT)", an)] = ml["away"]
         sets = [[D.line_key("Moneyline (incl. OT)", x) for x in (hn, an)]]
+    # Pinnacle's "Game" total for hockey is the FINAL total, overtime and the shootout included, which is
+    # also what his own bookmakers quote. Without it every hockey goal line was pure model: on Anaheim -
+    # Vancouver, 16 Dec, the model had over 6.5 at 64.9% in regulation alone while Pinnacle's own
+    # de-margined price said about 56%, and nothing in the run could see the difference.
+    for pts, t in (((ev.get("periods") or {}).get("num_0") or {}).get("totals") or {}).items():
+        # whole numbers push when the total lands on them, and nothing here grades a push: .5 lines only
+        if str(pts).endswith(".5") and t.get("over") and t.get("under"):
+            mo[D.line_key("Total goals", f"Over {pts}")] = t["over"]
+            mo[D.line_key("Total goals", f"Under {pts}")] = t["under"]
+            sets.append([D.line_key("Total goals", f"{s_} {pts}") for s_ in ("Over", "Under")])
     at = odds_meta.get("fetchedAt")
     rel = f"{lg}/h12_state.json"
     prov = {"H1": _prov(f"{lg}/teams.json", teams["meta"], {"home": {"team": kh, **{k: T[kh].get(k) for k in ("gf_pg", "ga_pg", "l10_gf_pg", "l10_ga_pg")}},

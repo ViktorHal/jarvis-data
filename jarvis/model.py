@@ -295,7 +295,7 @@ def hockey(m):
     la = math.sqrt(a["gf"] * h["ga"]) / ha
     n = 12
     ph = pd = 0.0
-    tot, diff = {}, {}
+    tot, diff, joint = {}, {}, {}
     for i in range(n):
         for j in range(n):
             p = pois(i, lh) * pois(j, la)
@@ -305,6 +305,7 @@ def hockey(m):
                 pd += p
             tot[i + j] = tot.get(i + j, 0) + p
             diff[i - j] = diff.get(i - j, 0) + p
+            joint[(i, j)] = p
     pa = 1 - ph - pd
     pd *= P["hockey_draw_inflation"]  # regulation draws are a little more common than independent Poisson suggests
     s = ph + pd + pa
@@ -318,6 +319,20 @@ def hockey(m):
     for line in (4.5, 5.5, 6.5):
         ov = sum(p for k, p in tot.items() if k > line)
         out += [price("Total goals (60 min)", f"Over {line}", ov), price("Total goals (60 min)", f"Under {line}", 1 - ov)]
+    # The final total, overtime and the shootout included. A tie after sixty minutes is settled by exactly
+    # one more goal, so the final total is the regulation total plus one; the tie states carry the same
+    # draw inflation as the result market. This is the line Pinnacle and his own bookmakers quote - the
+    # 60-minute totals above are for grading and calibration, and he cannot place them anywhere.
+    f = P["hockey_draw_inflation"]
+    totF = {}
+    for (i, j), p in joint.items():
+        q = p * (f if i == j else 1.0)
+        k = i + j + (1 if i == j else 0)
+        totF[k] = totF.get(k, 0.0) + q
+    sF = sum(totF.values()) or 1.0
+    for line in (4.5, 5.5, 6.5, 7.5, 8.5):
+        ov = sum(p for k, p in totF.items() if k > line) / sF
+        out += [price("Total goals", f"Over {line}", ov), price("Total goals", f"Under {line}", 1 - ov)]
     for pl in m.get("players", []):
         if "sog_pg" in pl:
             for k in (2, 3, 4):

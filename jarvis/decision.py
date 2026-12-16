@@ -124,6 +124,8 @@ DEFAULT_CONFIG = {
     # fitted grid came within 0.8 points of Pinnacle's price on lines it was not fitted to (over 1.5, 3.5, 4.5),
     # where the model was 4.0-5.6 points out. cv is the extra spread the market's own distribution has over
     # independent Poisson (0.25 fitted on those lines; 0 is the plain grid).
+    # 3.16: the hockey grid. Same idea as marketGrid, fitted to the moneyline and the final totals.
+    "hockeyGrid": {"on": True, "maxResidual": 0.02},
     "marketGrid": {"cv": 0.25, "maxResidual": 0.02},
     # 3.14 A VERIFIED PRICE, OR NOTHING (owner, 29 Nov 2026: "I am expected to do far too much. Check a pile of
     # bets. Check the odds at all three. Tick off whether I played them. It is far too much.")
@@ -203,7 +205,7 @@ DEFAULT_CONFIG = {
                 # 0.65 and 0.25 were measured against a thin Tuesday slate: at 0.70/0.30 the ladder was
                 # empty on an evening that had three honest legs. 0.25 is about one win in four.
                 "ladder": {"on": True, "minLegs": 3, "maxLegs": 5, "legMinProb": 0.65, "minJoint": 0.25,
-                           "families": ["Total goals", "Total goals (60 min)", "Both teams to score",
+                           "families": ["Total goals", "Both teams to score",
                                         "Team goals", "Double chance", "Match result"]},
                 "allowUnpriced": True,  # cards, corners and player props have no Swedish feed: he checks one
                 # Ranking by probability alone put the first pick on Borac Banja Luka - Riga FC at 80.0%
@@ -553,6 +555,71 @@ def fit_market_grid(h, d, a, totals, cv=0.0, rho=None):
     return (T + S) / 2, (T - S) / 2, math.sqrt(best / n_t)
 
 
+HOCKEY_GRID_FAMILIES = ("Total goals", "Total goals (60 min)", "Moneyline (incl. OT)",
+                        "60-minute result", "Puck line")
+
+
+def _hockey_probs(lh, la, infl, n=12):
+    """One hockey grid: the two sides' chances with overtime included, and the FINAL total's distribution.
+    A tie after sixty minutes is settled by exactly one more goal, so the final total is the regulation
+    total plus one; the tie states carry the same draw inflation as the result market."""
+    ph = pd = 0.0
+    totF = {}
+    for i in range(n):
+        for j in range(n):
+            pr = model.pois(i, lh) * model.pois(j, la)
+            if i > j:
+                ph += pr
+            elif i == j:
+                pd += pr
+            q = pr * (infl if i == j else 1.0)
+            k = i + j + (1 if i == j else 0)
+            totF[k] = totF.get(k, 0.0) + q
+    pa = 1 - ph - pd
+    pd *= infl
+    s = ph + pd + pa
+    sF = sum(totF.values()) or 1.0
+    return ph / s, pd / s, pa / s, {k: v / sF for k, v in totF.items()}
+
+
+def fit_hockey_rates(ml_home, ml_away, totals, infl, share):
+    """3.16 HOCKEY GRID ANCHOR. The hockey model prices from goals for and against per game, and on teams
+    far from average it runs hot: on Anaheim - Vancouver, 16 Dec 2026, it had over 6.5 goals at 64.9% in
+    regulation alone, while Pinnacle's own de-margined price on the same line, overtime included, said
+    about 56%. Nothing in the run could see the difference, because Pinnacle's hockey totals were never
+    read at all - the only hockey price the feed took was the moneyline.
+    So the same trick as 3.10 for football: find the two goal rates whose grid best matches the prices
+    Pinnacle does quote - the two-way moneyline and the final totals - and price every other hockey line
+    from those rates. Returns (lam_home, lam_away, residual) or None; the residual is the root-mean-square
+    error per price, so a match quoting many lines is judged like one quoting few."""
+    if not (isinstance(ml_home, float) and isinstance(ml_away, float)) or not totals:
+        return None
+
+    def loss(T, S):
+        lh, la = (T + S) / 2, (T - S) / 2
+        if lh <= 0.05 or la <= 0.05:
+            return 9e9
+        ph, pd, pa, tot = _hockey_probs(lh, la, infl)
+        e = (ph + pd * share - ml_home) ** 2 + (pa + pd * (1 - share) - ml_away) ** 2
+        for L, pv in totals.items():
+            e += (sum(v for k, v in tot.items() if k > L) - pv) ** 2
+        return e
+
+    n_t = 2 + len(totals)
+    T, S, best = 6.2, 0.0, None
+    for step in (0.8, 0.2, 0.05, 0.01):
+        for _ in range(12):
+            cands = [(loss(T + i * step, S + j * step), T + i * step, S + j * step)
+                     for i in (-1, 0, 1) for j in (-1, 0, 1)]
+            e, T2, S2 = min(cands)
+            if (T2, S2) == (T, S):
+                break
+            T, S, best = T2, S2, e
+    if best is None:
+        best = loss(T, S)
+    return (T + S) / 2, (T - S) / 2, math.sqrt(best / n_t)
+
+
 def combo_quantile(legs_pq, q):
     """legs_pq: [(p, n_eff), ...] for independent legs. Delta method on log P."""
     P = math.prod(p for p, _ in legs_pq)
@@ -806,6 +873,36 @@ def process_match(m, statuses, now, cfg):
     mgm = m.get("mgmLines") or {}
     books = m.get("bookOdds") or {}        # 3.13: {line key: {bookmaker: price}} from the Swedish odds feed
     pm = market_probs(priced["markets"], mo_ref)
+    # 3.16 hockey grid anchor: fit the two goal rates to Pinnacle's moneyline and final totals, then price
+    # every hockey line from them. Without it his bookmakers' own line - the final total, overtime
+    # included - was never priced at all and the model's rates went out unchecked.
+    hgrid = None
+    if sport == "hockey" and cfg.get("marketAnchor"):
+        hgn = (inp["home"].get("name", "Home"), inp["away"].get("name", "Away"))
+        mlp = [pm.get(line_key("Moneyline (incl. OT)", x)) for x in hgn]
+        htot = {}
+        for x in priced["markets"]:
+            t = re.match(r"Over (\d+(?:\.\d+)?)$", x["selection"]) if x["group"] == "Total goals" else None
+            kk = line_key(x["group"], x["selection"])
+            if t and kk in pm:
+                htot[float(t.group(1))] = pm[kk]
+        hg = cfg.get("hockeyGrid") or {}
+        if hg.get("on", True) and all(isinstance(v, float) for v in mlp) and htot:
+            infl = model.P["hockey_draw_inflation"]
+            if h12_used and hockey12 is not None:
+                infl = dict(hockey12.params_for(m["h12"])).get("draw_inflation", infl)
+            fitted = fit_hockey_rates(mlp[0], mlp[1], htot, infl, model.P["hockey_ot_home_share"])
+            if fitted and fitted[2] <= hg.get("maxResidual", 0.02) and hockey12 is not None:
+                rep = hockey12.price(fitted[0], fitted[1], hgn, {"draw_inflation": infl},
+                                     players=inp.get("players"))
+                keep = {line_key(x["group"], x["selection"]) for x in priced["markets"]}
+                priced = {**priced,
+                          "markets": [x for x in rep["markets"]
+                                      if line_key(x["group"], x["selection"]) in keep],
+                          "expected": {"home_goals": round(fitted[0], 2), "away_goals": round(fitted[1], 2)}}
+                pm = market_probs(priced["markets"], mo_ref)
+                hgrid = {"lam": [round(fitted[0], 4), round(fitted[1], 4)],
+                         "residual": round(fitted[2], 4), "lines": sorted(htot)}
     sources = m.get("flags", {}).get("priceSources", 0)
     lineup = m.get("flags", {}).get("lineup", "unknown")
     mins = _minutes_to(m.get("start"), now)
@@ -891,6 +988,8 @@ def process_match(m, statuses, now, cfg):
         p_model = p
         row_tier = tier
         moved = None
+        if not anchored and hgrid is not None and x["group"] in HOCKEY_GRID_FAMILIES:
+            anchored, row_tier = "grid", "M"   # priced from the rates fitted to Pinnacle, not from the model
         if not anchored and mgrid is not None and x["group"] in GOAL_FAMILIES_ALL:
             pred = leg_predicate(x["group"], x["selection"], *mnames)
             if pred is not None:               # a goal line Pinnacle does not quote: the fitted market grid prices it
@@ -1282,9 +1381,13 @@ def extra_products(processed, cfg, rules, room, add, taken):
 # the value rules: a robbery price is still refused (below minRatio of the fair price the pick is dropped
 # rather than offered), and the probability still comes from the market wherever Pinnacle prices it (3.8,
 # 3.10), because an honest chance is the whole point of the exercise.
+# "Total goals (60 min)" is NOT here on purpose: Swedish bookmakers quote the hockey total for the whole
+# game, overtime and the shootout included, so a 60-minute line is a bet he cannot place anywhere. It is
+# still modelled and graded, for calibration. The 60-minute RESULT stays: BetMGM and Svenska Spel do quote
+# the three-way regulation market.
 TONIGHT_FAMILIES = ("Match result", "Double chance", "Total goals", "Both teams to score", "Team goals",
                     "Corners", "Team corners", "Cards", "Player shots", "Player shots on target",
-                    "Total goals (60 min)", "Moneyline (incl. OT)", "60-minute result")
+                    "Moneyline (incl. OT)", "60-minute result")
 
 
 def tonight_candidates(m, cfg, rules):
