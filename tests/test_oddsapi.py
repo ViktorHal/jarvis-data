@@ -446,3 +446,21 @@ class EarlyPrices(UsageIsolated):
         for bad in ({}, {"Greece - Super League": None}, {"Greece - Super League": "nonsense"}):
             got = O.leagues_wanted(self.board(), now, 48, seen=bad)
             self.assertEqual(len(got), 3)
+
+
+class EveryLeagueHeOffersCanBeAskedFor(unittest.TestCase):
+    """17 Dec 2026. The board writes "UEFA - Conference League"; LEAGUE_HINT said "UEFA - Europa
+    Conference League". The names never met, so the competition was never once asked for. That evening it
+    was 17 of the 59 matches on the board and every pick he was given came out of it - he checked three
+    prices by hand and all three were under the minimum, because Jarvis had never seen a price for any of
+    them. A league the profile offers but the feed cannot name is a silent hole exactly this wide."""
+
+    def test_every_league_of_the_tonight_profile_maps_to_the_feed(self):
+        sys.path.insert(0, os.path.join(ROOT, "jarvis"))
+        import decision as D
+        cfg = D.load_config({"profile": "tonight"})
+        missing = [lg for lg in cfg["tonight"]["leagues"] if lg not in O.LEAGUE_HINT]
+        self.assertEqual(missing, [], "these leagues can never be priced: %s" % missing)
+
+    def test_the_conference_league_is_named_the_way_the_board_names_it(self):
+        self.assertIn("UEFA - Conference League", O.LEAGUE_HINT)

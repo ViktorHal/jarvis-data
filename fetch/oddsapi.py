@@ -100,6 +100,11 @@ LEAGUE_HINT = {
     "Germany - Bundesliga 2": "bundesliga 2", "Greece - Super League": "greece",
     "Sweden - Allsvenskan": "allsvenskan", "UEFA - Champions League": "champions league",
     "UEFA - Europa League": "europa league", "UEFA - Europa Conference League": "conference league",
+    # 17 Dec 2026: the board writes "UEFA - Conference League" and this table said "UEFA - Europa
+    # Conference League", so the competition was never once asked for. That evening 17 of the board's 59
+    # matches were Conference League - every pick he was given came out of it - and not one of them could
+    # be priced. He checked three by hand and all three were under the minimum.
+    "UEFA - Conference League": "conference league",
     "NHL": "nhl", "Sweden - SHL": "sweden hockey", "Saudi Arabia - Pro League": "saudi",
     "Japan - J1 League": "japan", "Australia - A-League": "aleague",
 }
