@@ -1,4 +1,4 @@
-"""What would the 3.17 rule have paid over the last two seasons, at 40 kr a bet? (17 Dec 2026)
+"""What would the 3.18 rule have paid over the last two seasons, at 40 kr a bet? (17 Dec 2026)
 
 The owner: "Run a big test. Test it over the last two seasons to find out how much money you would have
 made. Then we can see if it is worth it."
@@ -9,6 +9,8 @@ So this plays the tonight profile forward, day by day, over 2024/25 and 2025/26:
   * only lines whose fair price sits in the 1.25-3.00 band the profile offers;
   * only when the soft bookmaker already pays 3 % over that fair price (3.17's single floor);
   * one bet a day, the likeliest of the lines that pass;
+  * and the ladder of 3.18: one leg on each of several other matches, each leg itself beating its own
+    fair price by the same 3 %, three to five legs, the joint probability never under 25 %;
   * 40 kr flat, 1X2 and over/under 2.5.
 
 It also plays the OLD floor (0.90 of fair, which is what shipped until 16 Dec) over exactly the same days,
@@ -69,7 +71,7 @@ def day(d):
 
 
 def candidates(mode):
-    """Every line of the two seasons: (date, div, soft price, fair price, market probability, won)."""
+    """Every line of the two seasons: (date, match id, div, soft price, fair price, probability, won)."""
     soft_1x2 = ("B365H", "B365D", "B365A") if mode == "open" else ("B365CH", "B365CD", "B365CA")
     soft_ou = ("B365>2.5", "B365<2.5") if mode == "open" else ("B365C>2.5", "B365C<2.5")
     for season in SEASONS:
@@ -78,12 +80,13 @@ def candidates(mode):
                 res, dv, dt = r.get("FTR"), r.get("Div"), r.get("Date")
                 if not (res and dv and dt):
                     continue
+                mid = "%s|%s|%s|%s" % (day(dt), dv, r.get("HomeTeam"), r.get("AwayTeam"))
                 sharp = [f(r.get(k)) for k in ("PSCH", "PSCD", "PSCA")]
                 soft = [f(r.get(k)) for k in soft_1x2]
                 if all(sharp) and all(soft):
                     pr = novig(sharp)
                     for i, out in enumerate("HDA"):
-                        yield day(dt), dv, soft[i], 1 / pr[i], pr[i], res == out
+                        yield day(dt), mid, dv, soft[i], 1 / pr[i], pr[i], res == out
                 sh = [f(r.get(k)) for k in ("PC>2.5", "PC<2.5")]
                 so = [f(r.get(k)) for k in soft_ou]
                 try:
@@ -93,19 +96,57 @@ def candidates(mode):
                 if all(sh) and all(so):
                     pr = novig(sh)
                     for i, won in enumerate((tot > 2.5, tot < 2.5)):
-                        yield day(dt), dv, so[i], 1 / pr[i], pr[i], won
+                        yield day(dt), mid, dv, so[i], 1 / pr[i], pr[i], won
+
+
+# tonight.ladder of decision.py 3.18
+LEG_MIN_PROB, MIN_JOINT, MIN_LEGS, MAX_LEGS = 0.65, 0.25, 3, 5
+
+
+def passing(rows, ratio):
+    """Every line that the profile would offer, kept by day."""
+    by = defaultdict(list)
+    for date, mid, dv, price, fair, p, won in rows:
+        if BAND[0] <= fair <= BAND[1] and price >= fair * ratio:
+            by[date].append({"mid": mid, "div": dv, "price": price, "fair": fair, "prob": p, "won": won})
+    return by
 
 
 def one_a_day(rows, ratio):
     """The profile's own choice: of the lines that pass, the likeliest one, once per day."""
-    by = defaultdict(list)
-    for date, dv, price, fair, p, won in rows:
-        if BAND[0] <= fair <= BAND[1] and price >= fair * ratio:
-            by[date].append((p, price, fair, dv, won))
     out = []
-    for date in sorted(by):
-        p, price, fair, dv, won = max(by[date])
-        out.append({"date": date, "div": dv, "price": price, "fair": fair, "prob": p, "won": won})
+    for date, lines in sorted(passing(rows, ratio).items()):
+        b = max(lines, key=lambda x: x["prob"])
+        out.append(dict(b, date=date))
+    return out
+
+
+def ladders(rows, ratio):
+    """3.18's ladder: one leg on each of several matches, every leg already beating its own fair price,
+    the likeliest first, stopping before the joint probability falls through the floor. The match of the
+    day's single is left out, as the engine leaves it out."""
+    out = []
+    for date, lines in sorted(passing(rows, ratio).items()):
+        single = max(lines, key=lambda x: x["prob"])
+        best, seen = [], {single["mid"]}
+        for b in sorted(lines, key=lambda x: -x["prob"]):
+            if b["mid"] in seen or b["prob"] < LEG_MIN_PROB:
+                continue
+            seen.add(b["mid"])
+            best.append(b)
+        chosen, joint = [], 1.0
+        for b in best:
+            if len(chosen) >= MAX_LEGS or joint * b["prob"] < MIN_JOINT:
+                break
+            chosen.append(b)
+            joint *= b["prob"]
+        if len(chosen) < MIN_LEGS:
+            continue
+        price = 1.0
+        for b in chosen:
+            price *= b["price"]
+        out.append({"date": date, "div": "ladder", "legs": len(chosen), "price": price,
+                    "fair": 1 / joint, "prob": joint, "won": all(b["won"] for b in chosen)})
     return out
 
 
@@ -177,14 +218,19 @@ def main():
         rows = list(candidates(mode))
         new = one_a_day(rows, 1 + EDGE)
         old = one_a_day(rows, OLD_RATIO)
+        lad = ladders(rows, 1 + EDGE)
         by_season = {}
         for s, lo, hi in (("2024/25", "2024-07", "2025-07"), ("2025/26", "2025-07", "2026-07")):
             by_season[s] = report([b for b in new if lo <= b["date"][:7] < hi])
-        out["modes"][mode] = {"rule_3_17": report(new), "rule_before_16_dec": report(old),
-                              "bySeason": by_season}
+        out["modes"][mode] = {"singles": report(new), "ladders": report(lad),
+                              "rule_before_16_dec": report(old), "bySeason": by_season,
+                              "bothTogether": report(sorted(new + lad, key=lambda b: b["date"]))}
     json.dump(out, open(os.path.join(HERE, "tonight_backtest.json"), "w"), indent=1)
     for mode, d in out["modes"].items():
-        n, o = d["rule_3_17"], d["rule_before_16_dec"]
+        n, o, l = d["singles"], d["rule_before_16_dec"], d["ladders"]
+        print("%-6s stegar: %4d st, %4.1f %% hit, %+8.0f kr (%+.2f %% +- %.2f), snittodds %.2f"
+              % (mode, l["bets"], l["hitRate"] or 0, l["profit"], l["roi"] or 0, l["roiSE"] or 0,
+                 l["meanPrice"] or 0) if l["bets"] else "%-6s stegar: inga" % mode)
         print("%-6s 3.17: %4d bets, %4.1f %% hit, %+8.0f kr (%+.2f %% +- %.2f) | before: %4d bets, "
               "%4.1f %% hit, %+8.0f kr (%+.2f %%)"
               % (mode, n["bets"], n["hitRate"], n["profit"], n["roi"], n["roiSE"],
