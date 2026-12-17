@@ -436,11 +436,79 @@
    ],
    "sport": "nhl",
    "start": "2026-12-17T03:00:00Z"
+  },
+  {
+   "away": "Brynäs IF",
+   "ended": "REG",
+   "home": "HV 71",
+   "id": "2026-12-17-HV 71-Brynäs IF",
+   "league": "SHL",
+   "reg": [
+    1,
+    4
+   ],
+   "score": [
+    1,
+    4
+   ],
+   "sport": "shl",
+   "start": "2026-12-17T18:00:00Z"
+  },
+  {
+   "away": "Djurgårdens IF",
+   "ended": "REG",
+   "home": "Linköping HC",
+   "id": "2026-12-17-Linköping HC-Djurgårdens IF",
+   "league": "SHL",
+   "reg": [
+    1,
+    2
+   ],
+   "score": [
+    1,
+    2
+   ],
+   "sport": "shl",
+   "start": "2026-12-17T18:00:00Z"
+  },
+  {
+   "away": "Växjö Lakers HC",
+   "ended": "REG",
+   "home": "Skellefteå AIK",
+   "id": "2026-12-17-Skellefteå AIK-Växjö Lakers HC",
+   "league": "SHL",
+   "reg": [
+    4,
+    2
+   ],
+   "score": [
+    4,
+    2
+   ],
+   "sport": "shl",
+   "start": "2026-12-17T18:00:00Z"
+  },
+  {
+   "away": "IF Malmö Redhawks",
+   "ended": "REG",
+   "home": "Timrå IK",
+   "id": "2026-12-17-Timrå IK-IF Malmö Redhawks",
+   "league": "SHL",
+   "reg": [
+    3,
+    2
+   ],
+   "score": [
+    3,
+    2
+   ],
+   "sport": "shl",
+   "start": "2026-12-17T18:00:00Z"
   }
  ],
  "meta": {
-  "fetchedAt": "2026-12-17T19:41:51Z",
-  "matches": 23,
+  "fetchedAt": "2026-12-17T20:16:55Z",
+  "matches": 27,
   "note": "settle bets with jarvis/settle.py; football cards = yellow + red as FotMob counts them; goals markets settle on the score after 90 minutes (ended AET/Pen -> needs a manual check)",
   "sources": {
    "fotmob": {
@@ -452,7 +520,7 @@
     "ok": true
    },
    "shl": {
-    "games": 0,
+    "games": 4,
     "ok": true
    }
   }
