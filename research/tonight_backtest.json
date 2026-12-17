@@ -1,0 +1,329 @@
+{
+ "note": "The tonight profile of decision.py 3.17 played day by day over 2024/25 and 2025/26. Probability and fair price from Pinnacle's de-margined CLOSING price; the bet is taken at Bet365, which stands in for Svenska Spel and BetMGM. One bet a day, 40 kr flat, 1X2 and over/under 2.5, fair price between 1.25 and 3.00.",
+ "caveats": [
+  "Bet365 is not one of his bookmakers. Svenska Spel measured 5.2 % above the market mean on the lines he can take, so this is a fair but not an exact stand-in.",
+  "'open' credits Jarvis with Pinnacle's CLOSING price as the fair price while taking Bet365's opening one. In the real run Jarvis only has Pinnacle's live price, which is less accurate, so 'close' - same moment on both sides - is the conservative read.",
+  "Only lines a bookmaker priced are in here. Cards, corners and player shots, which Jarvis offers as prices to check by hand, are not.",
+  "Flat stakes, no compounding, no account limits, and every bet assumed placed.",
+  "COVERAGE: the archive carries Pinnacle's closing price for all of 2024/25 but only to about January 2026 of 2025/26, thinning from November. So this is one full season plus roughly half of the next, not two full seasons."
+ ],
+ "stake": 40.0,
+ "seasons": [
+  "2425",
+  "2526"
+ ],
+ "coverage": {
+  "byMonth": {
+   "2024-07": {
+    "matches": 8,
+    "withPrices": 8
+   },
+   "2024-08": {
+    "matches": 457,
+    "withPrices": 457
+   },
+   "2024-09": {
+    "matches": 530,
+    "withPrices": 530
+   },
+   "2024-10": {
+    "matches": 511,
+    "withPrices": 510
+   },
+   "2024-11": {
+    "matches": 539,
+    "withPrices": 539
+   },
+   "2024-12": {
+    "matches": 620,
+    "withPrices": 620
+   },
+   "2025-01": {
+    "matches": 550,
+    "withPrices": 550
+   },
+   "2025-02": {
+    "matches": 595,
+    "withPrices": 595
+   },
+   "2025-03": {
+    "matches": 555,
+    "withPrices": 555
+   },
+   "2025-04": {
+    "matches": 605,
+    "withPrices": 604
+   },
+   "2025-05": {
+    "matches": 505,
+    "withPrices": 505
+   },
+   "2025-06": {
+    "matches": 10,
+    "withPrices": 10
+   },
+   "2025-07": {
+    "matches": 8,
+    "withPrices": 8
+   },
+   "2025-08": {
+    "matches": 466,
+    "withPrices": 465
+   },
+   "2025-09": {
+    "matches": 494,
+    "withPrices": 494
+   },
+   "2025-10": {
+    "matches": 520,
+    "withPrices": 485
+   },
+   "2025-11": {
+    "matches": 583,
+    "withPrices": 305
+   },
+   "2025-12": {
+    "matches": 539,
+    "withPrices": 365
+   },
+   "2026-01": {
+    "matches": 593,
+    "withPrices": 159
+   },
+   "2026-02": {
+    "matches": 620,
+    "withPrices": 0
+   },
+   "2026-03": {
+    "matches": 539,
+    "withPrices": 0
+   },
+   "2026-04": {
+    "matches": 601,
+    "withPrices": 0
+   },
+   "2026-05": {
+    "matches": 488,
+    "withPrices": 0
+   }
+  },
+  "firstMonthWithPrices": "2024-07",
+  "lastMonthWithPrices": "2026-01",
+  "matches": 10936,
+  "matchesWithPrices": 7764
+ },
+ "modes": {
+  "open": {
+   "rule_3_17": {
+    "bets": 294,
+    "hitRate": 62.2,
+    "staked": 11760.0,
+    "profit": 1178.8,
+    "roi": 10.02,
+    "roiSE": 5.0,
+    "meanPrice": 1.825,
+    "worstFall": -472.0,
+    "longestLosingRun": 7,
+    "byMonth": {
+     "2024-07": 24.0,
+     "2024-08": -45.6,
+     "2024-09": 315.6,
+     "2024-10": 580.4,
+     "2024-11": 886.4,
+     "2024-12": 952.8,
+     "2025-01": 886.0,
+     "2025-02": 1186.4,
+     "2025-03": 1158.8,
+     "2025-04": 1172.8,
+     "2025-05": 1330.8,
+     "2025-06": 1360.8,
+     "2025-07": 1392.8,
+     "2025-08": 1585.6,
+     "2025-09": 1400.4,
+     "2025-10": 1310.8,
+     "2025-11": 1239.6,
+     "2025-12": 1324.4,
+     "2026-01": 1178.8
+    }
+   },
+   "rule_before_16_dec": {
+    "bets": 373,
+    "hitRate": 71.8,
+    "staked": 14920.0,
+    "profit": -97.6,
+    "roi": -0.65,
+    "roiSE": 3.22,
+    "meanPrice": 1.395,
+    "worstFall": -516.4,
+    "longestLosingRun": 3,
+    "byMonth": {
+     "2024-07": -60.0,
+     "2024-08": -36.4,
+     "2024-09": 15.2,
+     "2024-10": 306.4,
+     "2024-11": 182.8,
+     "2024-12": 179.2,
+     "2025-01": 62.4,
+     "2025-02": 53.2,
+     "2025-03": 240.8,
+     "2025-04": 109.2,
+     "2025-05": 66.0,
+     "2025-06": 96.0,
+     "2025-07": 116.0,
+     "2025-08": 265.6,
+     "2025-09": 312.8,
+     "2025-10": 106.4,
+     "2025-11": 10.4,
+     "2025-12": -23.2,
+     "2026-01": -97.6
+    }
+   },
+   "bySeason": {
+    "2024/25": {
+     "bets": 207,
+     "hitRate": 66.2,
+     "staked": 8280.0,
+     "profit": 1360.8,
+     "roi": 16.43,
+     "roiSE": 5.78,
+     "meanPrice": 1.796,
+     "worstFall": -305.6,
+     "longestLosingRun": 7,
+     "byMonth": {
+      "2024-07": 24.0,
+      "2024-08": -45.6,
+      "2024-09": 315.6,
+      "2024-10": 580.4,
+      "2024-11": 886.4,
+      "2024-12": 952.8,
+      "2025-01": 886.0,
+      "2025-02": 1186.4,
+      "2025-03": 1158.8,
+      "2025-04": 1172.8,
+      "2025-05": 1330.8,
+      "2025-06": 1360.8
+     }
+    },
+    "2025/26": {
+     "bets": 87,
+     "hitRate": 52.9,
+     "staked": 3480.0,
+     "profit": -182.0,
+     "roi": -5.23,
+     "roiSE": 9.59,
+     "meanPrice": 1.892,
+     "worstFall": -472.0,
+     "longestLosingRun": 6,
+     "byMonth": {
+      "2025-07": 32.0,
+      "2025-08": 224.8,
+      "2025-09": 39.6,
+      "2025-10": -50.0,
+      "2025-11": -121.2,
+      "2025-12": -36.4,
+      "2026-01": -182.0
+     }
+    }
+   }
+  },
+  "close": {
+   "rule_3_17": {
+    "bets": 63,
+    "hitRate": 55.6,
+    "staked": 2520.0,
+    "profit": 421.2,
+    "roi": 16.71,
+    "roiSE": 13.15,
+    "meanPrice": 2.169,
+    "worstFall": -120.0,
+    "longestLosingRun": 3,
+    "byMonth": {
+     "2024-11": 48.0,
+     "2024-12": -72.0,
+     "2025-01": 26.4,
+     "2025-03": 118.4,
+     "2025-05": 158.4,
+     "2025-07": 78.4,
+     "2025-08": 220.0,
+     "2025-09": 423.2,
+     "2025-10": 460.0,
+     "2025-11": 460.0,
+     "2025-12": 413.2,
+     "2026-01": 421.2
+    }
+   },
+   "rule_before_16_dec": {
+    "bets": 373,
+    "hitRate": 72.9,
+    "staked": 14920.0,
+    "profit": -268.8,
+    "roi": -1.8,
+    "roiSE": 3.1,
+    "meanPrice": 1.357,
+    "worstFall": -469.2,
+    "longestLosingRun": 3,
+    "byMonth": {
+     "2024-07": -65.6,
+     "2024-08": -83.6,
+     "2024-09": -62.0,
+     "2024-10": 138.0,
+     "2024-11": -12.4,
+     "2024-12": -39.6,
+     "2025-01": -134.8,
+     "2025-02": -74.8,
+     "2025-03": 77.6,
+     "2025-04": -22.8,
+     "2025-05": -123.6,
+     "2025-06": -112.8,
+     "2025-07": -110.0,
+     "2025-08": 52.8,
+     "2025-09": 96.4,
+     "2025-10": 19.6,
+     "2025-11": -81.2,
+     "2025-12": -188.4,
+     "2026-01": -268.8
+    }
+   },
+   "bySeason": {
+    "2024/25": {
+     "bets": 13,
+     "hitRate": 53.8,
+     "staked": 520.0,
+     "profit": 158.4,
+     "roi": 30.46,
+     "roiSE": 33.5,
+     "meanPrice": 2.475,
+     "worstFall": -120.0,
+     "longestLosingRun": 3,
+     "byMonth": {
+      "2024-11": 48.0,
+      "2024-12": -72.0,
+      "2025-01": 26.4,
+      "2025-03": 118.4,
+      "2025-05": 158.4
+     }
+    },
+    "2025/26": {
+     "bets": 50,
+     "hitRate": 56.0,
+     "staked": 2000.0,
+     "profit": 262.8,
+     "roi": 13.14,
+     "roiSE": 14.18,
+     "meanPrice": 2.09,
+     "worstFall": -120.0,
+     "longestLosingRun": 3,
+     "byMonth": {
+      "2025-07": -80.0,
+      "2025-08": 61.6,
+      "2025-09": 264.8,
+      "2025-10": 301.6,
+      "2025-11": 301.6,
+      "2025-12": 254.8,
+      "2026-01": 262.8
+     }
+    }
+   }
+  }
+ }
+}
