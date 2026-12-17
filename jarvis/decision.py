@@ -37,7 +37,7 @@ try:  # hockey model 1.2 (production for hockey from 26 Nov 2026 when its inputs
 except Exception:  # a missing or broken hockey12.py falls back to 1.1, recorded per match
     hockey12 = None
 
-VERSION = "3.17"
+VERSION = "3.18"
 
 DEFAULT_CONFIG = {
     "mode": "shadow",                 # "shadow" | "active"
@@ -1439,13 +1439,24 @@ def tonight_ladder(best, cfg, rules, skip=None):
     if not L.get("on", True):
         return None
     fams = set(L.get("families") or cfg.get("goalFamilies") or [])
+    ratio = t.get("minRatio", 1.03)
     pool, seen = [], set()
     for m, c, legs in best:
         # legs: a same-match two-leg combo, which is not a ladder leg. One leg per match, the likeliest.
         if legs or m["id"] in seen or m["id"] == skip:
             continue
         line = c.get("line") or {}
-        if line.get("group") not in fams or c["prob"] < L.get("legMinProb", 0.70):
+        if line.get("group") not in fams or c["prob"] < L.get("legMinProb", 0.65):
+            continue
+        # 17 Dec 2026. A coupon's price is its legs' prices multiplied, and so is its fair price. So the
+        # coupon beats its own fair price only if the legs do, on average: there is no arrangement of
+        # fairly-or-worse priced legs that adds up to value. Picking legs by how LIKELY they are, as this
+        # did, guarantees the opposite - each leg carries the bookmaker's 5 %, and five of them compound
+        # to 28 %. Measured on his own screen that evening: Jarvis asked 3.36, Svenska Spel paid 2.40,
+        # BetMGM 2.34, Bet365 2.46, and the five legs were each about 1.19 against a fair 1.25.
+        # So a leg joins the ladder only on the same terms as the day's single: a real price, from one of
+        # his own bookmakers, that already beats fair. Most evenings there will be no ladder at all.
+        if not isinstance(c.get("ratio"), (int, float)) or c["ratio"] < ratio:
             continue
         seen.add(m["id"])
         pool.append((m, c))

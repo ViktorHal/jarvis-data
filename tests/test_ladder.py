@@ -21,10 +21,13 @@ CFG = D.load_config({"profile": "tonight", "marketAnchor": True})
 L = CFG["tonight"]["ladder"]
 
 
-def leg(mid, prob, group="Total goals", selection="Over 1.5", price=None, n=400, start_h=4):
+def leg(mid, prob, group="Total goals", selection="Over 1.5", price="ok", n=400, start_h=4):
+    """price "ok" is a real bookmaker price that beats fair by 5 %; None is a line with no price at all."""
     start = datetime.fromisoformat(NOW.replace("Z", "+00:00")) + timedelta(hours=start_h)
     m = {"id": mid, "event": "Alpha %s - Beta %s" % (mid, mid), "league": "England - Premier League",
          "start": start.strftime("%Y-%m-%dT%H:%M:%SZ")}
+    if price == "ok":
+        price = round(1 / prob * 1.05, 2)
     line = {"group": group, "selection": selection, "nEff": n, "book": "betmgm_se" if price else None,
             "bookPrice": price}
     c = {"line": line, "prob": prob, "fair": 1 / prob, "price": price,
@@ -58,11 +61,40 @@ class ItBuilds(unittest.TestCase):
         self.assertEqual(len(out["legs"]), 3)
 
 
+class OnlyLegsThatBeatTheirOwnPrice(unittest.TestCase):
+    """17 Dec 2026. A coupon's price is its legs' prices multiplied, and so is its fair price, so the
+    coupon beats fair only if its legs do. Built from the LIKELIEST legs instead, it asked 3.36 and the
+    three bookmakers paid 2.40, 2.34 and 2.46: the 5 % margin on each of five legs compounds to 28 %."""
+
+    def test_a_leg_with_no_price_is_never_taken(self):
+        self.assertIsNone(D.tonight_ladder(best(leg("a", 0.78, price=None), leg("b", 0.78, price=None),
+                                                leg("c", 0.77, price=None)), CFG, "v1"))
+
+    def test_a_leg_priced_at_fair_is_never_taken(self):
+        legs = [leg(c, 0.78, price=round(1 / 0.78, 2)) for c in "abc"]
+        self.assertIsNone(D.tonight_ladder(best(*legs), CFG, "v1"))
+
+    def test_a_leg_just_under_the_edge_is_never_taken(self):
+        r = CFG["tonight"]["minRatio"]
+        legs = [leg(c, 0.78, price=round(1 / 0.78 * (r - 0.01), 3)) for c in "abc"]
+        self.assertIsNone(D.tonight_ladder(best(*legs), CFG, "v1"))
+
+    def test_the_coupon_then_beats_its_own_fair_price(self):
+        out = D.tonight_ladder(best(leg("a", 0.78), leg("b", 0.78), leg("c", 0.69)), CFG, "v1")
+        self.assertGreater(out["odds"], out["fairOdds"],
+                           "legs that each beat fair multiply into a coupon that beats fair")
+
+    def test_a_ladder_never_needs_a_price_checked_by_hand(self):
+        out = D.tonight_ladder(best(leg("a", 0.78), leg("b", 0.78), leg("c", 0.69)), CFG, "v1")
+        self.assertFalse(out["needsPrice"])
+        self.assertTrue(all(not l["needsPrice"] for l in out["legs"]))
+
+
 class ItStaysHonest(unittest.TestCase):
     def test_fewer_than_minLegs_is_no_ladder_at_all(self):
         self.assertIsNone(D.tonight_ladder(best(leg("a", 0.78), leg("b", 0.78)), CFG, "v1"))
 
-    def test_a_leg_below_the_floor_is_not_taken(self):
+    def test_a_leg_below_the_probability_floor_is_not_taken(self):
         out = D.tonight_ladder(best(leg("a", 0.78), leg("b", 0.78), leg("c", 0.74),
                                     leg("d", L["legMinProb"] - 0.02)), CFG, "v1")
         self.assertEqual(len(out["legs"]), 3)
@@ -97,18 +129,19 @@ class ItStaysHonest(unittest.TestCase):
 
 
 class WhatItReports(unittest.TestCase):
-    def test_a_fully_priced_ladder_reports_the_price_and_the_margin(self):
-        out = D.tonight_ladder(best(leg("a", 0.78, price=1.25), leg("b", 0.78, price=1.25),
-                                    leg("c", 0.69, price=1.40)), CFG, "v1")
+    def test_a_priced_ladder_reports_the_price_and_what_it_is_worth(self):
+        out = D.tonight_ladder(best(leg("a", 0.78, price=1.35), leg("b", 0.78, price=1.35),
+                                    leg("c", 0.69, price=1.55)), CFG, "v1")
         self.assertFalse(out["needsPrice"])
-        self.assertEqual(out["odds"], round(1.25 * 1.25 * 1.40, 2))
+        self.assertEqual(out["odds"], round(1.35 * 1.35 * 1.55, 2))
         self.assertEqual(out["books"], ["betmgm_se"])
-        self.assertIsInstance(out["marginPct"], float)
+        self.assertLess(out["marginPct"], 0, "every leg beat fair, so the coupon does too")
 
-    def test_one_unpriced_leg_makes_the_whole_ladder_a_price_to_check(self):
-        out = D.tonight_ladder(best(leg("a", 0.78, price=1.25), leg("b", 0.78), leg("c", 0.69)), CFG, "v1")
-        self.assertTrue(out["needsPrice"])
-        self.assertNotIn("odds", out)
+    def test_one_unpriced_leg_takes_that_leg_out_rather_than_the_ladder(self):
+        out = D.tonight_ladder(best(leg("a", 0.78), leg("b", 0.78), leg("c", 0.69),
+                                    leg("d", 0.77, price=None)), CFG, "v1")
+        self.assertEqual(len(out["legs"]), 3)
+        self.assertFalse(out["needsPrice"])
 
     def test_every_leg_carries_what_to_bet_and_how_likely_it_is(self):
         out = D.tonight_ladder(best(leg("a", 0.78), leg("b", 0.78), leg("c", 0.69)), CFG, "v1")
