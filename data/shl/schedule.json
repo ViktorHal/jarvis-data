@@ -1,10 +1,30 @@
 {
  "games": [
   {
+   "ag": 1,
    "away": "Örebro HK",
    "date": "2026-12-17",
+   "hg": 5,
    "home": "Färjestad BK",
-   "played": false,
+   "overtime": false,
+   "periods": [
+    [
+     3,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "played": true,
+   "reg_ag": 1,
+   "reg_hg": 5,
+   "shootout": false,
    "startUTC": "2026-12-17T18:00:00Z",
    "time": "19:00"
   },
@@ -65,10 +85,30 @@
    "time": "19:00"
   },
   {
+   "ag": 2,
    "away": "Frölunda HC",
    "date": "2026-12-17",
+   "hg": 3,
    "home": "Luleå HF",
-   "played": false,
+   "overtime": false,
+   "periods": [
+    [
+     0,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "played": true,
+   "reg_ag": 2,
+   "reg_hg": 3,
+   "shootout": false,
    "startUTC": "2026-12-17T18:00:00Z",
    "time": "19:00"
   },
@@ -129,16 +169,36 @@
    "time": "19:00"
   },
   {
+   "ag": 2,
    "away": "Rögle BK",
    "date": "2026-12-17",
+   "hg": 3,
    "home": "IF Björklöven",
-   "played": false,
+   "overtime": false,
+   "periods": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     0,
+     2
+    ]
+   ],
+   "played": true,
+   "reg_ag": 2,
+   "reg_hg": 3,
+   "shootout": false,
    "startUTC": "2026-12-17T18:00:00Z",
    "time": "19:00"
   }
  ],
  "meta": {
-  "fetchedAt": "2026-12-17T20:16:56Z",
+  "fetchedAt": "2026-12-17T20:39:24Z",
   "source": "https://stats.swehockey.se/ScheduleAndResults/Schedule/20961"
  }
 }
