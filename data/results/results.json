@@ -438,6 +438,23 @@
    "start": "2026-12-17T03:00:00Z"
   },
   {
+   "away": "Örebro HK",
+   "ended": "REG",
+   "home": "Färjestad BK",
+   "id": "2026-12-17-Färjestad BK-Örebro HK",
+   "league": "SHL",
+   "reg": [
+    5,
+    1
+   ],
+   "score": [
+    5,
+    1
+   ],
+   "sport": "shl",
+   "start": "2026-12-17T18:00:00Z"
+  },
+  {
    "away": "Brynäs IF",
    "ended": "REG",
    "home": "HV 71",
@@ -466,6 +483,23 @@
    ],
    "score": [
     1,
+    2
+   ],
+   "sport": "shl",
+   "start": "2026-12-17T18:00:00Z"
+  },
+  {
+   "away": "Frölunda HC",
+   "ended": "REG",
+   "home": "Luleå HF",
+   "id": "2026-12-17-Luleå HF-Frölunda HC",
+   "league": "SHL",
+   "reg": [
+    3,
+    2
+   ],
+   "score": [
+    3,
     2
    ],
    "sport": "shl",
@@ -504,11 +538,28 @@
    ],
    "sport": "shl",
    "start": "2026-12-17T18:00:00Z"
+  },
+  {
+   "away": "Rögle BK",
+   "ended": "REG",
+   "home": "IF Björklöven",
+   "id": "2026-12-17-IF Björklöven-Rögle BK",
+   "league": "SHL",
+   "reg": [
+    3,
+    2
+   ],
+   "score": [
+    3,
+    2
+   ],
+   "sport": "shl",
+   "start": "2026-12-17T18:00:00Z"
   }
  ],
  "meta": {
-  "fetchedAt": "2026-12-17T20:16:55Z",
-  "matches": 27,
+  "fetchedAt": "2026-12-17T21:17:55Z",
+  "matches": 30,
   "note": "settle bets with jarvis/settle.py; football cards = yellow + red as FotMob counts them; goals markets settle on the score after 90 minutes (ended AET/Pen -> needs a manual check)",
   "sources": {
    "fotmob": {
@@ -520,7 +571,7 @@
     "ok": true
    },
    "shl": {
-    "games": 4,
+    "games": 7,
     "ok": true
    }
   }
