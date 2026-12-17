@@ -1,10 +1,20 @@
 {
- "generatedAt": "2026-12-17T06:46:53Z",
+ "generatedAt": "2026-12-17T07:47:15Z",
  "ladder": {
   "books": [],
-  "fairOdds": 3.1,
+  "fairOdds": 3.09,
   "kind": "ladder",
   "legs": [
+   {
+    "book": null,
+    "event": "FC Twente – Kairat Almaty",
+    "league": "UEFA - Conference League",
+    "needsPrice": true,
+    "price": null,
+    "prob": 80.0,
+    "start": "2026-12-17T20:00:00Z",
+    "what": "FC Twente over 1.5 (Team goals)"
+   },
    {
     "book": null,
     "event": "Pafos – Hearts",
@@ -37,16 +47,6 @@
    },
    {
     "book": null,
-    "event": "Inter Club d'Escaldes – AGF",
-    "league": "UEFA - Conference League",
-    "needsPrice": true,
-    "price": null,
-    "prob": 79.7,
-    "start": "2026-12-17T20:00:00Z",
-    "what": "Inter Club d'Escaldes or AGF (Double chance)"
-   },
-   {
-    "book": null,
     "event": "Jablonec – Iberia 1999",
     "league": "UEFA - Conference League",
     "needsPrice": true,
@@ -56,11 +56,20 @@
     "what": "Jablonec or Iberia 1999 (Double chance)"
    }
   ],
-  "minOdds": 3.2,
+  "minOdds": 3.18,
   "needsPrice": true,
-  "prob": 32.3
+  "prob": 32.4
  },
  "others": [
+  {
+   "book": null,
+   "event": "FC Twente – Kairat Almaty",
+   "needsPrice": true,
+   "price": null,
+   "prob": 80.0,
+   "start": "2026-12-17T20:00:00Z",
+   "what": "FC Twente over 1.5 (Team goals)"
+  },
   {
    "book": null,
    "event": "Pafos – Hearts",
@@ -87,20 +96,11 @@
    "prob": 79.8,
    "start": "2026-12-17T20:00:00Z",
    "what": "Over 1.5 (Total goals)"
-  },
-  {
-   "book": null,
-   "event": "Inter Club d'Escaldes – AGF",
-   "needsPrice": true,
-   "price": null,
-   "prob": 79.7,
-   "start": "2026-12-17T20:00:00Z",
-   "what": "Inter Club d'Escaldes or AGF (Double chance)"
   }
  ],
  "pick": {
   "book": null,
-  "event": "FC Twente – Kairat Almaty",
+  "event": "Inter Club d'Escaldes – AGF",
   "fair": 1.25,
   "league": "UEFA - Conference League",
   "marginPct": null,
@@ -109,16 +109,16 @@
   "price": null,
   "prob": 80.0,
   "start": "2026-12-17T20:00:00Z",
-  "what": "FC Twente over 1.5 (Team goals)"
+  "what": "Inter Club d'Escaldes or AGF (Double chance)"
  },
  "stats": {
-  "away": "Kairat Almaty",
-  "drift": 1.7,
-  "home": "FC Twente",
-  "pAway": 6.1,
-  "pDraw": 11.3,
-  "pHome": 82.6,
-  "xgAway": 0.74,
-  "xgHome": 3.03
+  "away": "AGF",
+  "drift": null,
+  "home": "Inter Club d'Escaldes",
+  "pAway": 63.7,
+  "pDraw": 20.0,
+  "pHome": 16.3,
+  "xgAway": 2.15,
+  "xgHome": 0.99
  }
 }
