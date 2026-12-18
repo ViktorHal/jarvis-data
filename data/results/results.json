@@ -612,11 +612,30 @@
    ],
    "sport": "nhl",
    "start": "2026-12-18T00:30:00Z"
+  },
+  {
+   "away": "Stars",
+   "awayAbbrev": "DAL",
+   "ended": "REG",
+   "home": "Oilers",
+   "homeAbbrev": "EDM",
+   "id": "2026020557",
+   "league": "NHL",
+   "reg": [
+    5,
+    1
+   ],
+   "score": [
+    5,
+    1
+   ],
+   "sport": "nhl",
+   "start": "2026-12-18T01:00:00Z"
   }
  ],
  "meta": {
-  "fetchedAt": "2026-12-18T03:17:49Z",
-  "matches": 33,
+  "fetchedAt": "2026-12-18T04:18:13Z",
+  "matches": 34,
   "note": "settle bets with jarvis/settle.py; football cards = yellow + red as FotMob counts them; goals markets settle on the score after 90 minutes (ended AET/Pen -> needs a manual check)",
   "sources": {
    "fotmob": {
@@ -624,7 +643,7 @@
     "ok": false
    },
    "nhl": {
-    "new": 6,
+    "new": 1,
     "ok": true
    },
    "shl": {
