@@ -498,11 +498,125 @@
    ],
    "sport": "shl",
    "start": "2026-12-17T18:00:00Z"
+  },
+  {
+   "away": "Blues",
+   "awayAbbrev": "STL",
+   "ended": "REG",
+   "home": "Bruins",
+   "homeAbbrev": "BOS",
+   "id": "2026020551",
+   "league": "NHL",
+   "reg": [
+    3,
+    5
+   ],
+   "score": [
+    3,
+    5
+   ],
+   "sport": "nhl",
+   "start": "2026-12-18T00:00:00Z"
+  },
+  {
+   "away": "Flames",
+   "awayAbbrev": "CGY",
+   "ended": "OT",
+   "home": "Lightning",
+   "homeAbbrev": "TBL",
+   "id": "2026020552",
+   "league": "NHL",
+   "reg": [
+    3,
+    3
+   ],
+   "score": [
+    4,
+    3
+   ],
+   "sport": "nhl",
+   "start": "2026-12-18T00:00:00Z"
+  },
+  {
+   "away": "Kings",
+   "awayAbbrev": "LAK",
+   "ended": "OT",
+   "home": "Penguins",
+   "homeAbbrev": "PIT",
+   "id": "2026020554",
+   "league": "NHL",
+   "reg": [
+    2,
+    2
+   ],
+   "score": [
+    2,
+    3
+   ],
+   "sport": "nhl",
+   "start": "2026-12-18T00:00:00Z"
+  },
+  {
+   "away": "Red Wings",
+   "awayAbbrev": "DET",
+   "ended": "REG",
+   "home": "Capitals",
+   "homeAbbrev": "WSH",
+   "id": "2026020555",
+   "league": "NHL",
+   "reg": [
+    1,
+    4
+   ],
+   "score": [
+    1,
+    4
+   ],
+   "sport": "nhl",
+   "start": "2026-12-18T00:00:00Z"
+  },
+  {
+   "away": "Kraken",
+   "awayAbbrev": "SEA",
+   "ended": "OT",
+   "home": "Blue Jackets",
+   "homeAbbrev": "CBJ",
+   "id": "2026020556",
+   "league": "NHL",
+   "reg": [
+    3,
+    3
+   ],
+   "score": [
+    4,
+    3
+   ],
+   "sport": "nhl",
+   "start": "2026-12-18T00:00:00Z"
+  },
+  {
+   "away": "Maple Leafs",
+   "awayAbbrev": "TOR",
+   "ended": "REG",
+   "home": "Devils",
+   "homeAbbrev": "NJD",
+   "id": "2026020553",
+   "league": "NHL",
+   "reg": [
+    2,
+    1
+   ],
+   "score": [
+    2,
+    1
+   ],
+   "sport": "nhl",
+   "start": "2026-12-18T00:30:00Z"
   }
  ],
  "meta": {
-  "fetchedAt": "2026-12-18T02:18:00Z",
-  "matches": 27,
+  "fetchedAt": "2026-12-18T03:17:49Z",
+  "matches": 33,
   "note": "settle bets with jarvis/settle.py; football cards = yellow + red as FotMob counts them; goals markets settle on the score after 90 minutes (ended AET/Pen -> needs a manual check)",
   "sources": {
    "fotmob": {
@@ -510,7 +624,7 @@
     "ok": false
    },
    "nhl": {
-    "new": 0,
+    "new": 6,
     "ok": true
    },
    "shl": {
