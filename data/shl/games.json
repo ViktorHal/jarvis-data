@@ -4801,10 +4801,30 @@
    "time": "15:15"
   },
   {
+   "ag": 2,
    "away": "Växjö Lakers HC",
    "date": "2026-12-19",
+   "hg": 4,
    "home": "Luleå HF",
-   "played": false,
+   "overtime": false,
+   "periods": [
+    [
+     0,
+     1
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "played": true,
+   "reg_ag": 2,
+   "reg_hg": 4,
+   "shootout": false,
    "startUTC": "2026-12-19T14:15:00Z",
    "time": "15:15"
   },
@@ -6378,10 +6398,10 @@
   }
  ],
  "meta": {
-  "fetchedAt": "2026-12-19T16:18:04Z",
+  "fetchedAt": "2026-12-19T16:32:28Z",
   "games": 364,
   "note": "gf/ga exclude the shootout winner's extra goal; reg_* = regulation time (periods 1-3)",
-  "played": 164,
+  "played": 165,
   "season": "2026/27",
   "series": 20961,
   "source": "https://stats.swehockey.se/ScheduleAndResults/Schedule/20961"
