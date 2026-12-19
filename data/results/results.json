@@ -775,11 +775,81 @@
    ],
    "sport": "shl",
    "start": "2026-12-19T14:15:00Z"
+  },
+  {
+   "away": "Bruins",
+   "awayAbbrev": "BOS",
+   "ended": "REG",
+   "home": "Devils",
+   "homeAbbrev": "NJD",
+   "id": "2026020567",
+   "league": "NHL",
+   "reg": [
+    5,
+    2
+   ],
+   "score": [
+    5,
+    2
+   ],
+   "sport": "nhl",
+   "start": "2026-12-19T17:00:00Z"
+  },
+  {
+   "away": "Örebro HK",
+   "ended": "OT",
+   "home": "Linköping HC",
+   "id": "2026-12-19-Linköping HC-Örebro HK",
+   "league": "SHL",
+   "reg": [
+    3,
+    3
+   ],
+   "score": [
+    3,
+    4
+   ],
+   "sport": "shl",
+   "start": "2026-12-19T17:00:00Z"
+  },
+  {
+   "away": "Skellefteå AIK",
+   "ended": "REG",
+   "home": "IF Malmö Redhawks",
+   "id": "2026-12-19-IF Malmö Redhawks-Skellefteå AIK",
+   "league": "SHL",
+   "reg": [
+    0,
+    4
+   ],
+   "score": [
+    0,
+    4
+   ],
+   "sport": "shl",
+   "start": "2026-12-19T17:00:00Z"
+  },
+  {
+   "away": "IF Björklöven",
+   "ended": "REG",
+   "home": "Timrå IK",
+   "id": "2026-12-19-Timrå IK-IF Björklöven",
+   "league": "SHL",
+   "reg": [
+    3,
+    6
+   ],
+   "score": [
+    3,
+    6
+   ],
+   "sport": "shl",
+   "start": "2026-12-19T17:00:00Z"
   }
  ],
  "meta": {
-  "fetchedAt": "2026-12-19T19:17:20Z",
-  "matches": 42,
+  "fetchedAt": "2026-12-19T20:17:52Z",
+  "matches": 46,
   "note": "settle bets with jarvis/settle.py; football cards = yellow + red as FotMob counts them; goals markets settle on the score after 90 minutes (ended AET/Pen -> needs a manual check)",
   "sources": {
    "fotmob": {
@@ -787,11 +857,11 @@
     "ok": false
    },
    "nhl": {
-    "new": 0,
+    "new": 1,
     "ok": true
    },
    "shl": {
-    "games": 11,
+    "games": 14,
     "ok": true
    }
   }
