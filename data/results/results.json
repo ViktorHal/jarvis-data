@@ -1,25 +1,6 @@
 {
  "matches": [
   {
-   "away": "Capitals",
-   "awayAbbrev": "WSH",
-   "ended": "REG",
-   "home": "Stars",
-   "homeAbbrev": "DAL",
-   "id": "2026020546",
-   "league": "NHL",
-   "reg": [
-    1,
-    3
-   ],
-   "score": [
-    1,
-    3
-   ],
-   "sport": "nhl",
-   "start": "2026-12-16T02:30:00Z"
-  },
-  {
    "away": "Rangers",
    "awayAbbrev": "NYR",
    "ended": "REG",
@@ -693,11 +674,106 @@
    ],
    "sport": "nhl",
    "start": "2026-12-19T20:30:00Z"
+  },
+  {
+   "away": "Lightning",
+   "awayAbbrev": "TBL",
+   "ended": "REG",
+   "home": "Maple Leafs",
+   "homeAbbrev": "TOR",
+   "id": "2026020570",
+   "league": "NHL",
+   "reg": [
+    1,
+    5
+   ],
+   "score": [
+    1,
+    5
+   ],
+   "sport": "nhl",
+   "start": "2026-12-20T00:00:00Z"
+  },
+  {
+   "away": "Blues",
+   "awayAbbrev": "STL",
+   "ended": "REG",
+   "home": "Capitals",
+   "homeAbbrev": "WSH",
+   "id": "2026020571",
+   "league": "NHL",
+   "reg": [
+    2,
+    5
+   ],
+   "score": [
+    2,
+    5
+   ],
+   "sport": "nhl",
+   "start": "2026-12-20T00:00:00Z"
+  },
+  {
+   "away": "Kings",
+   "awayAbbrev": "LAK",
+   "ended": "SO",
+   "home": "Blue Jackets",
+   "homeAbbrev": "CBJ",
+   "id": "2026020572",
+   "league": "NHL",
+   "reg": [
+    5,
+    5
+   ],
+   "score": [
+    6,
+    5
+   ],
+   "sport": "nhl",
+   "start": "2026-12-20T00:00:00Z"
+  },
+  {
+   "away": "Canadiens",
+   "awayAbbrev": "MTL",
+   "ended": "OT",
+   "home": "Wild",
+   "homeAbbrev": "MIN",
+   "id": "2026020573",
+   "league": "NHL",
+   "reg": [
+    3,
+    3
+   ],
+   "score": [
+    3,
+    4
+   ],
+   "sport": "nhl",
+   "start": "2026-12-20T00:00:00Z"
+  },
+  {
+   "away": "Stars",
+   "awayAbbrev": "DAL",
+   "ended": "REG",
+   "home": "Jets",
+   "homeAbbrev": "WPG",
+   "id": "2026020574",
+   "league": "NHL",
+   "reg": [
+    4,
+    2
+   ],
+   "score": [
+    4,
+    2
+   ],
+   "sport": "nhl",
+   "start": "2026-12-20T00:00:00Z"
   }
  ],
  "meta": {
-  "fetchedAt": "2026-12-20T02:18:29Z",
-  "matches": 38,
+  "fetchedAt": "2026-12-20T03:16:22Z",
+  "matches": 42,
   "note": "settle bets with jarvis/settle.py; football cards = yellow + red as FotMob counts them; goals markets settle on the score after 90 minutes (ended AET/Pen -> needs a manual check)",
   "sources": {
    "fotmob": {
@@ -705,7 +781,7 @@
     "ok": false
    },
    "nhl": {
-    "new": 0,
+    "new": 5,
     "ok": true
    },
    "shl": {
