@@ -1,25 +1,6 @@
 {
  "matches": [
   {
-   "away": "Sharks",
-   "awayAbbrev": "SJS",
-   "ended": "SO",
-   "home": "Golden Knights",
-   "homeAbbrev": "VGK",
-   "id": "2026020550",
-   "league": "NHL",
-   "reg": [
-    3,
-    3
-   ],
-   "score": [
-    3,
-    4
-   ],
-   "sport": "nhl",
-   "start": "2026-12-17T03:00:00Z"
-  },
-  {
    "away": "Örebro HK",
    "ended": "REG",
    "home": "Färjestad BK",
@@ -826,11 +807,68 @@
    ],
    "sport": "nhl",
    "start": "2026-12-20T23:00:00Z"
+  },
+  {
+   "away": "Predators",
+   "awayAbbrev": "NSH",
+   "ended": "REG",
+   "home": "Devils",
+   "homeAbbrev": "NJD",
+   "id": "2026020581",
+   "league": "NHL",
+   "reg": [
+    2,
+    3
+   ],
+   "score": [
+    2,
+    3
+   ],
+   "sport": "nhl",
+   "start": "2026-12-21T00:00:00Z"
+  },
+  {
+   "away": "Rangers",
+   "awayAbbrev": "NYR",
+   "ended": "OT",
+   "home": "Islanders",
+   "homeAbbrev": "NYI",
+   "id": "2026020582",
+   "league": "NHL",
+   "reg": [
+    3,
+    3
+   ],
+   "score": [
+    4,
+    3
+   ],
+   "sport": "nhl",
+   "start": "2026-12-21T00:00:00Z"
+  },
+  {
+   "away": "Ducks",
+   "awayAbbrev": "ANA",
+   "ended": "REG",
+   "home": "Oilers",
+   "homeAbbrev": "EDM",
+   "id": "2026020583",
+   "league": "NHL",
+   "reg": [
+    3,
+    2
+   ],
+   "score": [
+    3,
+    2
+   ],
+   "sport": "nhl",
+   "start": "2026-12-21T00:00:00Z"
   }
  ],
  "meta": {
-  "fetchedAt": "2026-12-21T02:17:56Z",
-  "matches": 45,
+  "fetchedAt": "2026-12-21T03:18:08Z",
+  "matches": 47,
   "note": "settle bets with jarvis/settle.py; football cards = yellow + red as FotMob counts them; goals markets settle on the score after 90 minutes (ended AET/Pen -> needs a manual check)",
   "sources": {
    "fotmob": {
@@ -838,7 +876,7 @@
     "ok": false
    },
    "nhl": {
-    "new": 0,
+    "new": 3,
     "ok": true
    },
    "shl": {
