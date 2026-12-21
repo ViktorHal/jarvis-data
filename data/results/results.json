@@ -1,125 +1,6 @@
 {
  "matches": [
   {
-   "away": "Örebro HK",
-   "ended": "REG",
-   "home": "Färjestad BK",
-   "id": "2026-12-17-Färjestad BK-Örebro HK",
-   "league": "SHL",
-   "reg": [
-    5,
-    1
-   ],
-   "score": [
-    5,
-    1
-   ],
-   "sport": "shl",
-   "start": "2026-12-17T18:00:00Z"
-  },
-  {
-   "away": "Brynäs IF",
-   "ended": "REG",
-   "home": "HV 71",
-   "id": "2026-12-17-HV 71-Brynäs IF",
-   "league": "SHL",
-   "reg": [
-    1,
-    4
-   ],
-   "score": [
-    1,
-    4
-   ],
-   "sport": "shl",
-   "start": "2026-12-17T18:00:00Z"
-  },
-  {
-   "away": "Djurgårdens IF",
-   "ended": "REG",
-   "home": "Linköping HC",
-   "id": "2026-12-17-Linköping HC-Djurgårdens IF",
-   "league": "SHL",
-   "reg": [
-    1,
-    2
-   ],
-   "score": [
-    1,
-    2
-   ],
-   "sport": "shl",
-   "start": "2026-12-17T18:00:00Z"
-  },
-  {
-   "away": "Frölunda HC",
-   "ended": "REG",
-   "home": "Luleå HF",
-   "id": "2026-12-17-Luleå HF-Frölunda HC",
-   "league": "SHL",
-   "reg": [
-    3,
-    2
-   ],
-   "score": [
-    3,
-    2
-   ],
-   "sport": "shl",
-   "start": "2026-12-17T18:00:00Z"
-  },
-  {
-   "away": "Växjö Lakers HC",
-   "ended": "REG",
-   "home": "Skellefteå AIK",
-   "id": "2026-12-17-Skellefteå AIK-Växjö Lakers HC",
-   "league": "SHL",
-   "reg": [
-    4,
-    2
-   ],
-   "score": [
-    4,
-    2
-   ],
-   "sport": "shl",
-   "start": "2026-12-17T18:00:00Z"
-  },
-  {
-   "away": "IF Malmö Redhawks",
-   "ended": "REG",
-   "home": "Timrå IK",
-   "id": "2026-12-17-Timrå IK-IF Malmö Redhawks",
-   "league": "SHL",
-   "reg": [
-    3,
-    2
-   ],
-   "score": [
-    3,
-    2
-   ],
-   "sport": "shl",
-   "start": "2026-12-17T18:00:00Z"
-  },
-  {
-   "away": "Rögle BK",
-   "ended": "REG",
-   "home": "IF Björklöven",
-   "id": "2026-12-17-IF Björklöven-Rögle BK",
-   "league": "SHL",
-   "reg": [
-    3,
-    2
-   ],
-   "score": [
-    3,
-    2
-   ],
-   "sport": "shl",
-   "start": "2026-12-17T18:00:00Z"
-  },
-  {
    "away": "Blues",
    "awayAbbrev": "STL",
    "ended": "REG",
@@ -886,8 +767,8 @@
   }
  ],
  "meta": {
-  "fetchedAt": "2026-12-21T17:18:12Z",
-  "matches": 48,
+  "fetchedAt": "2026-12-21T18:16:57Z",
+  "matches": 41,
   "note": "settle bets with jarvis/settle.py; football cards = yellow + red as FotMob counts them; goals markets settle on the score after 90 minutes (ended AET/Pen -> needs a manual check)",
   "sources": {
    "fotmob": {
@@ -899,7 +780,7 @@
     "ok": true
    },
    "shl": {
-    "games": 14,
+    "games": 7,
     "ok": true
    }
   }
