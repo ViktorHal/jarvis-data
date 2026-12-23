@@ -1,74 +1,6 @@
 {
  "matches": [
   {
-   "away": "Färjestad BK",
-   "ended": "REG",
-   "home": "Brynäs IF",
-   "id": "2026-12-19-Brynäs IF-Färjestad BK",
-   "league": "SHL",
-   "reg": [
-    4,
-    2
-   ],
-   "score": [
-    4,
-    2
-   ],
-   "sport": "shl",
-   "start": "2026-12-19T14:15:00Z"
-  },
-  {
-   "away": "Rögle BK",
-   "ended": "REG",
-   "home": "Djurgårdens IF",
-   "id": "2026-12-19-Djurgårdens IF-Rögle BK",
-   "league": "SHL",
-   "reg": [
-    4,
-    2
-   ],
-   "score": [
-    4,
-    2
-   ],
-   "sport": "shl",
-   "start": "2026-12-19T14:15:00Z"
-  },
-  {
-   "away": "Frölunda HC",
-   "ended": "OT",
-   "home": "HV 71",
-   "id": "2026-12-19-HV 71-Frölunda HC",
-   "league": "SHL",
-   "reg": [
-    0,
-    0
-   ],
-   "score": [
-    1,
-    0
-   ],
-   "sport": "shl",
-   "start": "2026-12-19T14:15:00Z"
-  },
-  {
-   "away": "Växjö Lakers HC",
-   "ended": "REG",
-   "home": "Luleå HF",
-   "id": "2026-12-19-Luleå HF-Växjö Lakers HC",
-   "league": "SHL",
-   "reg": [
-    4,
-    2
-   ],
-   "score": [
-    4,
-    2
-   ],
-   "sport": "shl",
-   "start": "2026-12-19T14:15:00Z"
-  },
-  {
    "away": "Bruins",
    "awayAbbrev": "BOS",
    "ended": "REG",
@@ -767,8 +699,8 @@
   }
  ],
  "meta": {
-  "fetchedAt": "2026-12-23T13:17:37Z",
-  "matches": 41,
+  "fetchedAt": "2026-12-23T14:18:07Z",
+  "matches": 37,
   "note": "settle bets with jarvis/settle.py; football cards = yellow + red as FotMob counts them; goals markets settle on the score after 90 minutes (ended AET/Pen -> needs a manual check)",
   "sources": {
    "fotmob": {
@@ -780,7 +712,7 @@
     "ok": true
    },
    "shl": {
-    "games": 7,
+    "games": 3,
     "ok": true
    }
   }
