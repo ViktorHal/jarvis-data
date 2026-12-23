@@ -82,6 +82,27 @@
     },
     "xgStale": []
    },
+   "bookOdds": {
+    "Match_result_AEK_Athens": {
+     "betmgm_se": 4.3,
+     "svenskaspel_se": 4.3
+    },
+    "Match_result_Draw": {
+     "betmgm_se": 3.55,
+     "svenskaspel_se": 3.55
+    },
+    "Match_result_Olympiakos": {
+     "betmgm_se": 1.8,
+     "svenskaspel_se": 1.8
+    },
+    "Total_goals_Over_2_5": {
+     "svenskaspel_se": 1.88
+    },
+    "Total_goals_Under_2_5": {
+     "svenskaspel_se": 1.79
+    }
+   },
+   "bookOddsAt": "2026-12-23T07:47:15Z",
    "drift": {
     "Corners_Over_8_5": {
      "first": 0.5513,
@@ -105,57 +126,57 @@
     },
     "Match_result_AEK_Athens": {
      "first": 0.22709,
-     "move": 0.0048,
+     "move": 0.00084,
      "since": "2026-12-21T18:46:45Z"
     },
     "Match_result_Draw": {
      "first": 0.25252,
-     "move": 0.0147,
+     "move": 0.01235,
      "since": "2026-12-21T18:46:45Z"
     },
     "Match_result_Olympiakos": {
      "first": 0.52039,
-     "move": -0.0195,
+     "move": -0.01319,
      "since": "2026-12-21T18:46:45Z"
     },
     "Total_goals_Over_1_5": {
      "first": 0.74011,
-     "move": -0.00806,
+     "move": -0.00656,
      "since": "2026-12-21T18:46:45Z"
     },
     "Total_goals_Over_2_5": {
      "first": 0.50649,
-     "move": -0.02233,
+     "move": -0.01883,
      "since": "2026-12-21T18:46:45Z"
     },
     "Total_goals_Over_3_5": {
      "first": 0.29685,
-     "move": -0.01973,
+     "move": -0.01809,
      "since": "2026-12-21T18:46:45Z"
     },
     "Total_goals_Over_4_5": {
      "first": 0.15716,
-     "move": -0.01758,
+     "move": -0.01629,
      "since": "2026-12-21T18:46:45Z"
     },
     "Total_goals_Under_1_5": {
      "first": 0.25989,
-     "move": 0.00806,
+     "move": 0.00656,
      "since": "2026-12-21T18:46:45Z"
     },
     "Total_goals_Under_2_5": {
      "first": 0.49351,
-     "move": 0.02233,
+     "move": 0.01883,
      "since": "2026-12-21T18:46:45Z"
     },
     "Total_goals_Under_3_5": {
      "first": 0.70315,
-     "move": 0.01973,
+     "move": 0.01809,
      "since": "2026-12-21T18:46:45Z"
     },
     "Total_goals_Under_4_5": {
      "first": 0.84284,
-     "move": 0.01758,
+     "move": 0.01629,
      "since": "2026-12-21T18:46:45Z"
     }
    },
@@ -172,13 +193,13 @@
    "inputs": {
     "away": {
      "name": "AEK Athens",
-     "xga": 1.5179,
-     "xgf": 1.0664
+     "xga": 1.5402,
+     "xgf": 1.0582
     },
     "home": {
      "name": "Olympiakos",
-     "xga": 1.0664,
-     "xgf": 1.5179
+     "xga": 1.0582,
+     "xgf": 1.5402
     }
    },
    "league": "Greece - Super League",
@@ -187,20 +208,20 @@
     "Corners_Over_9_5": 2.15,
     "Corners_Under_8_5": 2.1,
     "Corners_Under_9_5": 1.6757,
-    "Match_result_AEK_Athens": 4.16,
-    "Match_result_Draw": 3.61,
-    "Match_result_Olympiakos": 1.9259,
-    "Team_goals_AEK_Athens_over_0_5": 1.495,
-    "Team_goals_AEK_Athens_over_1_5": 3.5,
-    "Team_goals_Olympiakos_over_1_5": 2.02,
-    "Total_goals_Over_1_5": 1.3067,
-    "Total_goals_Over_2_5": 2,
-    "Total_goals_Over_3_5": 3.45,
-    "Total_goals_Over_4_5": 6.87,
-    "Total_goals_Under_1_5": 3.57,
-    "Total_goals_Under_2_5": 1.8772,
-    "Total_goals_Under_3_5": 1.3226,
-    "Total_goals_Under_4_5": 1.1145
+    "Match_result_AEK_Athens": 4.23,
+    "Match_result_Draw": 3.64,
+    "Match_result_Olympiakos": 1.9009,
+    "Team_goals_AEK_Athens_over_0_5": 1.5,
+    "Team_goals_AEK_Athens_over_1_5": 3.53,
+    "Team_goals_Olympiakos_over_1_5": 1.9901,
+    "Total_goals_Over_1_5": 1.304,
+    "Total_goals_Over_2_5": 1.9804,
+    "Total_goals_Over_3_5": 3.43,
+    "Total_goals_Over_4_5": 6.81,
+    "Total_goals_Under_1_5": 3.59,
+    "Total_goals_Under_2_5": 1.885,
+    "Total_goals_Under_3_5": 1.3257,
+    "Total_goals_Under_4_5": 1.1166
    },
    "marketSources": {
     "Corners_Over_8_5": "Pinnacle via pinnapi (jarvis-data)",
@@ -223,24 +244,46 @@
     "Total_goals_Under_4_5": "Pinnacle via pinnapi (jarvis-data)"
    },
    "oddsAt": {
-    "Corners_Over_8_5": "2026-12-23T06:46:45Z",
-    "Corners_Over_9_5": "2026-12-23T06:46:45Z",
-    "Corners_Under_8_5": "2026-12-23T06:46:45Z",
-    "Corners_Under_9_5": "2026-12-23T06:46:45Z",
-    "Match_result_AEK_Athens": "2026-12-23T06:46:45Z",
-    "Match_result_Draw": "2026-12-23T06:46:45Z",
-    "Match_result_Olympiakos": "2026-12-23T06:46:45Z",
-    "Team_goals_AEK_Athens_over_0_5": "2026-12-23T06:46:45Z",
-    "Team_goals_AEK_Athens_over_1_5": "2026-12-23T06:46:45Z",
-    "Team_goals_Olympiakos_over_1_5": "2026-12-23T06:46:45Z",
-    "Total_goals_Over_1_5": "2026-12-23T06:46:45Z",
-    "Total_goals_Over_2_5": "2026-12-23T06:46:45Z",
-    "Total_goals_Over_3_5": "2026-12-23T06:46:45Z",
-    "Total_goals_Over_4_5": "2026-12-23T06:46:45Z",
-    "Total_goals_Under_1_5": "2026-12-23T06:46:45Z",
-    "Total_goals_Under_2_5": "2026-12-23T06:46:45Z",
-    "Total_goals_Under_3_5": "2026-12-23T06:46:45Z",
-    "Total_goals_Under_4_5": "2026-12-23T06:46:45Z"
+    "Corners_Over_8_5": "2026-12-23T07:47:14Z",
+    "Corners_Over_9_5": "2026-12-23T07:47:14Z",
+    "Corners_Under_8_5": "2026-12-23T07:47:14Z",
+    "Corners_Under_9_5": "2026-12-23T07:47:14Z",
+    "Match_result_AEK_Athens": "2026-12-23T07:47:14Z",
+    "Match_result_Draw": "2026-12-23T07:47:14Z",
+    "Match_result_Olympiakos": "2026-12-23T07:47:14Z",
+    "Team_goals_AEK_Athens_over_0_5": "2026-12-23T07:47:14Z",
+    "Team_goals_AEK_Athens_over_1_5": "2026-12-23T07:47:14Z",
+    "Team_goals_Olympiakos_over_1_5": "2026-12-23T07:47:14Z",
+    "Total_goals_Over_1_5": "2026-12-23T07:47:14Z",
+    "Total_goals_Over_2_5": "2026-12-23T07:47:14Z",
+    "Total_goals_Over_3_5": "2026-12-23T07:47:14Z",
+    "Total_goals_Over_4_5": "2026-12-23T07:47:14Z",
+    "Total_goals_Under_1_5": "2026-12-23T07:47:14Z",
+    "Total_goals_Under_2_5": "2026-12-23T07:47:14Z",
+    "Total_goals_Under_3_5": "2026-12-23T07:47:14Z",
+    "Total_goals_Under_4_5": "2026-12-23T07:47:14Z"
+   },
+   "otherBooks": {
+    "Match_result_AEK_Athens": [
+     "atg_se",
+     4.3
+    ],
+    "Match_result_Draw": [
+     "atg_se",
+     3.55
+    ],
+    "Match_result_Olympiakos": [
+     "betsson",
+     1.95
+    ],
+    "Total_goals_Over_2_5": [
+     "betsson",
+     1.95
+    ],
+    "Total_goals_Under_2_5": [
+     "betsson",
+     1.88
+    ]
    },
    "pinnacleEventId": 1641837534,
    "priceSets": [
@@ -276,15 +319,15 @@
    ],
    "provenance": {
     "F1": {
-     "at": "2026-12-23T06:46:45Z",
+     "at": "2026-12-23T07:47:14Z",
      "note": "market-implied goal rates (Pinnacle 1X2 + 2.5): no team statistics for AEK Athens",
-     "repoCommit": "eda95614c872c777fd2a783bbc28ffa754b9b311",
-     "repoFetchedAt": "2026-12-23T06:46:45Z",
+     "repoCommit": "c5a04bd5b43192b0cc15581458d93174e0512641",
+     "repoFetchedAt": "2026-12-23T07:47:14Z",
      "source": "jarvis-data/data/pinnacle/odds.json",
      "status": "verified",
      "values": {
-      "lam_away": 1.016,
-      "lam_home": 1.594
+      "lam_away": 1.008,
+      "lam_home": 1.617
      }
     },
     "F1b": {
@@ -312,7 +355,7 @@
      "status": "not_available"
     },
     "F6": {
-     "at": "2026-12-23T06:46:45Z",
+     "at": "2026-12-23T07:47:14Z",
      "source": "Pinnacle via pinnapi (jarvis-data)",
      "status": "verified"
     }
@@ -322,18 +365,18 @@
   }
  ],
  "meta": {
-  "bookPriced": 0,
+  "bookPriced": 1,
   "decisionVersion": "3.18",
-  "fetchedAt": "2026-12-23T06:46:45Z",
+  "fetchedAt": "2026-12-23T07:47:15Z",
   "matches": 1,
   "note": "priced by code from repo data and Pinnacle; line-ups, injuries and referees are NOT known to the robot",
-  "oddsFetchedAt": "2026-12-23T06:46:45Z",
+  "oddsFetchedAt": "2026-12-23T07:47:14Z",
   "products": 1,
   "profile": "tonight",
-  "repoCommit": "eda95614c872c777fd2a783bbc28ffa754b9b311",
+  "repoCommit": "c5a04bd5b43192b0cc15581458d93174e0512641",
   "rules": "v1",
   "skipped": 0
  },
- "now": "2026-12-23T06:46:45Z",
+ "now": "2026-12-23T07:47:15Z",
  "openBets": []
 }
