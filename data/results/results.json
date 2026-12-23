@@ -726,11 +726,30 @@
    ],
    "sport": "nhl",
    "start": "2026-12-23T01:00:00Z"
+  },
+  {
+   "away": "Golden Knights",
+   "awayAbbrev": "VGK",
+   "ended": "REG",
+   "home": "Ducks",
+   "homeAbbrev": "ANA",
+   "id": "2026020600",
+   "league": "NHL",
+   "reg": [
+    3,
+    1
+   ],
+   "score": [
+    3,
+    1
+   ],
+   "sport": "nhl",
+   "start": "2026-12-23T02:30:00Z"
   }
  ],
  "meta": {
-  "fetchedAt": "2026-12-23T04:17:46Z",
-  "matches": 39,
+  "fetchedAt": "2026-12-23T05:18:15Z",
+  "matches": 40,
   "note": "settle bets with jarvis/settle.py; football cards = yellow + red as FotMob counts them; goals markets settle on the score after 90 minutes (ended AET/Pen -> needs a manual check)",
   "sources": {
    "fotmob": {
@@ -738,7 +757,7 @@
     "ok": false
    },
    "nhl": {
-    "new": 3,
+    "new": 1,
     "ok": true
    },
    "shl": {
