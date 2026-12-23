@@ -1,25 +1,6 @@
 {
  "matches": [
   {
-   "away": "Islanders",
-   "awayAbbrev": "NYI",
-   "ended": "OT",
-   "home": "Golden Knights",
-   "homeAbbrev": "VGK",
-   "id": "2026020566",
-   "league": "NHL",
-   "reg": [
-    2,
-    2
-   ],
-   "score": [
-    2,
-    3
-   ],
-   "sport": "nhl",
-   "start": "2026-12-19T03:00:00Z"
-  },
-  {
    "away": "Färjestad BK",
    "ended": "REG",
    "home": "Brynäs IF",
@@ -574,11 +555,125 @@
    ],
    "sport": "nhl",
    "start": "2026-12-22T03:00:00Z"
+  },
+  {
+   "away": "Blues",
+   "awayAbbrev": "STL",
+   "ended": "SO",
+   "home": "Lightning",
+   "homeAbbrev": "TBL",
+   "id": "2026020590",
+   "league": "NHL",
+   "reg": [
+    1,
+    1
+   ],
+   "score": [
+    1,
+    2
+   ],
+   "sport": "nhl",
+   "start": "2026-12-23T00:00:00Z"
+  },
+  {
+   "away": "Bruins",
+   "awayAbbrev": "BOS",
+   "ended": "REG",
+   "home": "Islanders",
+   "homeAbbrev": "NYI",
+   "id": "2026020591",
+   "league": "NHL",
+   "reg": [
+    5,
+    2
+   ],
+   "score": [
+    5,
+    2
+   ],
+   "sport": "nhl",
+   "start": "2026-12-23T00:00:00Z"
+  },
+  {
+   "away": "Devils",
+   "awayAbbrev": "NJD",
+   "ended": "REG",
+   "home": "Rangers",
+   "homeAbbrev": "NYR",
+   "id": "2026020592",
+   "league": "NHL",
+   "reg": [
+    3,
+    2
+   ],
+   "score": [
+    3,
+    2
+   ],
+   "sport": "nhl",
+   "start": "2026-12-23T00:00:00Z"
+  },
+  {
+   "away": "Sabres",
+   "awayAbbrev": "BUF",
+   "ended": "REG",
+   "home": "Penguins",
+   "homeAbbrev": "PIT",
+   "id": "2026020593",
+   "league": "NHL",
+   "reg": [
+    3,
+    4
+   ],
+   "score": [
+    3,
+    4
+   ],
+   "sport": "nhl",
+   "start": "2026-12-23T00:00:00Z"
+  },
+  {
+   "away": "Canadiens",
+   "awayAbbrev": "MTL",
+   "ended": "OT",
+   "home": "Blue Jackets",
+   "homeAbbrev": "CBJ",
+   "id": "2026020594",
+   "league": "NHL",
+   "reg": [
+    3,
+    3
+   ],
+   "score": [
+    4,
+    3
+   ],
+   "sport": "nhl",
+   "start": "2026-12-23T00:00:00Z"
+  },
+  {
+   "away": "Maple Leafs",
+   "awayAbbrev": "TOR",
+   "ended": "REG",
+   "home": "Red Wings",
+   "homeAbbrev": "DET",
+   "id": "2026020595",
+   "league": "NHL",
+   "reg": [
+    6,
+    3
+   ],
+   "score": [
+    6,
+    3
+   ],
+   "sport": "nhl",
+   "start": "2026-12-23T00:00:00Z"
   }
  ],
  "meta": {
-  "fetchedAt": "2026-12-23T02:10:09Z",
-  "matches": 31,
+  "fetchedAt": "2026-12-23T03:17:22Z",
+  "matches": 36,
   "note": "settle bets with jarvis/settle.py; football cards = yellow + red as FotMob counts them; goals markets settle on the score after 90 minutes (ended AET/Pen -> needs a manual check)",
   "sources": {
    "fotmob": {
@@ -586,7 +681,7 @@
     "ok": false
    },
    "nhl": {
-    "new": 0,
+    "new": 6,
     "ok": true
    },
    "shl": {
