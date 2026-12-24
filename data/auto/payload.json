@@ -70,20 +70,1651 @@
    "status": "active"
   }
  },
- "matches": [],
+ "matches": [
+  {
+   "auto": {
+    "goalModel": "stats",
+    "names": {
+     "away": {
+      "fd": "Leeds",
+      "fm": "Leeds United",
+      "xg": "Leeds United"
+     },
+     "home": {
+      "fd": "Aston Villa",
+      "fm": "Aston Villa",
+      "xg": "Aston Villa"
+     }
+    },
+    "xgStale": [
+     "Aston Villa",
+     "Leeds United"
+    ]
+   },
+   "event": "Aston Villa – Leeds United",
+   "flags": {
+    "defaulted": 0,
+    "lineup": "unknown",
+    "priceSources": 1,
+    "primarySource": true,
+    "refereeKnown": false,
+    "stale": 0
+   },
+   "id": "2026-12-26-aston-villa-leeds-united",
+   "inputs": {
+    "away": {
+     "cards": 1.75,
+     "cards_n": 16,
+     "corners_against": 4.625,
+     "corners_for": 3.875,
+     "corners_n": 8,
+     "name": "Leeds United",
+     "xga": 0.867,
+     "xgf": 1.325
+    },
+    "home": {
+     "cards": 2.375,
+     "cards_n": 16,
+     "corners_against": 3.625,
+     "corners_for": 6.125,
+     "corners_n": 8,
+     "name": "Aston Villa",
+     "xga": 1.225,
+     "xgf": 1.825
+    },
+    "league": {
+     "corners_away_pg": 4.319,
+     "corners_home_pg": 5.438,
+     "matches": 160,
+     "yellow_matches": 160,
+     "yellow_pg": 4.2
+    },
+    "players": [
+     {
+      "exp_minutes": 73.8,
+      "minutes": 617,
+      "name": "Johan Manzambi",
+      "opp_factor": 0.871,
+      "shots_p90": 3.647,
+      "sot_p90": 1.021,
+      "status": "probable",
+      "team": "home"
+     },
+     {
+      "exp_minutes": 80.3,
+      "minutes": 883,
+      "name": "Nicolas Jackson",
+      "opp_factor": 0.871,
+      "shots_p90": 2.752,
+      "sot_p90": 1.223,
+      "status": "probable",
+      "team": "home"
+     },
+     {
+      "exp_minutes": 75.0,
+      "minutes": 648,
+      "name": "Emiliano Buendía",
+      "opp_factor": 0.871,
+      "shots_p90": 2.639,
+      "sot_p90": 0.556,
+      "status": "probable",
+      "team": "home"
+     },
+     {
+      "exp_minutes": 70.9,
+      "minutes": 629,
+      "name": "Noah Okafor",
+      "opp_factor": 0.984,
+      "shots_p90": 2.432,
+      "sot_p90": 0.715,
+      "status": "probable",
+      "team": "away"
+     },
+     {
+      "exp_minutes": 86.1,
+      "minutes": 1033,
+      "name": "Dominic Calvert-Lewin",
+      "opp_factor": 0.984,
+      "shots_p90": 2.352,
+      "sot_p90": 1.307,
+      "status": "probable",
+      "team": "away"
+     },
+     {
+      "exp_minutes": 75.2,
+      "minutes": 797,
+      "name": "Ao Tanaka",
+      "opp_factor": 0.984,
+      "shots_p90": 1.694,
+      "sot_p90": 0.452,
+      "status": "probable",
+      "team": "away"
+     }
+    ]
+   },
+   "league": "England - Premier League",
+   "marketOdds": {
+    "Corners_Over_10_5": 2.26,
+    "Corners_Over_8_5": 1.4739,
+    "Corners_Over_9_5": 1.8197,
+    "Corners_Under_10_5": 1.6173,
+    "Corners_Under_8_5": 2.59,
+    "Corners_Under_9_5": 2.01,
+    "Match_result_Aston_Villa": 2.24,
+    "Match_result_Draw": 3.53,
+    "Match_result_Leeds_United": 3.32,
+    "Team_goals_Aston_Villa_over_0_5": 1.2123,
+    "Team_goals_Aston_Villa_over_1_5": 2.11,
+    "Team_goals_Leeds_United_over_0_5": 1.3571,
+    "Team_goals_Leeds_United_over_1_5": 2.83,
+    "Total_goals_Over_1_5": 1.2825,
+    "Total_goals_Over_2_5": 1.9174,
+    "Total_goals_Over_3_5": 3.21,
+    "Total_goals_Under_1_5": 3.83,
+    "Total_goals_Under_2_5": 1.9709,
+    "Total_goals_Under_3_5": 1.3704
+   },
+   "marketSources": {
+    "Corners_Over_10_5": "Pinnacle via pinnapi (jarvis-data)",
+    "Corners_Over_8_5": "Pinnacle via pinnapi (jarvis-data)",
+    "Corners_Over_9_5": "Pinnacle via pinnapi (jarvis-data)",
+    "Corners_Under_10_5": "Pinnacle via pinnapi (jarvis-data)",
+    "Corners_Under_8_5": "Pinnacle via pinnapi (jarvis-data)",
+    "Corners_Under_9_5": "Pinnacle via pinnapi (jarvis-data)",
+    "Match_result_Aston_Villa": "Pinnacle via pinnapi (jarvis-data)",
+    "Match_result_Draw": "Pinnacle via pinnapi (jarvis-data)",
+    "Match_result_Leeds_United": "Pinnacle via pinnapi (jarvis-data)",
+    "Team_goals_Aston_Villa_over_0_5": "Pinnacle via pinnapi (jarvis-data)",
+    "Team_goals_Aston_Villa_over_1_5": "Pinnacle via pinnapi (jarvis-data)",
+    "Team_goals_Leeds_United_over_0_5": "Pinnacle via pinnapi (jarvis-data)",
+    "Team_goals_Leeds_United_over_1_5": "Pinnacle via pinnapi (jarvis-data)",
+    "Total_goals_Over_1_5": "Pinnacle via pinnapi (jarvis-data)",
+    "Total_goals_Over_2_5": "Pinnacle via pinnapi (jarvis-data)",
+    "Total_goals_Over_3_5": "Pinnacle via pinnapi (jarvis-data)",
+    "Total_goals_Under_1_5": "Pinnacle via pinnapi (jarvis-data)",
+    "Total_goals_Under_2_5": "Pinnacle via pinnapi (jarvis-data)",
+    "Total_goals_Under_3_5": "Pinnacle via pinnapi (jarvis-data)"
+   },
+   "oddsAt": {
+    "Corners_Over_10_5": "2026-12-24T12:47:37Z",
+    "Corners_Over_8_5": "2026-12-24T12:47:37Z",
+    "Corners_Over_9_5": "2026-12-24T12:47:37Z",
+    "Corners_Under_10_5": "2026-12-24T12:47:37Z",
+    "Corners_Under_8_5": "2026-12-24T12:47:37Z",
+    "Corners_Under_9_5": "2026-12-24T12:47:37Z",
+    "Match_result_Aston_Villa": "2026-12-24T12:47:37Z",
+    "Match_result_Draw": "2026-12-24T12:47:37Z",
+    "Match_result_Leeds_United": "2026-12-24T12:47:37Z",
+    "Team_goals_Aston_Villa_over_0_5": "2026-12-24T12:47:37Z",
+    "Team_goals_Aston_Villa_over_1_5": "2026-12-24T12:47:37Z",
+    "Team_goals_Leeds_United_over_0_5": "2026-12-24T12:47:37Z",
+    "Team_goals_Leeds_United_over_1_5": "2026-12-24T12:47:37Z",
+    "Total_goals_Over_1_5": "2026-12-24T12:47:37Z",
+    "Total_goals_Over_2_5": "2026-12-24T12:47:37Z",
+    "Total_goals_Over_3_5": "2026-12-24T12:47:37Z",
+    "Total_goals_Under_1_5": "2026-12-24T12:47:37Z",
+    "Total_goals_Under_2_5": "2026-12-24T12:47:37Z",
+    "Total_goals_Under_3_5": "2026-12-24T12:47:37Z"
+   },
+   "pinnacleEventId": 1642161569,
+   "priceSets": [
+    [
+     "Match_result_Aston_Villa",
+     "Match_result_Draw",
+     "Match_result_Leeds_United"
+    ],
+    [
+     "Total_goals_Over_1_5",
+     "Total_goals_Under_1_5"
+    ],
+    [
+     "Total_goals_Over_2_5",
+     "Total_goals_Under_2_5"
+    ],
+    [
+     "Total_goals_Over_3_5",
+     "Total_goals_Under_3_5"
+    ],
+    [
+     "Corners_Over_10_5",
+     "Corners_Under_10_5"
+    ],
+    [
+     "Corners_Over_8_5",
+     "Corners_Under_8_5"
+    ],
+    [
+     "Corners_Over_9_5",
+     "Corners_Under_9_5"
+    ]
+   ],
+   "provenance": {
+    "F1": {
+     "at": "2026-12-24T11:44:16Z",
+     "note": "goals per game (football-data), no current xG for this team; goals per game (football-data), no current xG for this team",
+     "repoCommit": "544f8d76b1263067e8a8fcc72937ca19069b4a15",
+     "repoFetchedAt": "2026-12-24T11:44:16Z",
+     "source": "jarvis-data/data/football/teams_E0.json",
+     "status": "verified",
+     "values": {
+      "away": {
+       "goals_against_pg": 1.0,
+       "goals_for_pg": 0.875,
+       "last6_goals_for_pg": 2.0,
+       "source": "jarvis-data/data/football/teams_E0.json",
+       "split": "away",
+       "team": "Leeds"
+      },
+      "home": {
+       "goals_against_pg": 1.375,
+       "goals_for_pg": 1.375,
+       "last6_goals_for_pg": 2.5,
+       "source": "jarvis-data/data/football/teams_E0.json",
+       "split": "home",
+       "team": "Aston Villa"
+      }
+     }
+    },
+    "F1b": {
+     "at": "2026-12-24T11:44:16Z",
+     "note": "venue split in F1 values",
+     "repoCommit": "544f8d76b1263067e8a8fcc72937ca19069b4a15",
+     "repoFetchedAt": "2026-12-24T11:44:16Z",
+     "source": "jarvis-data/data/football/teams_E0.json",
+     "status": "verified",
+     "values": {
+      "away": {
+       "goals_against_pg": 1.0,
+       "goals_for_pg": 0.875,
+       "last6_goals_for_pg": 2.0,
+       "source": "jarvis-data/data/football/teams_E0.json",
+       "split": "away",
+       "team": "Leeds"
+      },
+      "home": {
+       "goals_against_pg": 1.375,
+       "goals_for_pg": 1.375,
+       "last6_goals_for_pg": 2.5,
+       "source": "jarvis-data/data/football/teams_E0.json",
+       "split": "home",
+       "team": "Aston Villa"
+      }
+     }
+    },
+    "F1c": {
+     "at": "2026-12-24T11:44:16Z",
+     "note": "last five (xG) / last six (goals) in F1 values",
+     "repoCommit": "544f8d76b1263067e8a8fcc72937ca19069b4a15",
+     "repoFetchedAt": "2026-12-24T11:44:16Z",
+     "source": "jarvis-data/data/football/teams_E0.json",
+     "status": "verified",
+     "values": {
+      "away": {
+       "goals_against_pg": 1.0,
+       "goals_for_pg": 0.875,
+       "last6_goals_for_pg": 2.0,
+       "source": "jarvis-data/data/football/teams_E0.json",
+       "split": "away",
+       "team": "Leeds"
+      },
+      "home": {
+       "goals_against_pg": 1.375,
+       "goals_for_pg": 1.375,
+       "last6_goals_for_pg": 2.5,
+       "source": "jarvis-data/data/football/teams_E0.json",
+       "split": "home",
+       "team": "Aston Villa"
+      }
+     }
+    },
+    "F2": {
+     "at": "2026-12-24T11:44:16Z",
+     "repoCommit": "544f8d76b1263067e8a8fcc72937ca19069b4a15",
+     "repoFetchedAt": "2026-12-24T11:44:16Z",
+     "source": "jarvis-data/data/football/teams_E0.json",
+     "status": "verified",
+     "values": {
+      "away": {
+       "corners_against_pg": 4.625,
+       "corners_for_pg": 3.875,
+       "source": "jarvis-data/data/football/teams_E0.json",
+       "split": "away",
+       "team": "Leeds"
+      },
+      "home": {
+       "corners_against_pg": 3.625,
+       "corners_for_pg": 6.125,
+       "source": "jarvis-data/data/football/teams_E0.json",
+       "split": "home",
+       "team": "Aston Villa"
+      },
+      "league": {
+       "corners_away_pg": 4.319,
+       "corners_home_pg": 5.438,
+       "matches": 160,
+       "yellow_matches": 160,
+       "yellow_pg": 4.2
+      }
+     }
+    },
+    "F3": {
+     "at": "2026-12-24T11:44:16Z",
+     "repoCommit": "544f8d76b1263067e8a8fcc72937ca19069b4a15",
+     "repoFetchedAt": "2026-12-24T11:44:16Z",
+     "source": "jarvis-data/data/football/teams_E0.json",
+     "status": "verified",
+     "values": {
+      "away": {
+       "source": "jarvis-data/data/football/teams_E0.json",
+       "split": "all",
+       "team": "Leeds",
+       "yellow_for_pg": 1.75
+      },
+      "home": {
+       "source": "jarvis-data/data/football/teams_E0.json",
+       "split": "all",
+       "team": "Aston Villa",
+       "yellow_for_pg": 2.375
+      }
+     }
+    },
+    "F4": {
+     "note": "referee not known to the robot",
+     "status": "not_published"
+    },
+    "F5": {
+     "at": "2026-12-01T07:03:25Z",
+     "note": "FotMob rates; line-ups and injuries NOT checked by the robot (squad check before posting)",
+     "repoCommit": "544f8d76b1263067e8a8fcc72937ca19069b4a15",
+     "repoFetchedAt": "2026-12-01T07:03:25Z",
+     "source": "jarvis-data/data/players_fm/premier-league.json",
+     "status": "verified",
+     "values": {
+      "Ao Tanaka": {
+       "avg_start_minutes": 75.2,
+       "lastDate": "2026-11-28",
+       "minutes": 797,
+       "shots_p90": 1.694,
+       "sot_p90": 0.452,
+       "starts": 10,
+       "team": "Leeds United"
+      },
+      "Dominic Calvert-Lewin": {
+       "avg_start_minutes": 86.1,
+       "lastDate": "2026-11-28",
+       "minutes": 1033,
+       "shots_p90": 2.352,
+       "sot_p90": 1.307,
+       "starts": 12,
+       "team": "Leeds United"
+      },
+      "Emiliano Buendía": {
+       "avg_start_minutes": 75.0,
+       "lastDate": "2026-11-21",
+       "minutes": 648,
+       "shots_p90": 2.639,
+       "sot_p90": 0.556,
+       "starts": 8,
+       "team": "Aston Villa"
+      },
+      "Johan Manzambi": {
+       "avg_start_minutes": 73.8,
+       "lastDate": "2026-11-28",
+       "minutes": 617,
+       "shots_p90": 3.647,
+       "sot_p90": 1.021,
+       "starts": 8,
+       "team": "Aston Villa"
+      },
+      "Nicolas Jackson": {
+       "avg_start_minutes": 80.3,
+       "lastDate": "2026-11-28",
+       "minutes": 883,
+       "shots_p90": 2.752,
+       "sot_p90": 1.223,
+       "starts": 11,
+       "team": "Aston Villa"
+      },
+      "Noah Okafor": {
+       "avg_start_minutes": 70.9,
+       "lastDate": "2026-11-28",
+       "minutes": 629,
+       "shots_p90": 2.432,
+       "sot_p90": 0.715,
+       "starts": 8,
+       "team": "Leeds United"
+      }
+     }
+    },
+    "F6": {
+     "at": "2026-12-24T12:47:37Z",
+     "source": "Pinnacle via pinnapi (jarvis-data)",
+     "status": "verified"
+    }
+   },
+   "sport": "Football",
+   "start": "2026-12-26T12:30:00Z"
+  },
+  {
+   "auto": {
+    "goalModel": "stats",
+    "names": {
+     "away": {
+      "fd": "Charleroi",
+      "fm": "Sporting Charleroi",
+      "xg": "Sporting Charleroi"
+     },
+     "home": {
+      "fd": "Club Brugge",
+      "fm": "Club Brugge",
+      "xg": "Club Brugge"
+     }
+    },
+    "xgStale": [
+     "Club Brugge",
+     "Charleroi"
+    ]
+   },
+   "event": "Club Brugge – Charleroi",
+   "flags": {
+    "defaulted": 0,
+    "lineup": "unknown",
+    "priceSources": 1,
+    "primarySource": true,
+    "refereeKnown": false,
+    "stale": 0
+   },
+   "id": "2026-12-26-club-brugge-charleroi",
+   "inputs": {
+    "away": {
+     "cards": 1.933,
+     "cards_n": 15,
+     "corners_against": 5.0,
+     "corners_for": 5.857,
+     "corners_n": 7,
+     "name": "Charleroi",
+     "xga": 1.419,
+     "xgf": 1.876
+    },
+    "home": {
+     "cards": 1.333,
+     "cards_n": 15,
+     "corners_against": 2.857,
+     "corners_for": 7.714,
+     "corners_n": 7,
+     "name": "Club Brugge",
+     "xga": 1.095,
+     "xgf": 2.372
+    },
+    "league": {
+     "corners_away_pg": 4.726,
+     "corners_home_pg": 5.504,
+     "matches": 135,
+     "yellow_matches": 135,
+     "yellow_pg": 3.659
+    },
+    "players": [
+     {
+      "exp_minutes": 84.1,
+      "minutes": 1025,
+      "name": "Nicolò Tresoldi",
+      "opp_factor": 0.893,
+      "shots_p90": 3.863,
+      "sot_p90": 1.58,
+      "status": "probable",
+      "team": "home"
+     },
+     {
+      "exp_minutes": 76.2,
+      "minutes": 932,
+      "name": "Hugo Vetlesen",
+      "opp_factor": 0.893,
+      "shots_p90": 2.897,
+      "sot_p90": 1.062,
+      "status": "probable",
+      "team": "home"
+     },
+     {
+      "exp_minutes": 74.2,
+      "minutes": 483,
+      "name": "Jan Virgili",
+      "opp_factor": 0.893,
+      "shots_p90": 2.795,
+      "sot_p90": 1.118,
+      "status": "probable",
+      "team": "home"
+     },
+     {
+      "exp_minutes": 79.8,
+      "minutes": 957,
+      "name": "Aurélien Scheidler",
+      "opp_factor": 0.8,
+      "shots_p90": 3.574,
+      "sot_p90": 1.599,
+      "status": "probable",
+      "team": "away"
+     },
+     {
+      "exp_minutes": 71.5,
+      "minutes": 930,
+      "name": "Patrick Pflücke",
+      "opp_factor": 0.8,
+      "shots_p90": 3.097,
+      "sot_p90": 1.161,
+      "status": "probable",
+      "team": "away"
+     },
+     {
+      "exp_minutes": 76.3,
+      "minutes": 787,
+      "name": "Freddy Mbemba",
+      "opp_factor": 0.8,
+      "shots_p90": 2.745,
+      "sot_p90": 1.144,
+      "status": "probable",
+      "team": "away"
+     }
+    ]
+   },
+   "league": "Belgium - Pro League",
+   "marketOdds": {
+    "Match_result_Charleroi": 6.66,
+    "Match_result_Club_Brugge": 1.3846,
+    "Match_result_Draw": 5.5,
+    "Team_goals_Charleroi_over_0_5": 1.4464,
+    "Team_goals_Charleroi_over_1_5": 3.16,
+    "Team_goals_Club_Brugge_over_1_5": 1.2801,
+    "Total_goals_Over_1_5": 1.1075,
+    "Total_goals_Over_2_5": 1.3571,
+    "Total_goals_Over_3_5": 1.9615,
+    "Total_goals_Over_4_5": 3.16,
+    "Total_goals_Under_1_5": 6.77,
+    "Total_goals_Under_2_5": 3.15,
+    "Total_goals_Under_3_5": 1.8772,
+    "Total_goals_Under_4_5": 1.3534
+   },
+   "marketSources": {
+    "Match_result_Charleroi": "Pinnacle via pinnapi (jarvis-data)",
+    "Match_result_Club_Brugge": "Pinnacle via pinnapi (jarvis-data)",
+    "Match_result_Draw": "Pinnacle via pinnapi (jarvis-data)",
+    "Team_goals_Charleroi_over_0_5": "Pinnacle via pinnapi (jarvis-data)",
+    "Team_goals_Charleroi_over_1_5": "Pinnacle via pinnapi (jarvis-data)",
+    "Team_goals_Club_Brugge_over_1_5": "Pinnacle via pinnapi (jarvis-data)",
+    "Total_goals_Over_1_5": "Pinnacle via pinnapi (jarvis-data)",
+    "Total_goals_Over_2_5": "Pinnacle via pinnapi (jarvis-data)",
+    "Total_goals_Over_3_5": "Pinnacle via pinnapi (jarvis-data)",
+    "Total_goals_Over_4_5": "Pinnacle via pinnapi (jarvis-data)",
+    "Total_goals_Under_1_5": "Pinnacle via pinnapi (jarvis-data)",
+    "Total_goals_Under_2_5": "Pinnacle via pinnapi (jarvis-data)",
+    "Total_goals_Under_3_5": "Pinnacle via pinnapi (jarvis-data)",
+    "Total_goals_Under_4_5": "Pinnacle via pinnapi (jarvis-data)"
+   },
+   "oddsAt": {
+    "Match_result_Charleroi": "2026-12-24T12:47:37Z",
+    "Match_result_Club_Brugge": "2026-12-24T12:47:37Z",
+    "Match_result_Draw": "2026-12-24T12:47:37Z",
+    "Team_goals_Charleroi_over_0_5": "2026-12-24T12:47:37Z",
+    "Team_goals_Charleroi_over_1_5": "2026-12-24T12:47:37Z",
+    "Team_goals_Club_Brugge_over_1_5": "2026-12-24T12:47:37Z",
+    "Total_goals_Over_1_5": "2026-12-24T12:47:37Z",
+    "Total_goals_Over_2_5": "2026-12-24T12:47:37Z",
+    "Total_goals_Over_3_5": "2026-12-24T12:47:37Z",
+    "Total_goals_Over_4_5": "2026-12-24T12:47:37Z",
+    "Total_goals_Under_1_5": "2026-12-24T12:47:37Z",
+    "Total_goals_Under_2_5": "2026-12-24T12:47:37Z",
+    "Total_goals_Under_3_5": "2026-12-24T12:47:37Z",
+    "Total_goals_Under_4_5": "2026-12-24T12:47:37Z"
+   },
+   "pinnacleEventId": 1642401334,
+   "priceSets": [
+    [
+     "Match_result_Club_Brugge",
+     "Match_result_Draw",
+     "Match_result_Charleroi"
+    ],
+    [
+     "Total_goals_Over_1_5",
+     "Total_goals_Under_1_5"
+    ],
+    [
+     "Total_goals_Over_2_5",
+     "Total_goals_Under_2_5"
+    ],
+    [
+     "Total_goals_Over_3_5",
+     "Total_goals_Under_3_5"
+    ],
+    [
+     "Total_goals_Over_4_5",
+     "Total_goals_Under_4_5"
+    ]
+   ],
+   "provenance": {
+    "F1": {
+     "at": "2026-12-24T11:44:23Z",
+     "note": "goals per game (football-data), no current xG for this team; goals per game (football-data), no current xG for this team",
+     "repoCommit": "544f8d76b1263067e8a8fcc72937ca19069b4a15",
+     "repoFetchedAt": "2026-12-24T11:44:23Z",
+     "source": "jarvis-data/data/football/teams_B1.json",
+     "status": "verified",
+     "values": {
+      "away": {
+       "goals_against_pg": 1.143,
+       "goals_for_pg": 1.571,
+       "last6_goals_for_pg": 2.333,
+       "source": "jarvis-data/data/football/teams_B1.json",
+       "split": "away",
+       "team": "Charleroi"
+      },
+      "home": {
+       "goals_against_pg": 0.714,
+       "goals_for_pg": 2.286,
+       "last6_goals_for_pg": 2.5,
+       "source": "jarvis-data/data/football/teams_B1.json",
+       "split": "home",
+       "team": "Club Brugge"
+      }
+     }
+    },
+    "F1b": {
+     "at": "2026-12-24T11:44:23Z",
+     "note": "venue split in F1 values",
+     "repoCommit": "544f8d76b1263067e8a8fcc72937ca19069b4a15",
+     "repoFetchedAt": "2026-12-24T11:44:23Z",
+     "source": "jarvis-data/data/football/teams_B1.json",
+     "status": "verified",
+     "values": {
+      "away": {
+       "goals_against_pg": 1.143,
+       "goals_for_pg": 1.571,
+       "last6_goals_for_pg": 2.333,
+       "source": "jarvis-data/data/football/teams_B1.json",
+       "split": "away",
+       "team": "Charleroi"
+      },
+      "home": {
+       "goals_against_pg": 0.714,
+       "goals_for_pg": 2.286,
+       "last6_goals_for_pg": 2.5,
+       "source": "jarvis-data/data/football/teams_B1.json",
+       "split": "home",
+       "team": "Club Brugge"
+      }
+     }
+    },
+    "F1c": {
+     "at": "2026-12-24T11:44:23Z",
+     "note": "last five (xG) / last six (goals) in F1 values",
+     "repoCommit": "544f8d76b1263067e8a8fcc72937ca19069b4a15",
+     "repoFetchedAt": "2026-12-24T11:44:23Z",
+     "source": "jarvis-data/data/football/teams_B1.json",
+     "status": "verified",
+     "values": {
+      "away": {
+       "goals_against_pg": 1.143,
+       "goals_for_pg": 1.571,
+       "last6_goals_for_pg": 2.333,
+       "source": "jarvis-data/data/football/teams_B1.json",
+       "split": "away",
+       "team": "Charleroi"
+      },
+      "home": {
+       "goals_against_pg": 0.714,
+       "goals_for_pg": 2.286,
+       "last6_goals_for_pg": 2.5,
+       "source": "jarvis-data/data/football/teams_B1.json",
+       "split": "home",
+       "team": "Club Brugge"
+      }
+     }
+    },
+    "F2": {
+     "at": "2026-12-24T11:44:23Z",
+     "repoCommit": "544f8d76b1263067e8a8fcc72937ca19069b4a15",
+     "repoFetchedAt": "2026-12-24T11:44:23Z",
+     "source": "jarvis-data/data/football/teams_B1.json",
+     "status": "verified",
+     "values": {
+      "away": {
+       "corners_against_pg": 5.0,
+       "corners_for_pg": 5.857,
+       "source": "jarvis-data/data/football/teams_B1.json",
+       "split": "away",
+       "team": "Charleroi"
+      },
+      "home": {
+       "corners_against_pg": 2.857,
+       "corners_for_pg": 7.714,
+       "source": "jarvis-data/data/football/teams_B1.json",
+       "split": "home",
+       "team": "Club Brugge"
+      },
+      "league": {
+       "corners_away_pg": 4.726,
+       "corners_home_pg": 5.504,
+       "matches": 135,
+       "yellow_matches": 135,
+       "yellow_pg": 3.659
+      }
+     }
+    },
+    "F3": {
+     "at": "2026-12-24T11:44:23Z",
+     "repoCommit": "544f8d76b1263067e8a8fcc72937ca19069b4a15",
+     "repoFetchedAt": "2026-12-24T11:44:23Z",
+     "source": "jarvis-data/data/football/teams_B1.json",
+     "status": "verified",
+     "values": {
+      "away": {
+       "source": "jarvis-data/data/football/teams_B1.json",
+       "split": "all",
+       "team": "Charleroi",
+       "yellow_for_pg": 1.933
+      },
+      "home": {
+       "source": "jarvis-data/data/football/teams_B1.json",
+       "split": "all",
+       "team": "Club Brugge",
+       "yellow_for_pg": 1.333
+      }
+     }
+    },
+    "F4": {
+     "note": "referee not known to the robot",
+     "status": "not_published"
+    },
+    "F5": {
+     "at": "2026-12-01T07:03:33Z",
+     "note": "FotMob rates; line-ups and injuries NOT checked by the robot (squad check before posting)",
+     "repoCommit": "544f8d76b1263067e8a8fcc72937ca19069b4a15",
+     "repoFetchedAt": "2026-12-01T07:03:33Z",
+     "source": "jarvis-data/data/players_fm/belgian-pro-league.json",
+     "status": "verified",
+     "values": {
+      "Aurélien Scheidler": {
+       "avg_start_minutes": 79.8,
+       "lastDate": "2026-11-28",
+       "minutes": 957,
+       "shots_p90": 3.574,
+       "sot_p90": 1.599,
+       "starts": 12,
+       "team": "Sporting Charleroi"
+      },
+      "Freddy Mbemba": {
+       "avg_start_minutes": 76.3,
+       "lastDate": "2026-11-28",
+       "minutes": 787,
+       "shots_p90": 2.745,
+       "sot_p90": 1.144,
+       "starts": 9,
+       "team": "Sporting Charleroi"
+      },
+      "Hugo Vetlesen": {
+       "avg_start_minutes": 76.2,
+       "lastDate": "2026-11-29",
+       "minutes": 932,
+       "shots_p90": 2.897,
+       "sot_p90": 1.062,
+       "starts": 12,
+       "team": "Club Brugge"
+      },
+      "Jan Virgili": {
+       "avg_start_minutes": 74.2,
+       "lastDate": "2026-11-29",
+       "minutes": 483,
+       "shots_p90": 2.795,
+       "sot_p90": 1.118,
+       "starts": 5,
+       "team": "Club Brugge"
+      },
+      "Nicolò Tresoldi": {
+       "avg_start_minutes": 84.1,
+       "lastDate": "2026-11-29",
+       "minutes": 1025,
+       "shots_p90": 3.863,
+       "sot_p90": 1.58,
+       "starts": 12,
+       "team": "Club Brugge"
+      },
+      "Patrick Pflücke": {
+       "avg_start_minutes": 71.5,
+       "lastDate": "2026-11-28",
+       "minutes": 930,
+       "shots_p90": 3.097,
+       "sot_p90": 1.161,
+       "starts": 13,
+       "team": "Sporting Charleroi"
+      }
+     }
+    },
+    "F6": {
+     "at": "2026-12-24T12:47:37Z",
+     "source": "Pinnacle via pinnapi (jarvis-data)",
+     "status": "verified"
+    }
+   },
+   "sport": "Football",
+   "start": "2026-12-26T12:30:00Z"
+  },
+  {
+   "auto": {
+    "goalModel": "stats",
+    "names": {
+     "away": {
+      "fd": "Middlesbrough",
+      "fm": "Middlesbrough",
+      "xg": "Middlesbrough"
+     },
+     "home": {
+      "fd": "Sheffield United",
+      "fm": "Sheffield United",
+      "xg": "Sheffield United"
+     }
+    },
+    "xgStale": [
+     "Sheffield United",
+     "Middlesbrough"
+    ]
+   },
+   "event": "Sheffield United – Middlesbrough",
+   "flags": {
+    "defaulted": 0,
+    "lineup": "unknown",
+    "priceSources": 1,
+    "primarySource": true,
+    "refereeKnown": false,
+    "stale": 0
+   },
+   "id": "2026-12-26-sheffield-united-middlesbrough",
+   "inputs": {
+    "away": {
+     "cards": 1.364,
+     "cards_n": 22,
+     "corners_against": 5.455,
+     "corners_for": 4.727,
+     "corners_n": 11,
+     "name": "Middlesbrough",
+     "xga": 1.042,
+     "xgf": 1.582
+    },
+    "home": {
+     "cards": 2.364,
+     "cards_n": 22,
+     "corners_against": 4.818,
+     "corners_for": 4.182,
+     "corners_n": 11,
+     "name": "Sheffield United",
+     "xga": 0.958,
+     "xgf": 1.515
+    },
+    "league": {
+     "corners_away_pg": 4.746,
+     "corners_home_pg": 5.75,
+     "matches": 264,
+     "yellow_matches": 264,
+     "yellow_pg": 3.89
+    },
+    "players": [
+     {
+      "exp_minutes": 76.3,
+      "minutes": 862,
+      "name": "Thomas Cannon",
+      "opp_factor": 0.8,
+      "shots_p90": 2.401,
+      "sot_p90": 0.835,
+      "status": "probable",
+      "team": "home"
+     },
+     {
+      "exp_minutes": 74.4,
+      "minutes": 482,
+      "name": "Jordan Ayew",
+      "opp_factor": 0.8,
+      "shots_p90": 2.241,
+      "sot_p90": 1.12,
+      "status": "probable",
+      "team": "home"
+     },
+     {
+      "exp_minutes": 88.2,
+      "minutes": 1457,
+      "name": "Sydie Peck",
+      "opp_factor": 0.8,
+      "shots_p90": 2.1,
+      "sot_p90": 0.988,
+      "status": "probable",
+      "team": "home"
+     },
+     {
+      "exp_minutes": 82.5,
+      "minutes": 1213,
+      "name": "Will Lankshear",
+      "opp_factor": 0.865,
+      "shots_p90": 4.007,
+      "sot_p90": 2.226,
+      "status": "probable",
+      "team": "away"
+     },
+     {
+      "exp_minutes": 76.5,
+      "minutes": 995,
+      "name": "Amario Cozier-Duberry",
+      "opp_factor": 0.865,
+      "shots_p90": 3.889,
+      "sot_p90": 1.176,
+      "status": "probable",
+      "team": "away"
+     },
+     {
+      "exp_minutes": 65.4,
+      "minutes": 536,
+      "name": "Kyle Joseph",
+      "opp_factor": 0.865,
+      "shots_p90": 2.854,
+      "sot_p90": 1.343,
+      "status": "probable",
+      "team": "away"
+     }
+    ]
+   },
+   "league": "England - Championship",
+   "marketOdds": {
+    "Match_result_Draw": 3.58,
+    "Match_result_Middlesbrough": 2.19,
+    "Match_result_Sheffield_United": 3.21,
+    "Team_goals_Middlesbrough_over_0_5": 1.2193,
+    "Team_goals_Middlesbrough_over_1_5": 2.14,
+    "Team_goals_Sheffield_United_over_0_5": 1.3484,
+    "Team_goals_Sheffield_United_over_1_5": 2.81,
+    "Total_goals_Over_1_5": 1.2717,
+    "Total_goals_Over_2_5": 1.885,
+    "Total_goals_Over_3_5": 3.15,
+    "Total_goals_Over_4_5": 5.97,
+    "Total_goals_Under_1_5": 3.72,
+    "Total_goals_Under_2_5": 1.9524,
+    "Total_goals_Under_3_5": 1.3559,
+    "Total_goals_Under_4_5": 1.1295
+   },
+   "marketSources": {
+    "Match_result_Draw": "Pinnacle via pinnapi (jarvis-data)",
+    "Match_result_Middlesbrough": "Pinnacle via pinnapi (jarvis-data)",
+    "Match_result_Sheffield_United": "Pinnacle via pinnapi (jarvis-data)",
+    "Team_goals_Middlesbrough_over_0_5": "Pinnacle via pinnapi (jarvis-data)",
+    "Team_goals_Middlesbrough_over_1_5": "Pinnacle via pinnapi (jarvis-data)",
+    "Team_goals_Sheffield_United_over_0_5": "Pinnacle via pinnapi (jarvis-data)",
+    "Team_goals_Sheffield_United_over_1_5": "Pinnacle via pinnapi (jarvis-data)",
+    "Total_goals_Over_1_5": "Pinnacle via pinnapi (jarvis-data)",
+    "Total_goals_Over_2_5": "Pinnacle via pinnapi (jarvis-data)",
+    "Total_goals_Over_3_5": "Pinnacle via pinnapi (jarvis-data)",
+    "Total_goals_Over_4_5": "Pinnacle via pinnapi (jarvis-data)",
+    "Total_goals_Under_1_5": "Pinnacle via pinnapi (jarvis-data)",
+    "Total_goals_Under_2_5": "Pinnacle via pinnapi (jarvis-data)",
+    "Total_goals_Under_3_5": "Pinnacle via pinnapi (jarvis-data)",
+    "Total_goals_Under_4_5": "Pinnacle via pinnapi (jarvis-data)"
+   },
+   "oddsAt": {
+    "Match_result_Draw": "2026-12-24T12:47:37Z",
+    "Match_result_Middlesbrough": "2026-12-24T12:47:37Z",
+    "Match_result_Sheffield_United": "2026-12-24T12:47:37Z",
+    "Team_goals_Middlesbrough_over_0_5": "2026-12-24T12:47:37Z",
+    "Team_goals_Middlesbrough_over_1_5": "2026-12-24T12:47:37Z",
+    "Team_goals_Sheffield_United_over_0_5": "2026-12-24T12:47:37Z",
+    "Team_goals_Sheffield_United_over_1_5": "2026-12-24T12:47:37Z",
+    "Total_goals_Over_1_5": "2026-12-24T12:47:37Z",
+    "Total_goals_Over_2_5": "2026-12-24T12:47:37Z",
+    "Total_goals_Over_3_5": "2026-12-24T12:47:37Z",
+    "Total_goals_Over_4_5": "2026-12-24T12:47:37Z",
+    "Total_goals_Under_1_5": "2026-12-24T12:47:37Z",
+    "Total_goals_Under_2_5": "2026-12-24T12:47:37Z",
+    "Total_goals_Under_3_5": "2026-12-24T12:47:37Z",
+    "Total_goals_Under_4_5": "2026-12-24T12:47:37Z"
+   },
+   "pinnacleEventId": 1642429281,
+   "priceSets": [
+    [
+     "Match_result_Sheffield_United",
+     "Match_result_Draw",
+     "Match_result_Middlesbrough"
+    ],
+    [
+     "Total_goals_Over_1_5",
+     "Total_goals_Under_1_5"
+    ],
+    [
+     "Total_goals_Over_2_5",
+     "Total_goals_Under_2_5"
+    ],
+    [
+     "Total_goals_Over_3_5",
+     "Total_goals_Under_3_5"
+    ],
+    [
+     "Total_goals_Over_4_5",
+     "Total_goals_Under_4_5"
+    ]
+   ],
+   "provenance": {
+    "F1": {
+     "at": "2026-12-24T11:44:17Z",
+     "note": "goals per game (football-data), no current xG for this team; goals per game (football-data), no current xG for this team",
+     "repoCommit": "544f8d76b1263067e8a8fcc72937ca19069b4a15",
+     "repoFetchedAt": "2026-12-24T11:44:17Z",
+     "source": "jarvis-data/data/football/teams_E1.json",
+     "status": "verified",
+     "values": {
+      "away": {
+       "goals_against_pg": 1.182,
+       "goals_for_pg": 1.636,
+       "last6_goals_for_pg": 1.5,
+       "source": "jarvis-data/data/football/teams_E1.json",
+       "split": "away",
+       "team": "Middlesbrough"
+      },
+      "home": {
+       "goals_against_pg": 0.818,
+       "goals_for_pg": 1.636,
+       "last6_goals_for_pg": 1.333,
+       "source": "jarvis-data/data/football/teams_E1.json",
+       "split": "home",
+       "team": "Sheffield United"
+      }
+     }
+    },
+    "F1b": {
+     "at": "2026-12-24T11:44:17Z",
+     "note": "venue split in F1 values",
+     "repoCommit": "544f8d76b1263067e8a8fcc72937ca19069b4a15",
+     "repoFetchedAt": "2026-12-24T11:44:17Z",
+     "source": "jarvis-data/data/football/teams_E1.json",
+     "status": "verified",
+     "values": {
+      "away": {
+       "goals_against_pg": 1.182,
+       "goals_for_pg": 1.636,
+       "last6_goals_for_pg": 1.5,
+       "source": "jarvis-data/data/football/teams_E1.json",
+       "split": "away",
+       "team": "Middlesbrough"
+      },
+      "home": {
+       "goals_against_pg": 0.818,
+       "goals_for_pg": 1.636,
+       "last6_goals_for_pg": 1.333,
+       "source": "jarvis-data/data/football/teams_E1.json",
+       "split": "home",
+       "team": "Sheffield United"
+      }
+     }
+    },
+    "F1c": {
+     "at": "2026-12-24T11:44:17Z",
+     "note": "last five (xG) / last six (goals) in F1 values",
+     "repoCommit": "544f8d76b1263067e8a8fcc72937ca19069b4a15",
+     "repoFetchedAt": "2026-12-24T11:44:17Z",
+     "source": "jarvis-data/data/football/teams_E1.json",
+     "status": "verified",
+     "values": {
+      "away": {
+       "goals_against_pg": 1.182,
+       "goals_for_pg": 1.636,
+       "last6_goals_for_pg": 1.5,
+       "source": "jarvis-data/data/football/teams_E1.json",
+       "split": "away",
+       "team": "Middlesbrough"
+      },
+      "home": {
+       "goals_against_pg": 0.818,
+       "goals_for_pg": 1.636,
+       "last6_goals_for_pg": 1.333,
+       "source": "jarvis-data/data/football/teams_E1.json",
+       "split": "home",
+       "team": "Sheffield United"
+      }
+     }
+    },
+    "F2": {
+     "at": "2026-12-24T11:44:17Z",
+     "repoCommit": "544f8d76b1263067e8a8fcc72937ca19069b4a15",
+     "repoFetchedAt": "2026-12-24T11:44:17Z",
+     "source": "jarvis-data/data/football/teams_E1.json",
+     "status": "verified",
+     "values": {
+      "away": {
+       "corners_against_pg": 5.455,
+       "corners_for_pg": 4.727,
+       "source": "jarvis-data/data/football/teams_E1.json",
+       "split": "away",
+       "team": "Middlesbrough"
+      },
+      "home": {
+       "corners_against_pg": 4.818,
+       "corners_for_pg": 4.182,
+       "source": "jarvis-data/data/football/teams_E1.json",
+       "split": "home",
+       "team": "Sheffield United"
+      },
+      "league": {
+       "corners_away_pg": 4.746,
+       "corners_home_pg": 5.75,
+       "matches": 264,
+       "yellow_matches": 264,
+       "yellow_pg": 3.89
+      }
+     }
+    },
+    "F3": {
+     "at": "2026-12-24T11:44:17Z",
+     "repoCommit": "544f8d76b1263067e8a8fcc72937ca19069b4a15",
+     "repoFetchedAt": "2026-12-24T11:44:17Z",
+     "source": "jarvis-data/data/football/teams_E1.json",
+     "status": "verified",
+     "values": {
+      "away": {
+       "source": "jarvis-data/data/football/teams_E1.json",
+       "split": "all",
+       "team": "Middlesbrough",
+       "yellow_for_pg": 1.364
+      },
+      "home": {
+       "source": "jarvis-data/data/football/teams_E1.json",
+       "split": "all",
+       "team": "Sheffield United",
+       "yellow_for_pg": 2.364
+      }
+     }
+    },
+    "F4": {
+     "note": "referee not known to the robot",
+     "status": "not_published"
+    },
+    "F5": {
+     "at": "2026-12-01T07:03:26Z",
+     "note": "FotMob rates; line-ups and injuries NOT checked by the robot (squad check before posting)",
+     "repoCommit": "544f8d76b1263067e8a8fcc72937ca19069b4a15",
+     "repoFetchedAt": "2026-12-01T07:03:26Z",
+     "source": "jarvis-data/data/players_fm/championship.json",
+     "status": "verified",
+     "values": {
+      "Amario Cozier-Duberry": {
+       "avg_start_minutes": 76.5,
+       "lastDate": "2026-11-27",
+       "minutes": 995,
+       "shots_p90": 3.889,
+       "sot_p90": 1.176,
+       "starts": 13,
+       "team": "Middlesbrough"
+      },
+      "Jordan Ayew": {
+       "avg_start_minutes": 74.4,
+       "lastDate": "2026-11-28",
+       "minutes": 482,
+       "shots_p90": 2.241,
+       "sot_p90": 1.12,
+       "starts": 5,
+       "team": "Sheffield United"
+      },
+      "Kyle Joseph": {
+       "avg_start_minutes": 65.4,
+       "lastDate": "2026-11-27",
+       "minutes": 536,
+       "shots_p90": 2.854,
+       "sot_p90": 1.343,
+       "starts": 5,
+       "team": "Middlesbrough"
+      },
+      "Sydie Peck": {
+       "avg_start_minutes": 88.2,
+       "lastDate": "2026-11-28",
+       "minutes": 1457,
+       "shots_p90": 2.1,
+       "sot_p90": 0.988,
+       "starts": 16,
+       "team": "Sheffield United"
+      },
+      "Thomas Cannon": {
+       "avg_start_minutes": 76.3,
+       "lastDate": "2026-11-24",
+       "minutes": 862,
+       "shots_p90": 2.401,
+       "sot_p90": 0.835,
+       "starts": 9,
+       "team": "Sheffield United"
+      },
+      "Will Lankshear": {
+       "avg_start_minutes": 82.5,
+       "lastDate": "2026-11-27",
+       "minutes": 1213,
+       "shots_p90": 4.007,
+       "sot_p90": 2.226,
+       "starts": 14,
+       "team": "Middlesbrough"
+      }
+     }
+    },
+    "F6": {
+     "at": "2026-12-24T12:47:37Z",
+     "source": "Pinnacle via pinnapi (jarvis-data)",
+     "status": "verified"
+    }
+   },
+   "sport": "Football",
+   "start": "2026-12-26T12:30:00Z"
+  },
+  {
+   "auto": {
+    "goalModel": "stats",
+    "names": {
+     "away": {
+      "fd": "Burnley",
+      "fm": "Burnley",
+      "xg": "Burnley"
+     },
+     "home": {
+      "fd": "Bolton",
+      "fm": "Bolton Wanderers",
+      "xg": "Bolton Wanderers"
+     }
+    },
+    "xgStale": [
+     "Bolton Wanderers",
+     "Burnley"
+    ]
+   },
+   "event": "Bolton Wanderers – Burnley",
+   "flags": {
+    "defaulted": 0,
+    "lineup": "unknown",
+    "priceSources": 1,
+    "primarySource": true,
+    "refereeKnown": false,
+    "stale": 0
+   },
+   "id": "2026-12-26-bolton-wanderers-burnley",
+   "inputs": {
+    "away": {
+     "cards": 2.136,
+     "cards_n": 22,
+     "corners_against": 5.0,
+     "corners_for": 4.273,
+     "corners_n": 11,
+     "name": "Burnley",
+     "xga": 2.031,
+     "xgf": 1.273
+    },
+    "home": {
+     "cards": 1.636,
+     "cards_n": 22,
+     "corners_against": 5.0,
+     "corners_for": 5.818,
+     "corners_n": 11,
+     "name": "Bolton Wanderers",
+     "xga": 1.758,
+     "xgf": 1.685
+    },
+    "league": {
+     "corners_away_pg": 4.746,
+     "corners_home_pg": 5.75,
+     "matches": 264,
+     "yellow_matches": 264,
+     "yellow_pg": 3.89
+    },
+    "players": [
+     {
+      "exp_minutes": 72.5,
+      "minutes": 788,
+      "name": "Rúben Rodrigues",
+      "opp_factor": 1.2,
+      "shots_p90": 3.084,
+      "sot_p90": 1.485,
+      "status": "probable",
+      "team": "home"
+     },
+     {
+      "exp_minutes": 74.7,
+      "minutes": 1032,
+      "name": "Thierry Gale",
+      "opp_factor": 1.2,
+      "shots_p90": 2.355,
+      "sot_p90": 0.785,
+      "status": "probable",
+      "team": "home"
+     },
+     {
+      "exp_minutes": 69.6,
+      "minutes": 888,
+      "name": "Samuel Iling-Junior",
+      "opp_factor": 1.2,
+      "shots_p90": 2.128,
+      "sot_p90": 0.811,
+      "status": "probable",
+      "team": "home"
+     },
+     {
+      "exp_minutes": 71.6,
+      "minutes": 615,
+      "name": "Aaron Ramsey",
+      "opp_factor": 1.139,
+      "shots_p90": 3.659,
+      "sot_p90": 1.024,
+      "status": "probable",
+      "team": "away"
+     },
+     {
+      "exp_minutes": 71.9,
+      "minutes": 704,
+      "name": "Zeki Amdouni",
+      "opp_factor": 1.139,
+      "shots_p90": 3.324,
+      "sot_p90": 1.151,
+      "status": "probable",
+      "team": "away"
+     },
+     {
+      "exp_minutes": 85.0,
+      "minutes": 1179,
+      "name": "Largie Ramazani",
+      "opp_factor": 1.139,
+      "shots_p90": 3.13,
+      "sot_p90": 1.069,
+      "status": "probable",
+      "team": "away"
+     }
+    ]
+   },
+   "league": "England - Championship",
+   "marketOdds": {
+    "Match_result_Bolton_Wanderers": 2.3,
+    "Match_result_Burnley": 2.93,
+    "Match_result_Draw": 3.68,
+    "Team_goals_Bolton_Wanderers_over_1_5": 1.9615,
+    "Team_goals_Burnley_over_0_5": 1.2525,
+    "Team_goals_Burnley_over_1_5": 2.35,
+    "Total_goals_Over_1_5": 1.1984,
+    "Total_goals_Over_2_5": 1.6667,
+    "Total_goals_Over_3_5": 2.63,
+    "Total_goals_Over_4_5": 4.63,
+    "Total_goals_Under_1_5": 4.54,
+    "Total_goals_Under_2_5": 2.23,
+    "Total_goals_Under_3_5": 1.4831,
+    "Total_goals_Under_4_5": 1.1927
+   },
+   "marketSources": {
+    "Match_result_Bolton_Wanderers": "Pinnacle via pinnapi (jarvis-data)",
+    "Match_result_Burnley": "Pinnacle via pinnapi (jarvis-data)",
+    "Match_result_Draw": "Pinnacle via pinnapi (jarvis-data)",
+    "Team_goals_Bolton_Wanderers_over_1_5": "Pinnacle via pinnapi (jarvis-data)",
+    "Team_goals_Burnley_over_0_5": "Pinnacle via pinnapi (jarvis-data)",
+    "Team_goals_Burnley_over_1_5": "Pinnacle via pinnapi (jarvis-data)",
+    "Total_goals_Over_1_5": "Pinnacle via pinnapi (jarvis-data)",
+    "Total_goals_Over_2_5": "Pinnacle via pinnapi (jarvis-data)",
+    "Total_goals_Over_3_5": "Pinnacle via pinnapi (jarvis-data)",
+    "Total_goals_Over_4_5": "Pinnacle via pinnapi (jarvis-data)",
+    "Total_goals_Under_1_5": "Pinnacle via pinnapi (jarvis-data)",
+    "Total_goals_Under_2_5": "Pinnacle via pinnapi (jarvis-data)",
+    "Total_goals_Under_3_5": "Pinnacle via pinnapi (jarvis-data)",
+    "Total_goals_Under_4_5": "Pinnacle via pinnapi (jarvis-data)"
+   },
+   "oddsAt": {
+    "Match_result_Bolton_Wanderers": "2026-12-24T12:47:37Z",
+    "Match_result_Burnley": "2026-12-24T12:47:37Z",
+    "Match_result_Draw": "2026-12-24T12:47:37Z",
+    "Team_goals_Bolton_Wanderers_over_1_5": "2026-12-24T12:47:37Z",
+    "Team_goals_Burnley_over_0_5": "2026-12-24T12:47:37Z",
+    "Team_goals_Burnley_over_1_5": "2026-12-24T12:47:37Z",
+    "Total_goals_Over_1_5": "2026-12-24T12:47:37Z",
+    "Total_goals_Over_2_5": "2026-12-24T12:47:37Z",
+    "Total_goals_Over_3_5": "2026-12-24T12:47:37Z",
+    "Total_goals_Over_4_5": "2026-12-24T12:47:37Z",
+    "Total_goals_Under_1_5": "2026-12-24T12:47:37Z",
+    "Total_goals_Under_2_5": "2026-12-24T12:47:37Z",
+    "Total_goals_Under_3_5": "2026-12-24T12:47:37Z",
+    "Total_goals_Under_4_5": "2026-12-24T12:47:37Z"
+   },
+   "pinnacleEventId": 1642435081,
+   "priceSets": [
+    [
+     "Match_result_Bolton_Wanderers",
+     "Match_result_Draw",
+     "Match_result_Burnley"
+    ],
+    [
+     "Total_goals_Over_1_5",
+     "Total_goals_Under_1_5"
+    ],
+    [
+     "Total_goals_Over_2_5",
+     "Total_goals_Under_2_5"
+    ],
+    [
+     "Total_goals_Over_3_5",
+     "Total_goals_Under_3_5"
+    ],
+    [
+     "Total_goals_Over_4_5",
+     "Total_goals_Under_4_5"
+    ]
+   ],
+   "provenance": {
+    "F1": {
+     "at": "2026-12-24T11:44:17Z",
+     "note": "goals per game (football-data), no current xG for this team; goals per game (football-data), no current xG for this team",
+     "repoCommit": "544f8d76b1263067e8a8fcc72937ca19069b4a15",
+     "repoFetchedAt": "2026-12-24T11:44:17Z",
+     "source": "jarvis-data/data/football/teams_E1.json",
+     "status": "verified",
+     "values": {
+      "away": {
+       "goals_against_pg": 2.273,
+       "goals_for_pg": 1.455,
+       "last6_goals_for_pg": 1.0,
+       "source": "jarvis-data/data/football/teams_E1.json",
+       "split": "away",
+       "team": "Burnley"
+      },
+      "home": {
+       "goals_against_pg": 1.818,
+       "goals_for_pg": 1.364,
+       "last6_goals_for_pg": 2.167,
+       "source": "jarvis-data/data/football/teams_E1.json",
+       "split": "home",
+       "team": "Bolton"
+      }
+     }
+    },
+    "F1b": {
+     "at": "2026-12-24T11:44:17Z",
+     "note": "venue split in F1 values",
+     "repoCommit": "544f8d76b1263067e8a8fcc72937ca19069b4a15",
+     "repoFetchedAt": "2026-12-24T11:44:17Z",
+     "source": "jarvis-data/data/football/teams_E1.json",
+     "status": "verified",
+     "values": {
+      "away": {
+       "goals_against_pg": 2.273,
+       "goals_for_pg": 1.455,
+       "last6_goals_for_pg": 1.0,
+       "source": "jarvis-data/data/football/teams_E1.json",
+       "split": "away",
+       "team": "Burnley"
+      },
+      "home": {
+       "goals_against_pg": 1.818,
+       "goals_for_pg": 1.364,
+       "last6_goals_for_pg": 2.167,
+       "source": "jarvis-data/data/football/teams_E1.json",
+       "split": "home",
+       "team": "Bolton"
+      }
+     }
+    },
+    "F1c": {
+     "at": "2026-12-24T11:44:17Z",
+     "note": "last five (xG) / last six (goals) in F1 values",
+     "repoCommit": "544f8d76b1263067e8a8fcc72937ca19069b4a15",
+     "repoFetchedAt": "2026-12-24T11:44:17Z",
+     "source": "jarvis-data/data/football/teams_E1.json",
+     "status": "verified",
+     "values": {
+      "away": {
+       "goals_against_pg": 2.273,
+       "goals_for_pg": 1.455,
+       "last6_goals_for_pg": 1.0,
+       "source": "jarvis-data/data/football/teams_E1.json",
+       "split": "away",
+       "team": "Burnley"
+      },
+      "home": {
+       "goals_against_pg": 1.818,
+       "goals_for_pg": 1.364,
+       "last6_goals_for_pg": 2.167,
+       "source": "jarvis-data/data/football/teams_E1.json",
+       "split": "home",
+       "team": "Bolton"
+      }
+     }
+    },
+    "F2": {
+     "at": "2026-12-24T11:44:17Z",
+     "repoCommit": "544f8d76b1263067e8a8fcc72937ca19069b4a15",
+     "repoFetchedAt": "2026-12-24T11:44:17Z",
+     "source": "jarvis-data/data/football/teams_E1.json",
+     "status": "verified",
+     "values": {
+      "away": {
+       "corners_against_pg": 5.0,
+       "corners_for_pg": 4.273,
+       "source": "jarvis-data/data/football/teams_E1.json",
+       "split": "away",
+       "team": "Burnley"
+      },
+      "home": {
+       "corners_against_pg": 5.0,
+       "corners_for_pg": 5.818,
+       "source": "jarvis-data/data/football/teams_E1.json",
+       "split": "home",
+       "team": "Bolton"
+      },
+      "league": {
+       "corners_away_pg": 4.746,
+       "corners_home_pg": 5.75,
+       "matches": 264,
+       "yellow_matches": 264,
+       "yellow_pg": 3.89
+      }
+     }
+    },
+    "F3": {
+     "at": "2026-12-24T11:44:17Z",
+     "repoCommit": "544f8d76b1263067e8a8fcc72937ca19069b4a15",
+     "repoFetchedAt": "2026-12-24T11:44:17Z",
+     "source": "jarvis-data/data/football/teams_E1.json",
+     "status": "verified",
+     "values": {
+      "away": {
+       "source": "jarvis-data/data/football/teams_E1.json",
+       "split": "all",
+       "team": "Burnley",
+       "yellow_for_pg": 2.136
+      },
+      "home": {
+       "source": "jarvis-data/data/football/teams_E1.json",
+       "split": "all",
+       "team": "Bolton",
+       "yellow_for_pg": 1.636
+      }
+     }
+    },
+    "F4": {
+     "note": "referee not known to the robot",
+     "status": "not_published"
+    },
+    "F5": {
+     "at": "2026-12-01T07:03:26Z",
+     "note": "FotMob rates; line-ups and injuries NOT checked by the robot (squad check before posting)",
+     "repoCommit": "544f8d76b1263067e8a8fcc72937ca19069b4a15",
+     "repoFetchedAt": "2026-12-01T07:03:26Z",
+     "source": "jarvis-data/data/players_fm/championship.json",
+     "status": "verified",
+     "values": {
+      "Aaron Ramsey": {
+       "avg_start_minutes": 71.6,
+       "lastDate": "2026-11-25",
+       "minutes": 615,
+       "shots_p90": 3.659,
+       "sot_p90": 1.024,
+       "starts": 7,
+       "team": "Burnley"
+      },
+      "Largie Ramazani": {
+       "avg_start_minutes": 85.0,
+       "lastDate": "2026-11-28",
+       "minutes": 1179,
+       "shots_p90": 3.13,
+       "sot_p90": 1.069,
+       "starts": 13,
+       "team": "Burnley"
+      },
+      "Rúben Rodrigues": {
+       "avg_start_minutes": 72.5,
+       "lastDate": "2026-11-28",
+       "minutes": 788,
+       "shots_p90": 3.084,
+       "sot_p90": 1.485,
+       "starts": 8,
+       "team": "Bolton Wanderers"
+      },
+      "Samuel Iling-Junior": {
+       "avg_start_minutes": 69.6,
+       "lastDate": "2026-11-28",
+       "minutes": 888,
+       "shots_p90": 2.128,
+       "sot_p90": 0.811,
+       "starts": 11,
+       "team": "Bolton Wanderers"
+      },
+      "Thierry Gale": {
+       "avg_start_minutes": 74.7,
+       "lastDate": "2026-11-28",
+       "minutes": 1032,
+       "shots_p90": 2.355,
+       "sot_p90": 0.785,
+       "starts": 12,
+       "team": "Bolton Wanderers"
+      },
+      "Zeki Amdouni": {
+       "avg_start_minutes": 71.9,
+       "lastDate": "2026-11-28",
+       "minutes": 704,
+       "shots_p90": 3.324,
+       "sot_p90": 1.151,
+       "starts": 8,
+       "team": "Burnley"
+      }
+     }
+    },
+    "F6": {
+     "at": "2026-12-24T12:47:37Z",
+     "source": "Pinnacle via pinnapi (jarvis-data)",
+     "status": "verified"
+    }
+   },
+   "sport": "Football",
+   "start": "2026-12-26T12:30:00Z"
+  }
+ ],
  "meta": {
   "bookPriced": 0,
   "decisionVersion": "3.18",
-  "fetchedAt": "2026-12-24T12:23:52Z",
-  "matches": 0,
+  "fetchedAt": "2026-12-24T12:47:37Z",
+  "matches": 4,
   "note": "priced by code from repo data and Pinnacle; line-ups, injuries and referees are NOT known to the robot",
-  "oddsFetchedAt": "2026-12-24T12:23:52Z",
+  "oddsFetchedAt": "2026-12-24T12:47:37Z",
   "products": 0,
   "profile": "tonight",
-  "repoCommit": "88abab18ee4f7abe62d2c9ba821426972db54f7f",
+  "repoCommit": "544f8d76b1263067e8a8fcc72937ca19069b4a15",
   "rules": "v1",
   "skipped": 0
  },
- "now": "2026-12-24T12:23:52Z",
+ "now": "2026-12-24T12:47:37Z",
  "openBets": []
 }
