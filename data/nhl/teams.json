@@ -1,11 +1,11 @@
 {
  "meta": {
-  "fetchedAt": "2026-12-23T21:24:24Z",
+  "fetchedAt": "2026-12-24T04:32:20Z",
   "season": "2026-27",
   "sources": [
    "https://api-web.nhle.com/v1/standings/now",
    "https://api.nhle.com/stats/rest/en/team/summary",
-   "https://api-web.nhle.com/v1/score/2026-12-22"
+   "https://api-web.nhle.com/v1/score/2026-12-23"
   ]
  },
  "teams": {
@@ -20,7 +20,7 @@
    "l10_gf_pg": 3.3,
    "l10_gp": 10,
    "name": "Anaheim Ducks",
-   "played_yesterday": true,
+   "played_yesterday": false,
    "road_ga": 77,
    "road_gf": 67,
    "road_gp": 21
@@ -36,7 +36,7 @@
    "l10_gf_pg": 3.0,
    "l10_gp": 10,
    "name": "Boston Bruins",
-   "played_yesterday": true,
+   "played_yesterday": false,
    "road_ga": 47,
    "road_gf": 46,
    "road_gp": 15
@@ -52,7 +52,7 @@
    "l10_gf_pg": 3.8,
    "l10_gp": 10,
    "name": "Buffalo Sabres",
-   "played_yesterday": true,
+   "played_yesterday": false,
    "road_ga": 66,
    "road_gf": 72,
    "road_gp": 20
@@ -84,7 +84,7 @@
    "l10_gf_pg": 3.5,
    "l10_gp": 10,
    "name": "Columbus Blue Jackets",
-   "played_yesterday": true,
+   "played_yesterday": false,
    "road_ga": 47,
    "road_gf": 42,
    "road_gp": 16
@@ -100,7 +100,7 @@
    "l10_gf_pg": 2.4,
    "l10_gp": 10,
    "name": "Calgary Flames",
-   "played_yesterday": true,
+   "played_yesterday": false,
    "road_ga": 75,
    "road_gf": 47,
    "road_gp": 22
@@ -148,7 +148,7 @@
    "l10_gf_pg": 3.7,
    "l10_gp": 10,
    "name": "Dallas Stars",
-   "played_yesterday": true,
+   "played_yesterday": false,
    "road_ga": 44,
    "road_gf": 51,
    "road_gp": 16
@@ -164,7 +164,7 @@
    "l10_gf_pg": 3.1,
    "l10_gp": 10,
    "name": "Detroit Red Wings",
-   "played_yesterday": true,
+   "played_yesterday": false,
    "road_ga": 52,
    "road_gf": 40,
    "road_gp": 16
@@ -212,7 +212,7 @@
    "l10_gf_pg": 3.6,
    "l10_gp": 10,
    "name": "Los Angeles Kings",
-   "played_yesterday": true,
+   "played_yesterday": false,
    "road_ga": 62,
    "road_gf": 62,
    "road_gp": 19
@@ -228,7 +228,7 @@
    "l10_gf_pg": 3.2,
    "l10_gp": 10,
    "name": "Minnesota Wild",
-   "played_yesterday": true,
+   "played_yesterday": false,
    "road_ga": 55,
    "road_gf": 79,
    "road_gp": 22
@@ -244,7 +244,7 @@
    "l10_gf_pg": 3.1,
    "l10_gp": 10,
    "name": "Montréal Canadiens",
-   "played_yesterday": true,
+   "played_yesterday": false,
    "road_ga": 53,
    "road_gf": 57,
    "road_gp": 19
@@ -260,7 +260,7 @@
    "l10_gf_pg": 4.6,
    "l10_gp": 10,
    "name": "New Jersey Devils",
-   "played_yesterday": true,
+   "played_yesterday": false,
    "road_ga": 58,
    "road_gf": 74,
    "road_gp": 17
@@ -276,7 +276,7 @@
    "l10_gf_pg": 3.6,
    "l10_gp": 10,
    "name": "Nashville Predators",
-   "played_yesterday": true,
+   "played_yesterday": false,
    "road_ga": 56,
    "road_gf": 62,
    "road_gp": 19
@@ -292,7 +292,7 @@
    "l10_gf_pg": 2.8,
    "l10_gp": 10,
    "name": "New York Islanders",
-   "played_yesterday": true,
+   "played_yesterday": false,
    "road_ga": 50,
    "road_gf": 54,
    "road_gp": 18
@@ -308,7 +308,7 @@
    "l10_gf_pg": 2.4,
    "l10_gp": 10,
    "name": "New York Rangers",
-   "played_yesterday": true,
+   "played_yesterday": false,
    "road_ga": 61,
    "road_gf": 40,
    "road_gp": 18
@@ -356,7 +356,7 @@
    "l10_gf_pg": 3.3,
    "l10_gp": 10,
    "name": "Pittsburgh Penguins",
-   "played_yesterday": true,
+   "played_yesterday": false,
    "road_ga": 56,
    "road_gf": 51,
    "road_gp": 17
@@ -372,7 +372,7 @@
    "l10_gf_pg": 3.9,
    "l10_gp": 10,
    "name": "Seattle Kraken",
-   "played_yesterday": true,
+   "played_yesterday": false,
    "road_ga": 69,
    "road_gf": 64,
    "road_gp": 17
@@ -388,7 +388,7 @@
    "l10_gf_pg": 3.7,
    "l10_gp": 10,
    "name": "San Jose Sharks",
-   "played_yesterday": true,
+   "played_yesterday": false,
    "road_ga": 92,
    "road_gf": 63,
    "road_gp": 22
@@ -404,7 +404,7 @@
    "l10_gf_pg": 3.7,
    "l10_gp": 10,
    "name": "St. Louis Blues",
-   "played_yesterday": true,
+   "played_yesterday": false,
    "road_ga": 64,
    "road_gf": 63,
    "road_gp": 19
@@ -420,7 +420,7 @@
    "l10_gf_pg": 2.4,
    "l10_gp": 10,
    "name": "Tampa Bay Lightning",
-   "played_yesterday": true,
+   "played_yesterday": false,
    "road_ga": 60,
    "road_gf": 61,
    "road_gp": 18
@@ -436,7 +436,7 @@
    "l10_gf_pg": 1.8,
    "l10_gp": 10,
    "name": "Toronto Maple Leafs",
-   "played_yesterday": true,
+   "played_yesterday": false,
    "road_ga": 58,
    "road_gf": 57,
    "road_gp": 17
@@ -484,7 +484,7 @@
    "l10_gf_pg": 3.2,
    "l10_gp": 10,
    "name": "Vegas Golden Knights",
-   "played_yesterday": true,
+   "played_yesterday": false,
    "road_ga": 55,
    "road_gf": 55,
    "road_gp": 18
@@ -500,7 +500,7 @@
    "l10_gf_pg": 3.2,
    "l10_gp": 10,
    "name": "Winnipeg Jets",
-   "played_yesterday": true,
+   "played_yesterday": false,
    "road_ga": 66,
    "road_gf": 60,
    "road_gp": 20
