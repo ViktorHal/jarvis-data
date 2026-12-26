@@ -73,10 +73,30 @@
    "time": "18:00"
   },
   {
+   "ag": 0,
    "away": "Växjö Lakers HC",
    "date": "2026-12-26",
+   "hg": 3,
    "home": "Örebro HK",
-   "played": false,
+   "overtime": false,
+   "periods": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "played": true,
+   "reg_ag": 0,
+   "reg_hg": 3,
+   "shootout": false,
    "startUTC": "2026-12-26T17:00:00Z",
    "time": "18:00"
   },
@@ -110,7 +130,7 @@
   }
  ],
  "meta": {
-  "fetchedAt": "2026-12-26T18:16:49Z",
+  "fetchedAt": "2026-12-26T19:17:15Z",
   "source": "https://stats.swehockey.se/ScheduleAndResults/Schedule/20961"
  }
 }

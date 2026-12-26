@@ -259,11 +259,28 @@
    ],
    "sport": "shl",
    "start": "2026-12-26T14:15:00Z"
+  },
+  {
+   "away": "Växjö Lakers HC",
+   "ended": "REG",
+   "home": "Örebro HK",
+   "id": "2026-12-26-Örebro HK-Växjö Lakers HC",
+   "league": "SHL",
+   "reg": [
+    3,
+    0
+   ],
+   "score": [
+    3,
+    0
+   ],
+   "sport": "shl",
+   "start": "2026-12-26T17:00:00Z"
   }
  ],
  "meta": {
-  "fetchedAt": "2026-12-26T18:16:48Z",
-  "matches": 14,
+  "fetchedAt": "2026-12-26T19:17:14Z",
+  "matches": 15,
   "note": "settle bets with jarvis/settle.py; football cards = yellow + red as FotMob counts them; goals markets settle on the score after 90 minutes (ended AET/Pen -> needs a manual check)",
   "sources": {
    "fotmob": {
@@ -275,7 +292,7 @@
     "ok": true
    },
    "shl": {
-    "games": 3,
+    "games": 4,
     "ok": true
    }
   }
