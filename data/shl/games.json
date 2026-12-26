@@ -4981,18 +4981,58 @@
    "time": "18:00"
   },
   {
+   "ag": 1,
    "away": "Timrå IK",
    "date": "2026-12-26",
+   "hg": 5,
    "home": "Brynäs IF",
-   "played": false,
+   "overtime": false,
+   "periods": [
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "played": true,
+   "reg_ag": 1,
+   "reg_hg": 5,
+   "shootout": false,
    "startUTC": "2026-12-26T14:15:00Z",
    "time": "15:15"
   },
   {
+   "ag": 0,
    "away": "Linköping HC",
    "date": "2026-12-26",
+   "hg": 2,
    "home": "IF Malmö Redhawks",
-   "played": false,
+   "overtime": false,
+   "periods": [
+    [
+     2,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "played": true,
+   "reg_ag": 0,
+   "reg_hg": 2,
+   "shootout": false,
    "startUTC": "2026-12-26T14:15:00Z",
    "time": "15:15"
   },
@@ -6526,10 +6566,10 @@
   }
  ],
  "meta": {
-  "fetchedAt": "2026-12-26T16:17:57Z",
+  "fetchedAt": "2026-12-26T16:30:02Z",
   "games": 364,
   "note": "gf/ga exclude the shootout winner's extra goal; reg_* = regulation time (periods 1-3)",
-  "played": 171,
+  "played": 173,
   "season": "2026/27",
   "series": 20961,
   "source": "https://stats.swehockey.se/ScheduleAndResults/Schedule/20961"
