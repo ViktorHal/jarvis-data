@@ -9469,14 +9469,240 @@
     null
    ],
    "time": "15:15"
+  },
+  {
+   "away": "IF Björklöven",
+   "codes": [
+    "FBK",
+    "IFB"
+   ],
+   "date": "2026-12-26",
+   "final": [
+    2,
+    1
+   ],
+   "goalies": [
+    [
+     "FBK",
+     "Thelin, Melker",
+     23,
+     24
+    ],
+    [
+     "IFB",
+     "Tuohimaa, Frans",
+     36,
+     38
+    ]
+   ],
+   "goals": [
+    1,
+    1
+   ],
+   "home": "Färjestad BK",
+   "id": "1110112",
+   "overtime": true,
+   "reg": [
+    1,
+    1
+   ],
+   "shootout": true,
+   "shots": [
+    37,
+    24
+   ],
+   "starters": [
+    {
+     "name": "Thelin, Melker",
+     "saves": 23,
+     "shotsAgainst": 24
+    },
+    {
+     "name": "Tuohimaa, Frans",
+     "saves": 36,
+     "shotsAgainst": 37
+    }
+   ],
+   "time": "18:00"
+  },
+  {
+   "away": "Rögle BK",
+   "codes": [
+    "HV71",
+    "RBK"
+   ],
+   "date": "2026-12-26",
+   "final": [
+    2,
+    3
+   ],
+   "goalies": [
+    [
+     "HV71",
+     "Liv, Herman",
+     10,
+     13
+    ],
+    [
+     "HV71",
+     "Sandström, Felix",
+     10,
+     10
+    ],
+    [
+     "RBK",
+     "Holm, Arvid",
+     21,
+     23
+    ]
+   ],
+   "goals": [
+    2,
+    3
+   ],
+   "home": "HV 71",
+   "id": "1110113",
+   "overtime": false,
+   "reg": [
+    2,
+    3
+   ],
+   "shootout": false,
+   "shots": [
+    23,
+    23
+   ],
+   "starters": [
+    {
+     "name": "Liv, Herman",
+     "saves": 10,
+     "shotsAgainst": 13
+    },
+    {
+     "name": "Holm, Arvid",
+     "saves": 21,
+     "shotsAgainst": 23
+    }
+   ],
+   "time": "18:00"
+  },
+  {
+   "away": "Växjö Lakers HC",
+   "codes": [
+    "ÖHK",
+    "VÄX"
+   ],
+   "date": "2026-12-26",
+   "final": [
+    3,
+    0
+   ],
+   "goalies": [
+    [
+     "ÖHK",
+     "Larsson, Filip",
+     14,
+     14
+    ],
+    [
+     "VÄX",
+     "Persson, Ludvig",
+     27,
+     30
+    ]
+   ],
+   "goals": [
+    3,
+    0
+   ],
+   "home": "Örebro HK",
+   "id": "1110115",
+   "overtime": false,
+   "reg": [
+    3,
+    0
+   ],
+   "shootout": false,
+   "shots": [
+    30,
+    14
+   ],
+   "starters": [
+    {
+     "name": "Larsson, Filip",
+     "saves": 14,
+     "shotsAgainst": 14
+    },
+    {
+     "name": "Persson, Ludvig",
+     "saves": 27,
+     "shotsAgainst": 30
+    }
+   ],
+   "time": "18:00"
+  },
+  {
+   "away": "Luleå HF",
+   "codes": [
+    "SKE",
+    "LHF"
+   ],
+   "date": "2026-12-26",
+   "final": [
+    1,
+    3
+   ],
+   "goalies": [
+    [
+     "SKE",
+     "Mann, Strauss",
+     14,
+     17
+    ],
+    [
+     "LHF",
+     "Lassinantti, Joel",
+     32,
+     33
+    ]
+   ],
+   "goals": [
+    1,
+    3
+   ],
+   "home": "Skellefteå AIK",
+   "id": "1110114",
+   "overtime": false,
+   "reg": [
+    1,
+    3
+   ],
+   "shootout": false,
+   "shots": [
+    33,
+    17
+   ],
+   "starters": [
+    {
+     "name": "Mann, Strauss",
+     "saves": 14,
+     "shotsAgainst": 17
+    },
+    {
+     "name": "Lassinantti, Joel",
+     "saves": 32,
+     "shotsAgainst": 33
+    }
+   ],
+   "time": "15:15"
   }
  ],
  "meta": {
-  "fetchedAt": "2026-12-26T16:30:06Z",
-  "fetchedThisRun": 2,
-  "games": 173,
+  "fetchedAt": "2026-12-26T20:13:08Z",
+  "fetchedThisRun": 4,
+  "games": 177,
   "note": "shots/goals incl. overtime, excl. shootout; starters = GK In at 00:00",
-  "played": 173,
+  "played": 177,
   "season": "2026/27",
   "series": "20961",
   "source": "https://stats.swehockey.se/Game/Events/<id>"
