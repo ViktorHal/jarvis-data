@@ -81,16 +81,36 @@
    "time": "18:00"
   },
   {
+   "ag": 3,
    "away": "Luleå HF",
    "date": "2026-12-26",
+   "hg": 1,
    "home": "Skellefteå AIK",
-   "played": false,
+   "overtime": false,
+   "periods": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "played": true,
+   "reg_ag": 3,
+   "reg_hg": 1,
+   "shootout": false,
    "startUTC": "2026-12-26T14:15:00Z",
    "time": "15:15"
   }
  ],
  "meta": {
-  "fetchedAt": "2026-12-26T16:30:02Z",
+  "fetchedAt": "2026-12-26T17:18:19Z",
   "source": "https://stats.swehockey.se/ScheduleAndResults/Schedule/20961"
  }
 }
