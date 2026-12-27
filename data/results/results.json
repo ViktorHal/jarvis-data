@@ -1,44 +1,6 @@
 {
  "matches": [
   {
-   "away": "Golden Knights",
-   "awayAbbrev": "VGK",
-   "ended": "REG",
-   "home": "Ducks",
-   "homeAbbrev": "ANA",
-   "id": "2026020600",
-   "league": "NHL",
-   "reg": [
-    3,
-    1
-   ],
-   "score": [
-    3,
-    1
-   ],
-   "sport": "nhl",
-   "start": "2026-12-23T02:30:00Z"
-  },
-  {
-   "away": "Sharks",
-   "awayAbbrev": "SJS",
-   "ended": "REG",
-   "home": "Kraken",
-   "homeAbbrev": "SEA",
-   "id": "2026020599",
-   "league": "NHL",
-   "reg": [
-    2,
-    5
-   ],
-   "score": [
-    2,
-    5
-   ],
-   "sport": "nhl",
-   "start": "2026-12-23T02:40:00Z"
-  },
-  {
    "away": "Timrå IK",
    "ended": "REG",
    "home": "Brynäs IF",
@@ -158,11 +120,125 @@
    ],
    "sport": "nhl",
    "start": "2026-12-26T23:00:00Z"
+  },
+  {
+   "away": "Islanders",
+   "awayAbbrev": "NYI",
+   "ended": "REG",
+   "home": "Bruins",
+   "homeAbbrev": "BOS",
+   "id": "2026020602",
+   "league": "NHL",
+   "reg": [
+    5,
+    2
+   ],
+   "score": [
+    5,
+    2
+   ],
+   "sport": "nhl",
+   "start": "2026-12-27T00:00:00Z"
+  },
+  {
+   "away": "Devils",
+   "awayAbbrev": "NJD",
+   "ended": "REG",
+   "home": "Sabres",
+   "homeAbbrev": "BUF",
+   "id": "2026020603",
+   "league": "NHL",
+   "reg": [
+    5,
+    1
+   ],
+   "score": [
+    5,
+    1
+   ],
+   "sport": "nhl",
+   "start": "2026-12-27T00:00:00Z"
+  },
+  {
+   "away": "Maple Leafs",
+   "awayAbbrev": "TOR",
+   "ended": "OT",
+   "home": "Canadiens",
+   "homeAbbrev": "MTL",
+   "id": "2026020604",
+   "league": "NHL",
+   "reg": [
+    2,
+    2
+   ],
+   "score": [
+    3,
+    2
+   ],
+   "sport": "nhl",
+   "start": "2026-12-27T00:00:00Z"
+  },
+  {
+   "away": "Penguins",
+   "awayAbbrev": "PIT",
+   "ended": "REG",
+   "home": "Hurricanes",
+   "homeAbbrev": "CAR",
+   "id": "2026020606",
+   "league": "NHL",
+   "reg": [
+    8,
+    2
+   ],
+   "score": [
+    8,
+    2
+   ],
+   "sport": "nhl",
+   "start": "2026-12-27T00:00:00Z"
+  },
+  {
+   "away": "Red Wings",
+   "awayAbbrev": "DET",
+   "ended": "REG",
+   "home": "Predators",
+   "homeAbbrev": "NSH",
+   "id": "2026020607",
+   "league": "NHL",
+   "reg": [
+    3,
+    1
+   ],
+   "score": [
+    3,
+    1
+   ],
+   "sport": "nhl",
+   "start": "2026-12-27T00:00:00Z"
+  },
+  {
+   "away": "Jets",
+   "awayAbbrev": "WPG",
+   "ended": "REG",
+   "home": "Wild",
+   "homeAbbrev": "MIN",
+   "id": "2026020608",
+   "league": "NHL",
+   "reg": [
+    2,
+    3
+   ],
+   "score": [
+    2,
+    3
+   ],
+   "sport": "nhl",
+   "start": "2026-12-27T00:00:00Z"
   }
  ],
  "meta": {
-  "fetchedAt": "2026-12-27T02:18:21Z",
-  "matches": 9,
+  "fetchedAt": "2026-12-27T03:16:53Z",
+  "matches": 13,
   "note": "settle bets with jarvis/settle.py; football cards = yellow + red as FotMob counts them; goals markets settle on the score after 90 minutes (ended AET/Pen -> needs a manual check)",
   "sources": {
    "fotmob": {
@@ -170,7 +246,7 @@
     "ok": false
    },
    "nhl": {
-    "new": 1,
+    "new": 6,
     "ok": true
    },
    "shl": {
