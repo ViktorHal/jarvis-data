@@ -1,26 +1,90 @@
 {
  "games": [
   {
+   "ag": 5,
    "away": "IF Malmö Redhawks",
    "date": "2026-12-28",
+   "hg": 3,
    "home": "IF Björklöven",
-   "played": false,
+   "overtime": false,
+   "periods": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "played": true,
+   "reg_ag": 5,
+   "reg_hg": 3,
+   "shootout": false,
    "startUTC": "2026-12-28T18:00:00Z",
    "time": "19:00"
   },
   {
+   "ag": 3,
    "away": "Luleå HF",
    "date": "2026-12-28",
+   "hg": 0,
    "home": "Linköping HC",
-   "played": false,
+   "overtime": false,
+   "periods": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     3
+    ]
+   ],
+   "played": true,
+   "reg_ag": 3,
+   "reg_hg": 0,
+   "shootout": false,
    "startUTC": "2026-12-28T18:00:00Z",
    "time": "19:00"
   },
   {
+   "ag": 2,
    "away": "Färjestad BK",
    "date": "2026-12-28",
+   "hg": 3,
    "home": "Rögle BK",
-   "played": false,
+   "overtime": true,
+   "periods": [
+    [
+     1,
+     2
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "played": true,
+   "reg_ag": 2,
+   "reg_hg": 2,
+   "shootout": false,
    "startUTC": "2026-12-28T18:00:00Z",
    "time": "19:00"
   },
@@ -81,16 +145,36 @@
    "time": "19:00"
   },
   {
+   "ag": 2,
    "away": "HV 71",
    "date": "2026-12-28",
+   "hg": 6,
    "home": "Djurgårdens IF",
-   "played": false,
+   "overtime": false,
+   "periods": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     2
+    ]
+   ],
+   "played": true,
+   "reg_ag": 2,
+   "reg_hg": 6,
+   "shootout": false,
    "startUTC": "2026-12-28T18:00:00Z",
    "time": "19:00"
   }
  ],
  "meta": {
-  "fetchedAt": "2026-12-28T20:17:49Z",
+  "fetchedAt": "2026-12-28T20:53:36Z",
   "source": "https://stats.swehockey.se/ScheduleAndResults/Schedule/20961"
  }
 }
