@@ -678,11 +678,106 @@
    ],
    "sport": "nhl",
    "start": "2026-12-29T02:30:00Z"
+  },
+  {
+   "away": "Blue Jackets",
+   "awayAbbrev": "CBJ",
+   "ended": "REG",
+   "home": "Canadiens",
+   "homeAbbrev": "MTL",
+   "id": "2026020626",
+   "league": "NHL",
+   "reg": [
+    3,
+    4
+   ],
+   "score": [
+    3,
+    4
+   ],
+   "sport": "nhl",
+   "start": "2026-12-30T00:00:00Z"
+  },
+  {
+   "away": "Stars",
+   "awayAbbrev": "DAL",
+   "ended": "REG",
+   "home": "Senators",
+   "homeAbbrev": "OTT",
+   "id": "2026020627",
+   "league": "NHL",
+   "reg": [
+    5,
+    2
+   ],
+   "score": [
+    5,
+    2
+   ],
+   "sport": "nhl",
+   "start": "2026-12-30T00:00:00Z"
+  },
+  {
+   "away": "Predators",
+   "awayAbbrev": "NSH",
+   "ended": "SO",
+   "home": "Lightning",
+   "homeAbbrev": "TBL",
+   "id": "2026020628",
+   "league": "NHL",
+   "reg": [
+    4,
+    4
+   ],
+   "score": [
+    4,
+    5
+   ],
+   "sport": "nhl",
+   "start": "2026-12-30T00:00:00Z"
+  },
+  {
+   "away": "Red Wings",
+   "awayAbbrev": "DET",
+   "ended": "REG",
+   "home": "Rangers",
+   "homeAbbrev": "NYR",
+   "id": "2026020629",
+   "league": "NHL",
+   "reg": [
+    5,
+    4
+   ],
+   "score": [
+    5,
+    4
+   ],
+   "sport": "nhl",
+   "start": "2026-12-30T00:00:00Z"
+  },
+  {
+   "away": "Hurricanes",
+   "awayAbbrev": "CAR",
+   "ended": "REG",
+   "home": "Penguins",
+   "homeAbbrev": "PIT",
+   "id": "2026020630",
+   "league": "NHL",
+   "reg": [
+    4,
+    7
+   ],
+   "score": [
+    4,
+    7
+   ],
+   "sport": "nhl",
+   "start": "2026-12-30T00:00:00Z"
   }
  ],
  "meta": {
-  "fetchedAt": "2026-12-30T02:17:15Z",
-  "matches": 37,
+  "fetchedAt": "2026-12-30T03:17:43Z",
+  "matches": 42,
   "note": "settle bets with jarvis/settle.py; football cards = yellow + red as FotMob counts them; goals markets settle on the score after 90 minutes (ended AET/Pen -> needs a manual check)",
   "sources": {
    "fotmob": {
@@ -690,7 +785,7 @@
     "ok": false
    },
    "nhl": {
-    "new": 0,
+    "new": 5,
     "ok": true
    },
    "shl": {
