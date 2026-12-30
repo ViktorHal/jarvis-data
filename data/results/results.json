@@ -785,11 +785,62 @@
    ],
    "sport": "nhl",
    "start": "2026-12-30T03:00:00Z"
+  },
+  {
+   "away": "Örebro HK",
+   "ended": "REG",
+   "home": "HV 71",
+   "id": "2026-12-30-HV 71-Örebro HK",
+   "league": "SHL",
+   "reg": [
+    4,
+    1
+   ],
+   "score": [
+    4,
+    1
+   ],
+   "sport": "shl",
+   "start": "2026-12-30T18:00:00Z"
+  },
+  {
+   "away": "Timrå IK",
+   "ended": "REG",
+   "home": "Luleå HF",
+   "id": "2026-12-30-Luleå HF-Timrå IK",
+   "league": "SHL",
+   "reg": [
+    2,
+    0
+   ],
+   "score": [
+    2,
+    0
+   ],
+   "sport": "shl",
+   "start": "2026-12-30T18:00:00Z"
+  },
+  {
+   "away": "Växjö Lakers HC",
+   "ended": "REG",
+   "home": "IF Malmö Redhawks",
+   "id": "2026-12-30-IF Malmö Redhawks-Växjö Lakers HC",
+   "league": "SHL",
+   "reg": [
+    6,
+    2
+   ],
+   "score": [
+    6,
+    2
+   ],
+   "sport": "shl",
+   "start": "2026-12-30T18:00:00Z"
   }
  ],
  "meta": {
-  "fetchedAt": "2026-12-30T19:17:12Z",
-  "matches": 42,
+  "fetchedAt": "2026-12-30T20:17:37Z",
+  "matches": 45,
   "note": "settle bets with jarvis/settle.py; football cards = yellow + red as FotMob counts them; goals markets settle on the score after 90 minutes (ended AET/Pen -> needs a manual check)",
   "sources": {
    "fotmob": {
@@ -801,7 +852,7 @@
     "ok": true
    },
    "shl": {
-    "games": 6,
+    "games": 9,
     "ok": true
    }
   }
