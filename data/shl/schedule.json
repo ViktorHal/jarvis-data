@@ -1,18 +1,66 @@
 {
  "games": [
   {
+   "ag": 3,
    "away": "Djurgårdens IF",
    "date": "2026-12-30",
+   "hg": 2,
    "home": "Brynäs IF",
-   "played": false,
+   "overtime": true,
+   "periods": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "played": true,
+   "reg_ag": 2,
+   "reg_hg": 2,
+   "shootout": true,
    "startUTC": "2026-12-30T18:00:00Z",
    "time": "19:00"
   },
   {
+   "ag": 0,
    "away": "Linköping HC",
    "date": "2026-12-30",
+   "hg": 3,
    "home": "Färjestad BK",
-   "played": false,
+   "overtime": false,
+   "periods": [
+    [
+     2,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "played": true,
+   "reg_ag": 0,
+   "reg_hg": 3,
+   "shootout": false,
    "startUTC": "2026-12-30T18:00:00Z",
    "time": "19:00"
   },
@@ -45,10 +93,30 @@
    "time": "19:00"
   },
   {
+   "ag": 4,
    "away": "Skellefteå AIK",
    "date": "2026-12-30",
+   "hg": 1,
    "home": "IF Björklöven",
-   "played": false,
+   "overtime": false,
+   "periods": [
+    [
+     1,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ]
+   ],
+   "played": true,
+   "reg_ag": 4,
+   "reg_hg": 1,
+   "shootout": false,
    "startUTC": "2026-12-30T18:00:00Z",
    "time": "19:00"
   },
@@ -110,7 +178,7 @@
   }
  ],
  "meta": {
-  "fetchedAt": "2026-12-30T20:17:41Z",
+  "fetchedAt": "2026-12-30T21:18:01Z",
   "source": "https://stats.swehockey.se/ScheduleAndResults/Schedule/20961"
  }
 }
