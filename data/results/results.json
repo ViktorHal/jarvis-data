@@ -754,11 +754,30 @@
    ],
    "sport": "nhl",
    "start": "2026-12-31T02:30:00Z"
+  },
+  {
+   "away": "Maple Leafs",
+   "awayAbbrev": "TOR",
+   "ended": "REG",
+   "home": "Kings",
+   "homeAbbrev": "LAK",
+   "id": "2026020641",
+   "league": "NHL",
+   "reg": [
+    3,
+    2
+   ],
+   "score": [
+    3,
+    2
+   ],
+   "sport": "nhl",
+   "start": "2026-12-31T03:00:00Z"
   }
  ],
  "meta": {
-  "fetchedAt": "2026-12-31T05:17:29Z",
-  "matches": 41,
+  "fetchedAt": "2026-12-31T06:17:29Z",
+  "matches": 42,
   "note": "settle bets with jarvis/settle.py; football cards = yellow + red as FotMob counts them; goals markets settle on the score after 90 minutes (ended AET/Pen -> needs a manual check)",
   "sources": {
    "fotmob": {
