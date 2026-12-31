@@ -1,25 +1,6 @@
 {
  "matches": [
   {
-   "away": "Blue Jackets",
-   "awayAbbrev": "CBJ",
-   "ended": "REG",
-   "home": "Capitals",
-   "homeAbbrev": "WSH",
-   "id": "2026020605",
-   "league": "NHL",
-   "reg": [
-    6,
-    4
-   ],
-   "score": [
-    6,
-    4
-   ],
-   "sport": "nhl",
-   "start": "2026-12-27T01:00:00Z"
-  },
-  {
    "away": "Canucks",
    "awayAbbrev": "VAN",
    "ended": "REG",
@@ -776,8 +757,8 @@
   }
  ],
  "meta": {
-  "fetchedAt": "2026-12-31T00:17:44Z",
-  "matches": 42,
+  "fetchedAt": "2026-12-31T01:17:49Z",
+  "matches": 41,
   "note": "settle bets with jarvis/settle.py; football cards = yellow + red as FotMob counts them; goals markets settle on the score after 90 minutes (ended AET/Pen -> needs a manual check)",
   "sources": {
    "fotmob": {
@@ -785,7 +766,7 @@
     "ok": false
    },
    "nhl": {
-    "new": 1,
+    "new": 0,
     "ok": true
    },
    "shl": {
