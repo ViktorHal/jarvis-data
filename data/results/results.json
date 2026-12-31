@@ -1,120 +1,6 @@
 {
  "matches": [
   {
-   "away": "Islanders",
-   "awayAbbrev": "NYI",
-   "ended": "REG",
-   "home": "Bruins",
-   "homeAbbrev": "BOS",
-   "id": "2026020602",
-   "league": "NHL",
-   "reg": [
-    5,
-    2
-   ],
-   "score": [
-    5,
-    2
-   ],
-   "sport": "nhl",
-   "start": "2026-12-27T00:00:00Z"
-  },
-  {
-   "away": "Devils",
-   "awayAbbrev": "NJD",
-   "ended": "REG",
-   "home": "Sabres",
-   "homeAbbrev": "BUF",
-   "id": "2026020603",
-   "league": "NHL",
-   "reg": [
-    5,
-    1
-   ],
-   "score": [
-    5,
-    1
-   ],
-   "sport": "nhl",
-   "start": "2026-12-27T00:00:00Z"
-  },
-  {
-   "away": "Maple Leafs",
-   "awayAbbrev": "TOR",
-   "ended": "OT",
-   "home": "Canadiens",
-   "homeAbbrev": "MTL",
-   "id": "2026020604",
-   "league": "NHL",
-   "reg": [
-    2,
-    2
-   ],
-   "score": [
-    3,
-    2
-   ],
-   "sport": "nhl",
-   "start": "2026-12-27T00:00:00Z"
-  },
-  {
-   "away": "Penguins",
-   "awayAbbrev": "PIT",
-   "ended": "REG",
-   "home": "Hurricanes",
-   "homeAbbrev": "CAR",
-   "id": "2026020606",
-   "league": "NHL",
-   "reg": [
-    8,
-    2
-   ],
-   "score": [
-    8,
-    2
-   ],
-   "sport": "nhl",
-   "start": "2026-12-27T00:00:00Z"
-  },
-  {
-   "away": "Red Wings",
-   "awayAbbrev": "DET",
-   "ended": "REG",
-   "home": "Predators",
-   "homeAbbrev": "NSH",
-   "id": "2026020607",
-   "league": "NHL",
-   "reg": [
-    3,
-    1
-   ],
-   "score": [
-    3,
-    1
-   ],
-   "sport": "nhl",
-   "start": "2026-12-27T00:00:00Z"
-  },
-  {
-   "away": "Jets",
-   "awayAbbrev": "WPG",
-   "ended": "REG",
-   "home": "Wild",
-   "homeAbbrev": "MIN",
-   "id": "2026020608",
-   "league": "NHL",
-   "reg": [
-    2,
-    3
-   ],
-   "score": [
-    2,
-    3
-   ],
-   "sport": "nhl",
-   "start": "2026-12-27T00:00:00Z"
-  },
-  {
    "away": "Blue Jackets",
    "awayAbbrev": "CBJ",
    "ended": "REG",
@@ -868,11 +754,30 @@
    ],
    "sport": "shl",
    "start": "2026-12-30T18:00:00Z"
+  },
+  {
+   "away": "Capitals",
+   "awayAbbrev": "WSH",
+   "ended": "REG",
+   "home": "Islanders",
+   "homeAbbrev": "NYI",
+   "id": "2026020637",
+   "league": "NHL",
+   "reg": [
+    2,
+    4
+   ],
+   "score": [
+    2,
+    4
+   ],
+   "sport": "nhl",
+   "start": "2026-12-30T21:00:00Z"
   }
  ],
  "meta": {
-  "fetchedAt": "2026-12-30T23:17:11Z",
-  "matches": 47,
+  "fetchedAt": "2026-12-31T00:17:44Z",
+  "matches": 42,
   "note": "settle bets with jarvis/settle.py; football cards = yellow + red as FotMob counts them; goals markets settle on the score after 90 minutes (ended AET/Pen -> needs a manual check)",
   "sources": {
    "fotmob": {
@@ -880,7 +785,7 @@
     "ok": false
    },
    "nhl": {
-    "new": 0,
+    "new": 1,
     "ok": true
    },
    "shl": {
