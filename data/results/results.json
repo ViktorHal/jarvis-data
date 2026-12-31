@@ -1,63 +1,6 @@
 {
  "matches": [
   {
-   "away": "Canucks",
-   "awayAbbrev": "VAN",
-   "ended": "REG",
-   "home": "Flames",
-   "homeAbbrev": "CGY",
-   "id": "2026020609",
-   "league": "NHL",
-   "reg": [
-    2,
-    1
-   ],
-   "score": [
-    2,
-    1
-   ],
-   "sport": "nhl",
-   "start": "2026-12-27T03:00:00Z"
-  },
-  {
-   "away": "Mammoth",
-   "awayAbbrev": "UTA",
-   "ended": "REG",
-   "home": "Kings",
-   "homeAbbrev": "LAK",
-   "id": "2026020610",
-   "league": "NHL",
-   "reg": [
-    4,
-    0
-   ],
-   "score": [
-    4,
-    0
-   ],
-   "sport": "nhl",
-   "start": "2026-12-27T03:00:00Z"
-  },
-  {
-   "away": "Golden Knights",
-   "awayAbbrev": "VGK",
-   "ended": "SO",
-   "home": "Sharks",
-   "homeAbbrev": "SJS",
-   "id": "2026020611",
-   "league": "NHL",
-   "reg": [
-    3,
-    3
-   ],
-   "score": [
-    4,
-    3
-   ],
-   "sport": "nhl",
-   "start": "2026-12-27T03:00:00Z"
-  },
-  {
    "away": "Flyers",
    "awayAbbrev": "PHI",
    "ended": "REG",
@@ -754,11 +697,30 @@
    ],
    "sport": "nhl",
    "start": "2026-12-30T21:00:00Z"
+  },
+  {
+   "away": "Sabres",
+   "awayAbbrev": "BUF",
+   "ended": "SO",
+   "home": "Panthers",
+   "homeAbbrev": "FLA",
+   "id": "2026020638",
+   "league": "NHL",
+   "reg": [
+    3,
+    3
+   ],
+   "score": [
+    4,
+    3
+   ],
+   "sport": "nhl",
+   "start": "2026-12-31T00:00:00Z"
   }
  ],
  "meta": {
-  "fetchedAt": "2026-12-31T02:30:06Z",
-  "matches": 41,
+  "fetchedAt": "2026-12-31T03:16:42Z",
+  "matches": 39,
   "note": "settle bets with jarvis/settle.py; football cards = yellow + red as FotMob counts them; goals markets settle on the score after 90 minutes (ended AET/Pen -> needs a manual check)",
   "sources": {
    "fotmob": {
@@ -766,7 +728,7 @@
     "ok": false
    },
    "nhl": {
-    "new": 0,
+    "new": 1,
     "ok": true
    },
    "shl": {
