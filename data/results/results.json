@@ -735,11 +735,30 @@
    ],
    "sport": "nhl",
    "start": "2026-12-31T20:00:00Z"
+  },
+  {
+   "away": "Avalanche",
+   "awayAbbrev": "COL",
+   "ended": "REG",
+   "home": "Mammoth",
+   "homeAbbrev": "UTA",
+   "id": "2026020647",
+   "league": "NHL",
+   "reg": [
+    2,
+    1
+   ],
+   "score": [
+    2,
+    1
+   ],
+   "sport": "nhl",
+   "start": "2026-12-31T23:00:00Z"
   }
  ],
  "meta": {
-  "fetchedAt": "2027-01-01T01:17:50Z",
-  "matches": 40,
+  "fetchedAt": "2027-01-01T02:18:14Z",
+  "matches": 41,
   "note": "settle bets with jarvis/settle.py; football cards = yellow + red as FotMob counts them; goals markets settle on the score after 90 minutes (ended AET/Pen -> needs a manual check)",
   "sources": {
    "fotmob": {
@@ -747,7 +766,7 @@
     "ok": false
    },
    "nhl": {
-    "new": 0,
+    "new": 1,
     "ok": true
    },
    "shl": {
