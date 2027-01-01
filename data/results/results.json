@@ -1,63 +1,6 @@
 {
  "matches": [
   {
-   "away": "Stars",
-   "awayAbbrev": "DAL",
-   "ended": "OT",
-   "home": "Canadiens",
-   "homeAbbrev": "MTL",
-   "id": "2026020615",
-   "league": "NHL",
-   "reg": [
-    2,
-    2
-   ],
-   "score": [
-    3,
-    2
-   ],
-   "sport": "nhl",
-   "start": "2026-12-28T00:00:00Z"
-  },
-  {
-   "away": "Bruins",
-   "awayAbbrev": "BOS",
-   "ended": "REG",
-   "home": "Devils",
-   "homeAbbrev": "NJD",
-   "id": "2026020616",
-   "league": "NHL",
-   "reg": [
-    1,
-    4
-   ],
-   "score": [
-    1,
-    4
-   ],
-   "sport": "nhl",
-   "start": "2026-12-28T00:00:00Z"
-  },
-  {
-   "away": "Senators",
-   "awayAbbrev": "OTT",
-   "ended": "REG",
-   "home": "Islanders",
-   "homeAbbrev": "NYI",
-   "id": "2026020617",
-   "league": "NHL",
-   "reg": [
-    2,
-    1
-   ],
-   "score": [
-    2,
-    1
-   ],
-   "sport": "nhl",
-   "start": "2026-12-28T00:00:00Z"
-  },
-  {
    "away": "Avalanche",
    "awayAbbrev": "COL",
    "ended": "REG",
@@ -814,8 +757,8 @@
   }
  ],
  "meta": {
-  "fetchedAt": "2026-12-31T23:17:21Z",
-  "matches": 44,
+  "fetchedAt": "2027-01-01T00:17:35Z",
+  "matches": 41,
   "note": "settle bets with jarvis/settle.py; football cards = yellow + red as FotMob counts them; goals markets settle on the score after 90 minutes (ended AET/Pen -> needs a manual check)",
   "sources": {
    "fotmob": {
@@ -823,7 +766,7 @@
     "ok": false
    },
    "nhl": {
-    "new": 1,
+    "new": 0,
     "ok": true
    },
    "shl": {
