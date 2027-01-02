@@ -652,11 +652,30 @@
    ],
    "sport": "nhl",
    "start": "2027-01-01T21:00:00Z"
+  },
+  {
+   "away": "Wild",
+   "awayAbbrev": "MIN",
+   "ended": "REG",
+   "home": "Penguins",
+   "homeAbbrev": "PIT",
+   "id": "2026020654",
+   "league": "NHL",
+   "reg": [
+    2,
+    5
+   ],
+   "score": [
+    2,
+    5
+   ],
+   "sport": "nhl",
+   "start": "2027-01-01T23:00:00Z"
   }
  ],
  "meta": {
-  "fetchedAt": "2027-01-02T01:17:19Z",
-  "matches": 35,
+  "fetchedAt": "2027-01-02T02:17:39Z",
+  "matches": 36,
   "note": "settle bets with jarvis/settle.py; football cards = yellow + red as FotMob counts them; goals markets settle on the score after 90 minutes (ended AET/Pen -> needs a manual check)",
   "sources": {
    "fotmob": {
@@ -664,7 +683,7 @@
     "ok": false
    },
    "nhl": {
-    "new": 0,
+    "new": 1,
     "ok": true
    },
    "shl": {
