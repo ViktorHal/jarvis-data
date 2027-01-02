@@ -1,25 +1,6 @@
 {
  "matches": [
   {
-   "away": "Kings",
-   "awayAbbrev": "LAK",
-   "ended": "REG",
-   "home": "Canucks",
-   "homeAbbrev": "VAN",
-   "id": "2026020625",
-   "league": "NHL",
-   "reg": [
-    2,
-    3
-   ],
-   "score": [
-    2,
-    3
-   ],
-   "sport": "nhl",
-   "start": "2026-12-29T02:30:00Z"
-  },
-  {
    "away": "Blue Jackets",
    "awayAbbrev": "CBJ",
    "ended": "REG",
@@ -674,8 +655,8 @@
   }
  ],
  "meta": {
-  "fetchedAt": "2027-01-02T02:17:39Z",
-  "matches": 36,
+  "fetchedAt": "2027-01-02T03:17:57Z",
+  "matches": 35,
   "note": "settle bets with jarvis/settle.py; football cards = yellow + red as FotMob counts them; goals markets settle on the score after 90 minutes (ended AET/Pen -> needs a manual check)",
   "sources": {
    "fotmob": {
@@ -683,7 +664,7 @@
     "ok": false
    },
    "nhl": {
-    "new": 1,
+    "new": 0,
     "ok": true
    },
    "shl": {
